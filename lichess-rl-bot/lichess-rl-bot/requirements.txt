@@ -1,0 +1,11 @@
+# Install the CPU build of PyTorch first for small images:
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+torch>=2.3
+numpy>=1.24
+chess>=1.10          # PyPI name of python-chess
+berserk>=0.14.0
+PyYAML>=6.0
+filelock>=3.12
+zstandard>=0.22
+requests>=2.31
+pytest>=8.0
