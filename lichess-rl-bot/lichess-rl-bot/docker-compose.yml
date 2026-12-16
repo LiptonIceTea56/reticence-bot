@@ -1,0 +1,35 @@
+# docker compose build
+# docker compose --profile tools run --rm pretrain          # one-off pre-training (see README)
+# docker compose up -d trainer bot                          # run continuously
+x-common: &common
+  build: .
+  image: lichess-rl-bot:latest
+  restart: unless-stopped
+  stop_grace_period: 90s            # lets the trainer write a final checkpoint
+  volumes:
+    - ./models:/app/models          # best.pt / latest.pt / checkpoints  (shared)
+    - ./data:/app/data              # replay shards + PGNs               (shared)
+    - ./logs:/app/logs
+    - ./config.yaml:/app/config.yaml:ro
+
+services:
+  trainer:                          # self-play workers + training + arena promotion
+    <<: *common
+    command: ["train"]
+    # GPU training (needs nvidia-container-toolkit and a CUDA build, see Dockerfile):
+    # deploy:
+    #   resources:
+    #     reservations:
+    #       devices: [{driver: nvidia, count: 1, capabilities: [gpu]}]
+
+  bot:                              # Lichess client; hot-reloads models/best.pt, writes live games to data/replay
+    <<: *common
+    command: ["bot"]
+    env_file: .env                  # contains LICHESS_TOKEN=...
+    depends_on: [trainer]
+
+  pretrain:                         # one-off tool container
+    <<: *common
+    profiles: ["tools"]
+    restart: "no"
+    command: ["pretrain", "--mode", "heuristic"]

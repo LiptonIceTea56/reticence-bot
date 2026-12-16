@@ -1,0 +1,103 @@
+# ---------------------------------------------------------------------------------------------
+# Lichess self-learning chess bot - configuration.  Every key is optional (defaults are in
+# src/config.py); unknown keys are rejected so typos are caught.  The API token is NEVER stored
+# here: export LICHESS_TOKEN (or put it in .env for docker compose).
+# ---------------------------------------------------------------------------------------------
+seed: 1234
+
+paths:
+  models_dir: models
+  data_dir: data
+  logs_dir: logs
+
+model:                       # ~0.5M parameters; MCTS runs ~1000+ simulations/s on one CPU core
+  channels: 64               # use 96/128 + blocks 8-10 if you have a GPU for training
+  blocks: 6
+  value_filters: 8
+  value_hidden: 128
+
+mcts:
+  simulations: 200
+  batch_size: 8              # leaves per network call (virtual loss)
+  c_puct: 1.5
+  fpu_reduction: 0.25
+  dirichlet_alpha: 0.3       # root exploration noise, self-play only
+  dirichlet_eps: 0.25
+
+selfplay:
+  workers: 2                 # CPU processes generating games (keep workers + 1 <= CPU cores)
+  simulations: 160
+  temperature_plies: 24      # sample moves ~ visit counts for the first N plies
+  max_plies: 260             # longer games are adjudicated by material (clear edge) or called a draw
+  adjudicate_material: true
+  adjudicate_threshold: 3.0
+  device: cpu
+  nice: 5                    # self-play yields CPU to live games
+
+train:
+  device: auto               # auto | cpu | cuda
+  torch_threads: 2
+  batch_size: 256
+  lr: 0.001
+  weight_decay: 0.0001
+  lr_milestones: [150000, 400000]
+  lr_gamma: 0.3
+  steps_per_cycle: 200       # training steps between checkpoints
+  min_buffer: 3000           # positions needed before the first training step
+  max_sample_reuse: 6.0      # avg. times each position may be sampled (anti over-fitting)
+  buffer_selfplay: 150000    # replay capacity in positions
+  buffer_live: 50000
+  live_fraction: 0.25        # share of each batch coming from your real Lichess games
+  checkpoint_every_steps: 2000
+  keep_checkpoints: 5
+
+arena:                       # a candidate becomes models/best.pt only if it beats the current best
+  games: 10                  # 0 = always promote (AlphaZero style, no gating)
+  simulations: 48
+  every_cycles: 5
+  promote_threshold: 0.55
+
+pretrain:
+  epochs: 6
+  games: 300                 # heuristic mode
+  simulations: 96
+  workers: 2
+  min_elo: 2000              # pgn mode: both players must be rated at least this
+  max_positions: 300000
+
+lichess:
+  # which challenges to accept
+  accept_rated: true
+  accept_casual: true
+  accept_bots: true
+  accept_humans: true
+  allowed_variants: [standard]
+  allowed_speeds: [hyperbullet, bullet, blitz, rapid, classical]
+  min_initial_seconds: 14
+  max_initial_seconds: 1800
+  min_increment_seconds: 0
+  max_increment_seconds: 30
+  max_concurrent_games: 1
+  blacklist: []
+  whitelist: []              # non-empty => ONLY these usernames may challenge you
+
+  # thinking / clock management
+  max_simulations: 1200
+  move_overhead_ms: 350      # network-lag safety margin per move (raise it on slow connections)
+  max_move_time_s: 8.0
+  expected_game_moves: 45
+  opening_temperature: 0.5   # a bit of variety in the first plies
+  opening_temperature_plies: 4
+  reuse_tree: true
+  torch_threads: 2
+  device: cpu
+  model_reload_interval_s: 20
+
+  # learning from live games
+  learn_from_games: true
+  learn_statuses: [mate, resign, stalemate, draw]   # flag/abort results are not trusted as training signal
+  learn_opponent_positions: true
+  save_pgn: true
+
+  greeting: "Hi! I am a self-learning AlphaZero-style bot. Good luck and have fun!"
+  goodbye: "Thanks for the game!"
