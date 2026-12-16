@@ -1,0 +1,209 @@
+[Event "Lichess casual game"]
+[Site "https://lichess.org/ZQs5HTzM"]
+[Date "2026.12.13"]
+[Round "?"]
+[White "LiptonAMG"]
+[Black "ReticentBot"]
+[Result "1-0"]
+[Termination "mate"]
+
+1. d4 g6 2. e4 f5 3. exf5 Na6 4. fxg6 hxg6 5. Bd3 Kf7 6. Qf3+ Kg7 7. Qg4 Nh6 8. Qxg6# 1-0
+
+[Event "Lichess casual game"]
+[Site "https://lichess.org/nXcc1RjI"]
+[Date "2026.12.13"]
+[Round "?"]
+[White "?"]
+[Black "ReticentBot"]
+[Result "0-1"]
+[Termination "mate"]
+
+1. d4 g6 2. e4 f5 3. exf5 Na6 4. Bc4 gxf5 5. Qe2 Nh6 6. Bg5 d5 7. Qe5 Nf7 8. Qe2 dxc4 9. Bf6 c3 10. b3 Nb8 11. Nh3 Nd7 12. Bg5 Nxg5 13. Nxc3 h6 14. O-O Nxh3+ 15. Kh1 Nf4 16. Qb5 c5 17. Rac1 cxd4 18. Na4 Nxg2 19. Qxf5 Bg7 20. Qh5+ Kf8 21. Qf5+ Nf6 22. Qc5 Ne4 23. Qc4 Nh4 24. Rce1 Nd2 25. Qb5 Nxf1 26. Nc5 Ne3 27. Rc1 h5 28. Ne4 Nxc2 29. Rf1 a6 30. Qc5 Bg4 31. Nd2 Nf3 32. Ne4 Na1 33. Kg2 Nxb3 34. Qa3 Nbd2 35. h3 Nxf1 36. hxg4 Rb8 37. gxh5 N1h2 38. Qc5 Ng5 39. Ng3 Nhf3 40. Qc4 Nd2 41. Qc2 Nb1 42. Nf5 Nf3 43. Qe2 Ng1 44. Qd3 Rxh5 45. Kxg1 Rxf5 46. Qc4 Nc3 47. Qxc3 dxc3 48. Kg2 Rd5 49. Kf1 b5 50. Kg2 Bf6 51. Kf1 Qc7 52. Ke1 Re5+ 53. Kd1 Qc6 54. a3 Kf7 55. f4 Rf5 56. a4 bxa4 57. Kc1 Rxf4 58. Kd1 Bg7 59. Ke2 Bf8 60. Ke3 Kg7 61. Kd3 Kg6 62. Ke3 Rg4 63. Kd3 Kh5 64. Ke3 Rg5 65. Kd4 Rg3 66. Ke5 Kh6 67. Kd4 Bg7# 0-1
+
+[Event "Lichess casual game"]
+[Site "https://lichess.org/dDLKGcRa"]
+[Date "2026.12.13"]
+[Round "?"]
+[White "ReticentBot"]
+[Black "?"]
+[Result "0-1"]
+[Termination "mate"]
+
+1. c4 e6 2. f3 d5 3. f4 Nf6 4. cxd5 exd5 5. b4 Bxb4 6. a3 Ba5 7. Nh3 Bxh3 8. gxh3 Ne4 9. Qa4+ Nc6 10. Qd1 Qh4# 0-1
+
+[Event "Lichess casual game"]
+[Site "https://lichess.org/iHG8lzh5"]
+[Date "2026.12.13"]
+[Round "?"]
+[White "?"]
+[Black "ReticentBot"]
+[Result "1-0"]
+[Termination "mate"]
+
+1. e4 e5 2. Nf3 d5 3. exd5 e4 4. Qe2 h6 5. d3 Ke7 6. Qxe4+ Kd6 7. Bf4+ Kc5 8. Qd4+ Kb5 9. Nc3+ Ka5 10. Qa4+ Kb6 11. Qb5# 1-0
+
+[Event "Lichess casual game"]
+[Site "https://lichess.org/HKIPoz4E"]
+[Date "2026.12.13"]
+[Round "?"]
+[White "ReticentBot"]
+[Black "?"]
+[Result "0-1"]
+[Termination "mate"]
+
+1. c4 c5 2. h4 Nc6 3. Nh3 e5 4. b4 cxb4 5. f4 Be7 6. h5 Bh4+ 7. Nf2 Nh6 8. d4 Ng4 9. Qc2 Bxf2+ 10. Kd1 Bxd4 11. e3 Bxa1 12. Ke2 exf4 13. exf4 Nd4+ 14. Kd3 Qa5 15. Qb2 Bxb2 16. c5 Ba1 17. Kc4 Qxa2+ 18. Kxb4 a5# 0-1
+
+[Event "Lichess casual game"]
+[Site "https://lichess.org/M4VW9PQ6"]
+[Date "2026.12.13"]
+[Round "?"]
+[White "ReticentBot"]
+[Black "?"]
+[Result "0-1"]
+[Termination "mate"]
+
+1. Na3 Nf6 2. Rb1 e5 3. d4 exd4 4. Nh3 d5 5. f4 Bxh3 6. gxh3 Ne4 7. Qd3 Qh4+ 8. Kd1 Nf2+ 9. Kd2 Nxd3 10. Kxd3 Qf6 11. e4 dxe4+ 12. Kxe4 Qc6+ 13. Kxd4 Bc5+ 14. Kd3 Qd5+ 15. Ke2 Qe4+ 16. Kd2 Bb4+ 17. c3 Nc6 18. cxb4 O-O-O+ 19. Kc3 Qf3+ 20. Kc4 Rd4+ 21. Kb5 Qd5+ 22. Ka4 Rxb4# 0-1
+
+[Event "Lichess casual game"]
+[Site "https://lichess.org/sXvrrHHK"]
+[Date "2026.12.13"]
+[Round "?"]
+[White "?"]
+[Black "ReticentBot"]
+[Result "1-0"]
+[Termination "mate"]
+
+1. c4 c5 2. Nc3 a6 3. Nf3 Ra7 4. e4 Qc7 5. d4 f5 6. Nd5 Qd8 7. Ne5 cxd4 8. Qh5+ g6 9. Nxg6 Bg7 10. Nxh8+ Kf8 11. Qf7# 1-0
+
+[Event "Lichess casual game"]
+[Site "https://lichess.org/UydDJEmc"]
+[Date "2026.12.13"]
+[Round "?"]
+[White "ReticentBot"]
+[Black "?"]
+[Result "0-1"]
+[Termination "mate"]
+
+1. c4 g6 2. h4 h5 3. Nh3 Bg7 4. Ng5 c5 5. Qc2 b6 6. g4 hxg4 7. d3 Bb7 8. e3 Bxh1 9. d4 Nc6 10. d5 Ne5 11. Nd2 Rxh4 12. Nh7 Rxh7 13. e4 Nf6 14. f4 gxf3 15. Nxf3 Nxf3+ 16. Kf2 Rh2+ 17. Kg3 Nh5+ 18. Kg4 Rh4# 0-1
+
+[Event "Lichess casual game"]
+[Site "https://lichess.org/yYPSWpae"]
+[Date "2026.12.13"]
+[Round "?"]
+[White "?"]
+[Black "ReticentBot"]
+[Result "1-0"]
+[Termination "mate"]
+
+1. d4 h5 2. Nf3 f5 3. Bf4 Na6 4. h4 Kf7 5. Qd3 c6 6. e3 Nb8 7. a3 a6 8. Nc3 Ke6 9. a4 Ra7 10. b4 Kf6 11. Ne5 d6 12. Bg5+ Ke6 13. Ng6 b6 14. Nxh8 Qc7 15. Ng6 f4 16. g3 fxe3 17. Rd1 e2 18. Nxe2 Kd7 19. Nef4 e5 20. dxe5 Nh6 21. Qc4 d5 22. c3 Ke8 23. Qa2 Bf5 24. Bd3 Bxd3 25. Rxd3 Ng4 26. e6 Ne5 27. Re3 Nxg6 28. Nxg6 b5 29. Rf3 Bd6 30. Rf7 bxa4 31. Nf4 Qb6 32. Qc2 Be5 33. b5 Qxb5 34. Rf5 a3 35. Nxh5 Rb7 36. Rxe5 g6 37. Nf6+ Kf8 38. g4 Nd7 39. exd7 Rxd7 40. Nxd7+ Kg8 41. Qxg6+ Kh8 42. Bf6# 1-0
+
+[Event "Lichess casual game"]
+[Site "https://lichess.org/ZvQuLXHd"]
+[Date "2026.12.13"]
+[Round "?"]
+[White "?"]
+[Black "ReticentBot"]
+[Result "1-0"]
+[Termination "mate"]
+
+1. e4 c6 2. Nf3 Qb6 3. c3 g6 4. b4 Qd8 5. Na3 h6 6. Nc2 a6 7. Ne3 Rh7 8. a4 Nf6 9. e5 Ne4 10. Nc4 Qc7 11. Qc2 b6 12. d3 c5 13. g3 Nxc3 14. Qxc3 f5 15. a5 cxb4 16. Qxb4 bxa5 17. Qd2 Qc5 18. h4 f4 19. Qxf4 Rh8 20. Ba3 Qb5 21. Bh3 Bg7 22. Nd4 Qa4 23. Qg4 h5 24. Qe4 Rg8 25. Qd5 e6 26. Qc5 Nc6 27. Bxe6 Nxe5 28. Qe7# 1-0
+
+[Event "Lichess casual game"]
+[Site "https://lichess.org/BOP9Qh5G"]
+[Date "2026.12.13"]
+[Round "?"]
+[White "ReticentBot"]
+[Black "?"]
+[Result "0-1"]
+[Termination "mate"]
+
+1. c4 e5 2. Qc2 Bc5 3. d3 c6 4. Nf3 d6 5. a3 h6 6. e3 Bf5 7. e4 Bd7 8. Ra2 Na6 9. h3 Be6 10. b4 Bd4 11. b5 cxb5 12. cxb5 Rc8 13. bxa6 Bb3 14. Qxb3 Rxc1+ 15. Kd2 Rc6 16. axb7 Rb6 17. Qc2 Rxb7 18. Kc1 Rc7 19. Nxd4 exd4 20. e5 Qg5+ 21. Nd2 Qe7 22. exd6 Qxd6 23. Ne4 Qb6 24. Kd2 Qa5+ 25. Kd1 Rxc2 26. Kxc2 Qd5 27. Kb2 a5 28. h4 h5 29. Kc1 Qxa2 30. Nc5 Rh6 31. Nb7 Rb6 32. Nc5 Rb1# 0-1
+
+[Event "Lichess casual game"]
+[Site "https://lichess.org/GqVnxZaq"]
+[Date "2026.12.13"]
+[Round "?"]
+[White "ReticentBot"]
+[Black "?"]
+[Result "0-1"]
+[Termination "mate"]
+
+1. c4 d5 2. cxd5 Qxd5 3. Qc2 Bf5 4. d3 e5 5. e4 Qa5+ 6. Kd1 Bd7 7. Bg5 f6 8. Bd2 Bb4 9. Qc1 c5 10. Be3 Qb5 11. a3 Qa5 12. axb4 Qxa1 13. bxc5 Qa2 14. Nc3 Qf7 15. c6 bxc6 16. Na4 Be6 17. Nc5 Bc8 18. Nb7 Bxb7 19. b4 Na6 20. Ke2 Nxb4 21. h4 Nxd3 22. Kxd3 h5 23. Kc3 Rd8 24. Be2 Qa2 25. Qc2 Qa3+ 26. Kc4 Ba6# 0-1
+
+[Event "Lichess casual game"]
+[Site "https://lichess.org/gPAS5eWY"]
+[Date "2026.12.13"]
+[Round "?"]
+[White "ReticentBot"]
+[Black "?"]
+[Result "0-1"]
+[Termination "mate"]
+
+1. c4 Nf6 2. c5 e5 3. g3 Bxc5 4. Nh3 d5 5. b4 Bxb4 6. a3 Bc5 7. f4 Qe7 8. fxe5 Qxe5 9. Qc2 Bxh3 10. Bxh3 Qxa1 11. Kf1 Qd4 12. e3 Qe4 13. d3 Qxh1+ 14. Kf2 Ng4+ 15. Bxg4 Qxh2+ 16. Kf3 Qxc2 17. Bb2 Qxb2 18. e4 Qf2# 0-1
+
+[Event "Lichess casual game"]
+[Site "https://lichess.org/LD9WWuj1"]
+[Date "2026.12.13"]
+[Round "?"]
+[White "?"]
+[Black "ReticentBot"]
+[Result "0-1"]
+[Termination "outoftime"]
+
+1. d4 h5 2. c4 Nh6 3. Nc3 g6 4. h3 c6 5. e4 a6 6. Be3 h4 7. Nf3 Ng8 8. Qb3 b5 9. Be2 bxc4 10. Bxc4 d5 11. exd5 cxd5 12. Bxd5 e6 13. Bxa8 Ne7 14. Qxb8 Bd7 15. Qxd8+ Kxd8 16. Bg5 e5 17. Nxe5 Rh5 18. Nxf7+ Ke8 19. Nd6+ Kd8 20. Bf3 Rxg5 21. Nf7+ Ke8 22. Nxg5 Bh6 23. Nge4 Nf5 24. Nf6+ Kf8 25. Nxd7+ Kg8 26. Ne2 Nxd4 27. Nxd4 Kh8 28. Ne6 Kg8 29. a3 Kf7 0-1
+
+[Event "Lichess casual game"]
+[Site "https://lichess.org/wCp2dsr9"]
+[Date "2026.12.13"]
+[Round "?"]
+[White "ReticentBot"]
+[Black "?"]
+[Result "0-1"]
+[Termination "mate"]
+
+1. e4 e6 2. Nf3 d5 3. e5 c5 4. Ke2 Nc6 5. Ke3 c4 6. Nc3 Nh6 7. Ne4 dxe4 8. Kxe4 Ng4 9. b4 b5 10. h3 Ngxe5 11. Nxe5 Nxb4 12. h4 Qd6 13. Nxf7 Bb7+ 14. Ke3 Kxf7 15. f4 Kg8 16. h5 a5 17. a3 Rd8 18. axb4 axb4 19. Ke2 Qc6 20. c3 Rd3 21. cxb4 h6 22. Qc2 e5 23. Qxd3 cxd3+ 24. Kxd3 exf4 25. Kd4 Bxb4 26. Rh3 Qd5# 0-1
+
+[Event "Lichess casual game"]
+[Site "https://lichess.org/xeFSlqC3"]
+[Date "2026.12.13"]
+[Round "?"]
+[White "?"]
+[Black "ReticentBot"]
+[Result "1-0"]
+[Termination "mate"]
+
+1. Nf3 g5 2. e4 e6 3. Nc3 d5 4. Ne5 f5 5. Qh5+ Ke7 6. d3 Nc6 7. Qf7+ Kd6 8. Bxg5 fxe4 9. f4 Nxe5 10. fxe5+ Kxe5 11. Qf4+ Kd4 12. dxe4 Bd7 13. h4 Kc5 14. O-O-O Bg7 15. e5 Bf8 16. a3 Bg7 17. b3 Ne7 18. Kb2 Ng6 19. Qb4+ Kc6 20. Qb5# 1-0
+
+[Event "Lichess casual game"]
+[Site "https://lichess.org/U1831WZi"]
+[Date "2026.12.13"]
+[Round "?"]
+[White "ReticentBot"]
+[Black "?"]
+[Result "0-1"]
+[Termination "mate"]
+
+1. g4 b6 2. f4 Bb7 3. Bg2 Bxg2 4. Na3 e5 5. fxe5 Qh4# 0-1
+
+[Event "Lichess casual game"]
+[Site "https://lichess.org/60GirQri"]
+[Date "2026.12.13"]
+[Round "?"]
+[White "?"]
+[Black "ReticentBot"]
+[Result "1-0"]
+[Termination "mate"]
+
+1. e4 g5 2. d4 d5 3. e5 Be6 4. Bxg5 f6 5. exf6 exf6 6. Bh4 Bb4+ 7. c3 Bc5 8. dxc5 Nd7 9. Bb5 c6 10. Be2 Bg4 11. Qd4 Bxe2 12. Nxe2 f5 13. O-O Nh6 14. Bxd8 Ng4 15. Qxh8+ Kf7 16. g3 Kg6 17. f3 Ne3 18. Qe8+ Kg7 19. Qxd7+ Kg6 20. Re1 Rxd8 21. Nf4+ Kh6 22. Qe6+ Kg5 23. h4# 1-0
+
+[Event "Lichess casual game"]
+[Site "https://lichess.org/om3y4poV"]
+[Date "2026.12.13"]
+[Round "?"]
+[White "?"]
+[Black "ReticentBot"]
+[Result "1-0"]
+[Termination "mate"]
+
+1. e4 f6 2. f4 e5 3. Nf3 Nc6 4. Bc4 g5 5. fxg5 Nb4 6. gxf6 Nxf6 7. d4 exd4 8. O-O Nxa2 9. Rxa2 Bc5 10. Nxd4 Nh5 11. Be3 Ke7 12. Qg4 Rf8 13. Nc3 c6 14. Raa1 Bxd4 15. Bxd4 Rb8 16. Rae1 b5 17. Ba2 c5 18. Qg5+ Kd6 19. Rf6+ Rxf6 20. Qxc5# 1-0
+
