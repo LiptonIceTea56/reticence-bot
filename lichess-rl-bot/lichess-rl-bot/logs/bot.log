@@ -1,0 +1,600 @@
+2026-12-13 21:11:13,566 INFO    [MainThread] src.lichess_bot: Logged in as BOT account ReticentBot
+2026-12-13 21:11:13,614 INFO    [MainThread] src.lichess_bot: Loaded best model: version 1
+2026-12-13 21:11:13,615 INFO    [MainThread] src.lichess_bot: Listening for challenges (max 1 concurrent game(s))...
+2026-12-13 21:11:38,123 INFO    [MainThread] src.lichess_bot: Accepting challenge ZQs5HTzM from LiptonAMG (rapid, casual)
+2026-12-13 21:11:38,616 INFO    [game-ZQs5HTzM] src.lichess_bot: Game ZQs5HTzM started: black vs LiptonAMG (casual, rapid)
+2026-12-13 21:11:40,447 INFO    [game-ZQs5HTzM] src.lichess_bot: Game ZQs5HTzM: opponent gone (False)
+2026-12-13 21:11:44,093 INFO    [game-ZQs5HTzM] src.lichess_bot: Game ZQs5HTzM ply 1: g6 | 1200 sims 3.10s (budget 8.00s, clock 600.0s) | value -0.01 | 386 nps
+2026-12-13 21:11:56,061 INFO    [game-ZQs5HTzM] src.lichess_bot: Game ZQs5HTzM ply 3: f5 | 1200 sims 3.73s (budget 8.00s, clock 600.0s) | value +0.00 | 321 nps
+2026-12-13 21:12:05,161 INFO    [game-ZQs5HTzM] src.lichess_bot: Game ZQs5HTzM ply 5: Na6 | 1200 sims 3.80s (budget 8.00s, clock 601.2s) | value -0.04 | 315 nps
+2026-12-13 21:12:18,444 INFO    [game-ZQs5HTzM] src.lichess_bot: Game ZQs5HTzM ply 7: hxg6 | 1200 sims 6.64s (budget 8.00s, clock 602.3s) | value +0.07 | 180 nps
+2026-12-13 21:12:29,629 INFO    [game-ZQs5HTzM] src.lichess_bot: Game ZQs5HTzM ply 9: Kf7 | 1200 sims 4.65s (budget 8.00s, clock 600.4s) | value +0.12 | 257 nps
+2026-12-13 21:12:34,752 INFO    [game-ZQs5HTzM] src.lichess_bot: Game ZQs5HTzM ply 11: Kg7 | 1200 sims 3.22s (budget 8.00s, clock 600.7s) | value +0.06 | 372 nps
+2026-12-13 21:12:43,288 INFO    [game-ZQs5HTzM] src.lichess_bot: Game ZQs5HTzM ply 13: Nh6 | 1200 sims 3.47s (budget 8.00s, clock 602.4s) | value +0.15 | 345 nps
+2026-12-13 21:12:45,006 INFO    [game-ZQs5HTzM] src.lichess_bot: Game ZQs5HTzM finished: status=mate winner=white -> loss (15 plies)
+2026-12-13 21:12:45,118 INFO    [game-ZQs5HTzM] src.lichess_bot: Stored 15 positions from game ZQs5HTzM -> live_01797192765111083100_968_c51af1.npz
+2026-12-13 21:21:28,460 INFO    [game-nXcc1RjI] src.lichess_bot: Game nXcc1RjI started: black vs ? (casual, correspondence)
+2026-12-13 21:21:33,283 INFO    [game-nXcc1RjI] src.lichess_bot: Game nXcc1RjI ply 1: g6 | 1200 sims 3.27s (budget 8.00s, clock 2147483.6s) | value -0.01 | 366 nps
+2026-12-13 21:21:38,048 INFO    [game-nXcc1RjI] src.lichess_bot: Game nXcc1RjI ply 3: f5 | 1200 sims 3.05s (budget 8.00s, clock 2147483.6s) | value +0.00 | 393 nps
+2026-12-13 21:21:43,363 INFO    [game-nXcc1RjI] src.lichess_bot: Game nXcc1RjI ply 5: Na6 | 1200 sims 3.22s (budget 8.00s, clock 2147483.6s) | value -0.04 | 372 nps
+2026-12-13 21:21:48,763 INFO    [game-nXcc1RjI] src.lichess_bot: Game nXcc1RjI ply 7: gxf5 | 1200 sims 2.99s (budget 8.00s, clock 2147483.6s) | value +0.05 | 401 nps
+2026-12-13 21:21:53,559 INFO    [game-nXcc1RjI] src.lichess_bot: Game nXcc1RjI ply 9: Nh6 | 1200 sims 1.71s (budget 8.00s, clock 2147483.6s) | value -0.03 | 703 nps
+2026-12-13 21:22:01,667 INFO    [game-nXcc1RjI] src.lichess_bot: Game nXcc1RjI ply 11: d5 | 1200 sims 3.46s (budget 8.00s, clock 2147483.6s) | value +0.05 | 347 nps
+2026-12-13 21:22:10,034 INFO    [game-nXcc1RjI] src.lichess_bot: Game nXcc1RjI ply 13: Nf7 | 1200 sims 3.35s (budget 8.00s, clock 2147483.6s) | value +0.35 | 358 nps
+2026-12-13 21:22:17,207 INFO    [game-nXcc1RjI] src.lichess_bot: Game nXcc1RjI ply 15: dxc4 | 1200 sims 3.41s (budget 8.00s, clock 2147483.6s) | value +0.29 | 351 nps
+2026-12-13 21:22:25,910 INFO    [game-nXcc1RjI] src.lichess_bot: Game nXcc1RjI ply 17: c3 | 1200 sims 3.25s (budget 8.00s, clock 2147483.6s) | value +0.41 | 369 nps
+2026-12-13 21:22:32,209 INFO    [game-nXcc1RjI] src.lichess_bot: Game nXcc1RjI ply 19: Nb8 | 1200 sims 3.34s (budget 8.00s, clock 2147483.6s) | value +0.45 | 358 nps
+2026-12-13 21:22:38,524 INFO    [game-nXcc1RjI] src.lichess_bot: Game nXcc1RjI ply 21: Nd7 | 1200 sims 1.89s (budget 8.00s, clock 2147483.6s) | value +0.47 | 635 nps
+2026-12-13 21:22:46,888 INFO    [game-nXcc1RjI] src.lichess_bot: Game nXcc1RjI ply 23: Nxg5 | 1200 sims 3.25s (budget 8.00s, clock 2147483.6s) | value +0.52 | 368 nps
+2026-12-13 21:22:54,896 INFO    [game-nXcc1RjI] src.lichess_bot: Game nXcc1RjI ply 25: h6 | 1200 sims 3.44s (budget 8.00s, clock 2147483.6s) | value +0.49 | 348 nps
+2026-12-13 21:23:01,684 INFO    [game-nXcc1RjI] src.lichess_bot: Game nXcc1RjI ply 27: Nxh3+ | 1200 sims 3.19s (budget 8.00s, clock 2147483.6s) | value +0.44 | 375 nps
+2026-12-13 21:23:08,940 INFO    [game-nXcc1RjI] src.lichess_bot: Game nXcc1RjI ply 29: Nf4 | 1200 sims 3.34s (budget 8.00s, clock 2147483.6s) | value +0.68 | 359 nps
+2026-12-13 21:23:14,346 INFO    [game-nXcc1RjI] src.lichess_bot: Game nXcc1RjI ply 31: c5 | 1200 sims 3.22s (budget 8.00s, clock 2147483.6s) | value +0.79 | 372 nps
+2026-12-13 21:23:21,340 INFO    [game-nXcc1RjI] src.lichess_bot: Game nXcc1RjI ply 33: cxd4 | 1200 sims 3.19s (budget 8.00s, clock 2147483.6s) | value +0.83 | 375 nps
+2026-12-13 21:23:29,110 INFO    [game-nXcc1RjI] src.lichess_bot: Game nXcc1RjI ply 35: Nxg2 | 1200 sims 3.11s (budget 8.00s, clock 2147483.6s) | value +0.88 | 386 nps
+2026-12-13 21:23:36,371 INFO    [game-nXcc1RjI] src.lichess_bot: Game nXcc1RjI ply 37: Bg7 | 1200 sims 2.99s (budget 8.00s, clock 2147483.6s) | value +0.81 | 401 nps
+2026-12-13 21:23:39,579 INFO    [game-nXcc1RjI] src.lichess_bot: Game nXcc1RjI ply 39: Kf8 | 0 sims 0.02s (budget 8.00s, clock 2147483.6s) | value +0.91 | 0 nps
+2026-12-13 21:23:45,992 INFO    [game-nXcc1RjI] src.lichess_bot: Game nXcc1RjI ply 41: Nf6 | 1200 sims 3.05s (budget 8.00s, clock 2147483.6s) | value +0.79 | 393 nps
+2026-12-13 21:23:52,880 INFO    [game-nXcc1RjI] src.lichess_bot: Game nXcc1RjI ply 43: Ne4 | 1200 sims 3.16s (budget 8.00s, clock 2147483.6s) | value +0.84 | 380 nps
+2026-12-13 21:23:59,363 INFO    [game-nXcc1RjI] src.lichess_bot: Game nXcc1RjI ply 45: Nh4 | 1200 sims 3.30s (budget 8.00s, clock 2147483.6s) | value +0.84 | 363 nps
+2026-12-13 21:24:05,932 INFO    [game-nXcc1RjI] src.lichess_bot: Game nXcc1RjI ply 47: Nd2 | 1200 sims 3.40s (budget 8.00s, clock 2147483.6s) | value +0.89 | 353 nps
+2026-12-13 21:24:12,026 INFO    [game-nXcc1RjI] src.lichess_bot: Game nXcc1RjI ply 49: Nxf1 | 1200 sims 3.15s (budget 8.00s, clock 2147483.6s) | value +0.94 | 380 nps
+2026-12-13 21:24:19,386 INFO    [game-nXcc1RjI] src.lichess_bot: Game nXcc1RjI ply 51: Ne3 | 1200 sims 3.17s (budget 8.00s, clock 2147483.6s) | value +0.94 | 378 nps
+2026-12-13 21:24:26,350 INFO    [game-nXcc1RjI] src.lichess_bot: Game nXcc1RjI ply 53: h5 | 1200 sims 2.95s (budget 8.00s, clock 2147483.6s) | value +0.93 | 406 nps
+2026-12-13 21:24:33,695 INFO    [game-nXcc1RjI] src.lichess_bot: Game nXcc1RjI ply 55: Nxc2 | 1200 sims 3.01s (budget 8.00s, clock 2147483.6s) | value +0.96 | 399 nps
+2026-12-13 21:24:42,325 INFO    [game-nXcc1RjI] src.lichess_bot: Game nXcc1RjI ply 57: a6 | 1200 sims 4.52s (budget 8.00s, clock 2147483.6s) | value +0.94 | 265 nps
+2026-12-13 21:24:47,572 INFO    [game-nXcc1RjI] src.lichess_bot: Game nXcc1RjI ply 59: Bg4 | 1200 sims 3.19s (budget 8.00s, clock 2147483.6s) | value +0.93 | 375 nps
+2026-12-13 21:24:54,426 INFO    [game-nXcc1RjI] src.lichess_bot: Game nXcc1RjI ply 61: Nf3 | 1200 sims 3.12s (budget 8.00s, clock 2147483.6s) | value +0.95 | 384 nps
+2026-12-13 21:25:00,050 INFO    [game-nXcc1RjI] src.lichess_bot: Game nXcc1RjI ply 63: Na1 | 1200 sims 3.08s (budget 8.00s, clock 2147483.6s) | value +0.95 | 389 nps
+2026-12-13 21:25:06,182 INFO    [game-nXcc1RjI] src.lichess_bot: Game nXcc1RjI ply 65: Nxb3 | 1200 sims 3.21s (budget 8.00s, clock 2147483.6s) | value +0.92 | 373 nps
+2026-12-13 21:25:12,481 INFO    [game-nXcc1RjI] src.lichess_bot: Game nXcc1RjI ply 67: Nbd2 | 1200 sims 3.08s (budget 8.00s, clock 2147483.6s) | value +0.95 | 389 nps
+2026-12-13 21:25:17,444 INFO    [game-nXcc1RjI] src.lichess_bot: Game nXcc1RjI ply 69: Nxf1 | 1200 sims 3.15s (budget 8.00s, clock 2147483.6s) | value +0.97 | 381 nps
+2026-12-13 21:25:22,549 INFO    [game-nXcc1RjI] src.lichess_bot: Game nXcc1RjI ply 71: Rb8 | 1200 sims 3.30s (budget 8.00s, clock 2147483.6s) | value +0.97 | 363 nps
+2026-12-13 21:25:29,221 INFO    [game-nXcc1RjI] src.lichess_bot: Game nXcc1RjI ply 73: N1h2 | 1200 sims 2.97s (budget 8.00s, clock 2147483.6s) | value +0.96 | 403 nps
+2026-12-13 21:25:35,123 INFO    [game-nXcc1RjI] src.lichess_bot: Game nXcc1RjI ply 75: Ng5 | 1200 sims 3.12s (budget 8.00s, clock 2147483.6s) | value +0.97 | 384 nps
+2026-12-13 21:25:40,671 INFO    [game-nXcc1RjI] src.lichess_bot: Game nXcc1RjI ply 77: Nhf3 | 1200 sims 3.06s (budget 8.00s, clock 2147483.6s) | value +0.99 | 391 nps
+2026-12-13 21:25:46,545 INFO    [game-nXcc1RjI] src.lichess_bot: Game nXcc1RjI ply 79: Nd2 | 1200 sims 2.98s (budget 8.00s, clock 2147483.6s) | value +0.97 | 402 nps
+2026-12-13 21:25:51,551 INFO    [game-nXcc1RjI] src.lichess_bot: Game nXcc1RjI ply 81: Nb1 | 1200 sims 2.32s (budget 8.00s, clock 2147483.6s) | value +0.98 | 516 nps
+2026-12-13 21:25:56,820 INFO    [game-nXcc1RjI] src.lichess_bot: Game nXcc1RjI ply 83: Nf3 | 1200 sims 1.75s (budget 8.00s, clock 2147483.6s) | value +0.95 | 684 nps
+2026-12-13 21:26:01,404 INFO    [game-nXcc1RjI] src.lichess_bot: Game nXcc1RjI ply 85: Ng1 | 1200 sims 1.77s (budget 8.00s, clock 2147483.6s) | value +0.96 | 677 nps
+2026-12-13 21:26:06,144 INFO    [game-nXcc1RjI] src.lichess_bot: Game nXcc1RjI ply 87: Rxh5 | 1200 sims 1.76s (budget 8.00s, clock 2147483.6s) | value +0.93 | 681 nps
+2026-12-13 21:26:10,537 INFO    [game-nXcc1RjI] src.lichess_bot: Game nXcc1RjI ply 89: Rxf5 | 1200 sims 2.33s (budget 8.00s, clock 2147483.6s) | value +0.97 | 514 nps
+2026-12-13 21:26:16,828 INFO    [game-nXcc1RjI] src.lichess_bot: Game nXcc1RjI ply 91: Nc3 | 1200 sims 3.11s (budget 8.00s, clock 2147483.6s) | value +0.99 | 385 nps
+2026-12-13 21:26:21,413 INFO    [game-nXcc1RjI] src.lichess_bot: Game nXcc1RjI ply 93: dxc3 | 1200 sims 2.98s (budget 8.00s, clock 2147483.6s) | value +0.99 | 403 nps
+2026-12-13 21:26:26,776 INFO    [game-nXcc1RjI] src.lichess_bot: Game nXcc1RjI ply 95: Rd5 | 1200 sims 3.03s (budget 8.00s, clock 2147483.6s) | value +0.99 | 395 nps
+2026-12-13 21:26:32,940 INFO    [game-nXcc1RjI] src.lichess_bot: Game nXcc1RjI ply 97: b5 | 1200 sims 3.09s (budget 8.00s, clock 2147483.6s) | value +0.99 | 388 nps
+2026-12-13 21:26:38,942 INFO    [game-nXcc1RjI] src.lichess_bot: Game nXcc1RjI ply 99: Bf6 | 1200 sims 2.98s (budget 8.00s, clock 2147483.6s) | value +0.99 | 402 nps
+2026-12-13 21:26:43,735 INFO    [game-nXcc1RjI] src.lichess_bot: Game nXcc1RjI ply 101: Qc7 | 1200 sims 2.95s (budget 8.00s, clock 2147483.6s) | value +0.99 | 407 nps
+2026-12-13 21:26:49,806 INFO    [game-nXcc1RjI] src.lichess_bot: Game nXcc1RjI ply 103: Re5+ | 1200 sims 4.64s (budget 8.00s, clock 2147483.6s) | value +0.99 | 258 nps
+2026-12-13 21:26:55,653 INFO    [game-nXcc1RjI] src.lichess_bot: Game nXcc1RjI ply 105: Qc6 | 1200 sims 3.15s (budget 8.00s, clock 2147483.6s) | value +0.99 | 381 nps
+2026-12-13 21:27:01,594 INFO    [game-nXcc1RjI] src.lichess_bot: Game nXcc1RjI ply 107: Kf7 | 1200 sims 4.39s (budget 8.00s, clock 2147483.6s) | value +0.98 | 273 nps
+2026-12-13 21:27:06,269 INFO    [game-nXcc1RjI] src.lichess_bot: Game nXcc1RjI ply 109: Rf5 | 1200 sims 2.98s (budget 8.00s, clock 2147483.6s) | value +0.96 | 402 nps
+2026-12-13 21:27:11,687 INFO    [game-nXcc1RjI] src.lichess_bot: Game nXcc1RjI ply 111: bxa4 | 1200 sims 3.08s (budget 8.00s, clock 2147483.6s) | value +0.97 | 390 nps
+2026-12-13 21:27:16,275 INFO    [game-nXcc1RjI] src.lichess_bot: Game nXcc1RjI ply 113: Rxf4 | 1200 sims 3.28s (budget 8.00s, clock 2147483.6s) | value +0.98 | 365 nps
+2026-12-13 21:27:21,464 INFO    [game-nXcc1RjI] src.lichess_bot: Game nXcc1RjI ply 115: Bg7 | 1200 sims 3.02s (budget 8.00s, clock 2147483.6s) | value +0.98 | 397 nps
+2026-12-13 21:27:26,380 INFO    [game-nXcc1RjI] src.lichess_bot: Game nXcc1RjI ply 117: Bf8 | 1200 sims 3.04s (budget 8.00s, clock 2147483.6s) | value +0.98 | 394 nps
+2026-12-13 21:27:31,287 INFO    [game-nXcc1RjI] src.lichess_bot: Game nXcc1RjI ply 119: Kg7 | 1200 sims 2.95s (budget 8.00s, clock 2147483.6s) | value +0.99 | 406 nps
+2026-12-13 21:27:35,809 INFO    [game-nXcc1RjI] src.lichess_bot: Game nXcc1RjI ply 121: Kg6 | 1200 sims 3.01s (budget 8.00s, clock 2147483.6s) | value +0.98 | 398 nps
+2026-12-13 21:27:40,848 INFO    [game-nXcc1RjI] src.lichess_bot: Game nXcc1RjI ply 123: Rg4 | 1200 sims 3.22s (budget 8.00s, clock 2147483.6s) | value +0.99 | 372 nps
+2026-12-13 21:27:45,131 INFO    [game-nXcc1RjI] src.lichess_bot: Game nXcc1RjI ply 125: Kh5 | 1200 sims 3.00s (budget 8.00s, clock 2147483.6s) | value +0.99 | 400 nps
+2026-12-13 21:27:50,087 INFO    [game-nXcc1RjI] src.lichess_bot: Game nXcc1RjI ply 127: Rg5 | 1200 sims 3.18s (budget 8.00s, clock 2147483.6s) | value +0.99 | 377 nps
+2026-12-13 21:27:55,060 INFO    [game-nXcc1RjI] src.lichess_bot: Game nXcc1RjI ply 129: Rg3 | 1200 sims 2.97s (budget 8.00s, clock 2147483.6s) | value +0.98 | 403 nps
+2026-12-13 21:28:00,188 INFO    [game-nXcc1RjI] src.lichess_bot: Game nXcc1RjI ply 131: Kh6 | 1200 sims 3.22s (budget 8.00s, clock 2147483.6s) | value +0.98 | 372 nps
+2026-12-13 21:28:04,923 INFO    [game-nXcc1RjI] src.lichess_bot: Game nXcc1RjI ply 133: Bg7# | 1200 sims 3.01s (budget 8.00s, clock 2147483.6s) | value +0.97 | 398 nps
+2026-12-13 21:28:04,997 INFO    [game-nXcc1RjI] src.lichess_bot: Game nXcc1RjI finished: status=mate winner=black -> win (134 plies)
+2026-12-13 21:28:05,158 INFO    [game-nXcc1RjI] src.lichess_bot: Stored 134 positions from game nXcc1RjI -> live_01797193685148849900_968_1812a9.npz
+2026-12-13 21:28:32,750 INFO    [game-dDLKGcRa] src.lichess_bot: Game dDLKGcRa started: white vs ? (casual, correspondence)
+2026-12-13 21:28:36,002 INFO    [game-dDLKGcRa] src.lichess_bot: Game dDLKGcRa ply 0: c4 | 1200 sims 3.19s (budget 8.00s, clock 2147483.6s) | value +0.07 | 376 nps
+2026-12-13 21:28:41,733 INFO    [game-dDLKGcRa] src.lichess_bot: Game dDLKGcRa ply 2: f3 | 1200 sims 3.02s (budget 8.00s, clock 2147483.6s) | value +0.28 | 396 nps
+2026-12-13 21:28:46,450 INFO    [game-dDLKGcRa] src.lichess_bot: Game dDLKGcRa ply 4: f4 | 1200 sims 1.76s (budget 8.00s, clock 2147483.6s) | value +0.02 | 680 nps
+2026-12-13 21:28:52,633 INFO    [game-dDLKGcRa] src.lichess_bot: Game dDLKGcRa ply 6: cxd5 | 1200 sims 3.09s (budget 8.00s, clock 2147483.6s) | value +0.04 | 388 nps
+2026-12-13 21:28:59,940 INFO    [game-dDLKGcRa] src.lichess_bot: Game dDLKGcRa ply 8: b4 | 1200 sims 3.40s (budget 8.00s, clock 2147483.6s) | value +0.01 | 353 nps
+2026-12-13 21:29:06,766 INFO    [game-dDLKGcRa] src.lichess_bot: Game dDLKGcRa ply 10: a3 | 1200 sims 3.57s (budget 8.00s, clock 2147483.6s) | value +0.07 | 335 nps
+2026-12-13 21:29:16,180 INFO    [game-dDLKGcRa] src.lichess_bot: Game dDLKGcRa ply 12: Nh3 | 1200 sims 3.17s (budget 8.00s, clock 2147483.6s) | value +0.04 | 378 nps
+2026-12-13 21:29:25,809 INFO    [game-dDLKGcRa] src.lichess_bot: Game dDLKGcRa ply 14: gxh3 | 1200 sims 3.46s (budget 8.00s, clock 2147483.6s) | value +0.13 | 346 nps
+2026-12-13 21:29:33,918 INFO    [game-dDLKGcRa] src.lichess_bot: Game dDLKGcRa ply 16: Qa4+ | 1200 sims 3.02s (budget 8.00s, clock 2147483.6s) | value +0.19 | 396 nps
+2026-12-13 21:29:42,466 INFO    [game-dDLKGcRa] src.lichess_bot: Game dDLKGcRa ply 18: Qd1 | 1200 sims 4.14s (budget 8.00s, clock 2147483.6s) | value +0.25 | 289 nps
+2026-12-13 21:29:44,965 INFO    [game-dDLKGcRa] src.lichess_bot: Game dDLKGcRa finished: status=mate winner=black -> loss (20 plies)
+2026-12-13 21:29:45,059 INFO    [game-dDLKGcRa] src.lichess_bot: Stored 20 positions from game dDLKGcRa -> live_01797193785052462100_968_58eb05.npz
+2026-12-13 21:29:48,158 INFO    [game-iHG8lzh5] src.lichess_bot: Game iHG8lzh5 started: black vs ? (casual, correspondence)
+2026-12-13 21:29:53,130 INFO    [game-iHG8lzh5] src.lichess_bot: Game iHG8lzh5 ply 1: e5 | 1200 sims 3.12s (budget 8.00s, clock 2147483.6s) | value +0.07 | 384 nps
+2026-12-13 21:29:57,812 INFO    [game-iHG8lzh5] src.lichess_bot: Game iHG8lzh5 ply 3: d5 | 1200 sims 3.02s (budget 8.00s, clock 2147483.6s) | value +0.08 | 397 nps
+2026-12-13 21:30:03,393 INFO    [game-iHG8lzh5] src.lichess_bot: Game iHG8lzh5 ply 5: e4 | 1200 sims 3.35s (budget 8.00s, clock 2147483.6s) | value +0.16 | 358 nps
+2026-12-13 21:30:09,912 INFO    [game-iHG8lzh5] src.lichess_bot: Game iHG8lzh5 ply 7: h6 | 1200 sims 3.58s (budget 8.00s, clock 2147483.6s) | value +0.06 | 335 nps
+2026-12-13 21:30:16,525 INFO    [game-iHG8lzh5] src.lichess_bot: Game iHG8lzh5 ply 9: Ke7 | 1200 sims 3.41s (budget 8.00s, clock 2147483.6s) | value -0.04 | 351 nps
+2026-12-13 21:30:25,579 INFO    [game-iHG8lzh5] src.lichess_bot: Game iHG8lzh5 ply 11: Kd6 | 1200 sims 3.56s (budget 8.00s, clock 2147483.6s) | value +0.06 | 336 nps
+2026-12-13 21:30:34,784 INFO    [game-iHG8lzh5] src.lichess_bot: Game iHG8lzh5 ply 13: Kc5 | 1200 sims 3.30s (budget 8.00s, clock 2147483.6s) | value +0.17 | 363 nps
+2026-12-13 21:30:38,633 INFO    [game-iHG8lzh5] src.lichess_bot: Game iHG8lzh5 ply 15: Kb5 | 0 sims 0.03s (budget 8.00s, clock 2147483.6s) | value +0.31 | 0 nps
+2026-12-13 21:30:45,132 INFO    [game-iHG8lzh5] src.lichess_bot: Game iHG8lzh5 ply 17: Ka5 | 1200 sims 3.26s (budget 8.00s, clock 2147483.6s) | value +0.00 | 367 nps
+2026-12-13 21:30:49,108 INFO    [game-iHG8lzh5] src.lichess_bot: Game iHG8lzh5 ply 19: Kb6 | 0 sims 0.04s (budget 8.00s, clock 2147483.6s) | value +0.13 | 0 nps
+2026-12-13 21:30:52,936 INFO    [game-iHG8lzh5] src.lichess_bot: Game iHG8lzh5 finished: status=mate winner=white -> loss (21 plies)
+2026-12-13 21:30:53,036 INFO    [game-iHG8lzh5] src.lichess_bot: Stored 21 positions from game iHG8lzh5 -> live_01797193853017929900_968_ea9623.npz
+2026-12-13 21:30:54,849 INFO    [game-HKIPoz4E] src.lichess_bot: Game HKIPoz4E started: white vs ? (casual, correspondence)
+2026-12-13 21:30:58,067 INFO    [game-HKIPoz4E] src.lichess_bot: Game HKIPoz4E ply 0: c4 | 1200 sims 3.09s (budget 8.00s, clock 2147483.6s) | value +0.07 | 388 nps
+2026-12-13 21:31:03,961 INFO    [game-HKIPoz4E] src.lichess_bot: Game HKIPoz4E ply 2: h4 | 1200 sims 3.25s (budget 8.00s, clock 2147483.6s) | value +0.03 | 369 nps
+2026-12-13 21:31:10,431 INFO    [game-HKIPoz4E] src.lichess_bot: Game HKIPoz4E ply 4: Nh3 | 1200 sims 3.56s (budget 8.00s, clock 2147483.6s) | value +0.02 | 336 nps
+2026-12-13 21:31:16,684 INFO    [game-HKIPoz4E] src.lichess_bot: Game HKIPoz4E ply 6: b4 | 1200 sims 3.14s (budget 8.00s, clock 2147483.6s) | value +0.08 | 382 nps
+2026-12-13 21:31:21,577 INFO    [game-HKIPoz4E] src.lichess_bot: Game HKIPoz4E ply 8: f4 | 1200 sims 1.68s (budget 8.00s, clock 2147483.6s) | value -0.00 | 713 nps
+2026-12-13 21:31:28,556 INFO    [game-HKIPoz4E] src.lichess_bot: Game HKIPoz4E ply 10: h5 | 1200 sims 3.61s (budget 8.00s, clock 2147483.6s) | value +0.20 | 332 nps
+2026-12-13 21:31:37,170 INFO    [game-HKIPoz4E] src.lichess_bot: Game HKIPoz4E ply 12: Nf2 | 1200 sims 3.30s (budget 8.00s, clock 2147483.6s) | value +0.09 | 363 nps
+2026-12-13 21:31:45,165 INFO    [game-HKIPoz4E] src.lichess_bot: Game HKIPoz4E ply 14: d4 | 1200 sims 3.52s (budget 8.00s, clock 2147483.6s) | value +0.25 | 341 nps
+2026-12-13 21:31:54,348 INFO    [game-HKIPoz4E] src.lichess_bot: Game HKIPoz4E ply 16: Qc2 | 1200 sims 3.00s (budget 8.00s, clock 2147483.6s) | value +0.08 | 400 nps
+2026-12-13 21:32:02,229 INFO    [game-HKIPoz4E] src.lichess_bot: Game HKIPoz4E ply 18: Kd1 | 1200 sims 3.60s (budget 8.00s, clock 2147483.6s) | value -0.09 | 333 nps
+2026-12-13 21:32:11,543 INFO    [game-HKIPoz4E] src.lichess_bot: Game HKIPoz4E ply 20: e3 | 1200 sims 3.64s (budget 8.00s, clock 2147483.6s) | value -0.06 | 329 nps
+2026-12-13 21:32:20,541 INFO    [game-HKIPoz4E] src.lichess_bot: Game HKIPoz4E ply 22: Ke2 | 1200 sims 3.24s (budget 8.00s, clock 2147483.6s) | value -0.20 | 370 nps
+2026-12-13 21:32:28,532 INFO    [game-HKIPoz4E] src.lichess_bot: Game HKIPoz4E ply 24: exf4 | 1200 sims 3.64s (budget 8.00s, clock 2147483.6s) | value -0.32 | 330 nps
+2026-12-13 21:32:35,423 INFO    [game-HKIPoz4E] src.lichess_bot: Game HKIPoz4E ply 26: Kd3 | 1200 sims 3.39s (budget 8.00s, clock 2147483.6s) | value -0.55 | 354 nps
+2026-12-13 21:32:44,577 INFO    [game-HKIPoz4E] src.lichess_bot: Game HKIPoz4E ply 28: Qb2 | 1200 sims 3.20s (budget 8.00s, clock 2147483.6s) | value -0.43 | 374 nps
+2026-12-13 21:32:52,602 INFO    [game-HKIPoz4E] src.lichess_bot: Game HKIPoz4E ply 30: c5 | 1200 sims 3.18s (budget 8.00s, clock 2147483.6s) | value -0.53 | 377 nps
+2026-12-13 21:32:59,084 INFO    [game-HKIPoz4E] src.lichess_bot: Game HKIPoz4E ply 32: Kc4 | 1200 sims 2.99s (budget 8.00s, clock 2147483.6s) | value -0.52 | 400 nps
+2026-12-13 21:33:03,758 INFO    [game-HKIPoz4E] src.lichess_bot: Game HKIPoz4E ply 34: Kxb4 | 1200 sims 1.64s (budget 8.00s, clock 2147483.6s) | value -0.86 | 732 nps
+2026-12-13 21:33:06,302 INFO    [game-HKIPoz4E] src.lichess_bot: Game HKIPoz4E finished: status=mate winner=black -> loss (36 plies)
+2026-12-13 21:33:06,418 INFO    [game-HKIPoz4E] src.lichess_bot: Stored 36 positions from game HKIPoz4E -> live_01797193986400352400_968_45bca0.npz
+2026-12-13 21:33:19,098 INFO    [MainThread] src.lichess_bot: Signal 2 - stopping
+2026-12-13 21:35:11,275 INFO    [MainThread] src.lichess_bot: Signal 2 - stopping
+2026-12-13 21:47:46,898 INFO    [MainThread] src.lichess_bot: Logged in as BOT account ReticentBot
+2026-12-13 21:47:46,947 INFO    [MainThread] src.lichess_bot: Loaded best model: version 1
+2026-12-13 21:47:46,948 INFO    [MainThread] src.lichess_bot: Listening for challenges (max 1 concurrent game(s))...
+2026-12-13 21:48:01,701 WARNING [game-yA7RBvQs] src.lichess_bot: Game yA7RBvQs stream error 400 - retry in 1s
+2026-12-13 21:48:02,821 WARNING [game-yA7RBvQs] src.lichess_bot: Game yA7RBvQs stream error 400 - retry in 2s
+2026-12-13 21:48:04,931 WARNING [game-yA7RBvQs] src.lichess_bot: Game yA7RBvQs stream error 400 - retry in 4s
+2026-12-13 21:48:08,995 WARNING [game-yA7RBvQs] src.lichess_bot: Game yA7RBvQs stream error 400 - retry in 8s
+2026-12-13 21:48:17,072 WARNING [game-yA7RBvQs] src.lichess_bot: Game yA7RBvQs stream error 400 - retry in 16s
+2026-12-13 21:48:33,148 WARNING [game-yA7RBvQs] src.lichess_bot: Game yA7RBvQs stream error 400 - retry in 30s
+2026-12-13 21:48:42,890 WARNING [game-3eStoyHd] src.lichess_bot: Game 3eStoyHd stream error 400 - retry in 1s
+2026-12-13 21:48:44,014 WARNING [game-3eStoyHd] src.lichess_bot: Game 3eStoyHd stream error 400 - retry in 2s
+2026-12-13 21:48:46,085 WARNING [game-3eStoyHd] src.lichess_bot: Game 3eStoyHd stream error 400 - retry in 4s
+2026-12-13 21:48:50,146 WARNING [game-3eStoyHd] src.lichess_bot: Game 3eStoyHd stream error 400 - retry in 8s
+2026-12-13 21:49:03,316 INFO    [MainThread] src.lichess_bot: Logged in as BOT account ReticentBot
+2026-12-13 21:49:03,368 INFO    [MainThread] src.lichess_bot: Loaded best model: version 1
+2026-12-13 21:49:03,370 INFO    [MainThread] src.lichess_bot: Listening for challenges (max 1 concurrent game(s))...
+2026-12-13 21:49:05,662 WARNING [game-DXqNFh28] src.lichess_bot: Game DXqNFh28 stream error 400 - retry in 1s
+2026-12-13 21:49:06,918 WARNING [game-DXqNFh28] src.lichess_bot: Game DXqNFh28 stream error 400 - retry in 2s
+2026-12-13 21:49:08,977 WARNING [game-DXqNFh28] src.lichess_bot: Game DXqNFh28 stream error 400 - retry in 4s
+2026-12-13 21:49:13,037 WARNING [game-DXqNFh28] src.lichess_bot: Game DXqNFh28 stream error 400 - retry in 8s
+2026-12-13 21:49:21,110 WARNING [game-DXqNFh28] src.lichess_bot: Game DXqNFh28 stream error 400 - retry in 16s
+2026-12-13 21:49:37,233 WARNING [game-DXqNFh28] src.lichess_bot: Game DXqNFh28 stream error 400 - retry in 30s
+2026-12-13 21:49:40,914 WARNING [game-6xAc6jMN] src.lichess_bot: Game 6xAc6jMN stream error 400 - retry in 1s
+2026-12-13 21:49:42,036 WARNING [game-6xAc6jMN] src.lichess_bot: Game 6xAc6jMN stream error 400 - retry in 2s
+2026-12-13 21:49:44,097 WARNING [game-6xAc6jMN] src.lichess_bot: Game 6xAc6jMN stream error 400 - retry in 4s
+2026-12-13 21:50:04,670 INFO    [MainThread] src.lichess_bot: Logged in as BOT account ReticentBot
+2026-12-13 21:50:04,718 INFO    [MainThread] src.lichess_bot: Loaded best model: version 1
+2026-12-13 21:50:04,719 INFO    [MainThread] src.lichess_bot: Listening for challenges (max 1 concurrent game(s))...
+2026-12-13 21:50:06,420 WARNING [game-RfZOI22q] src.lichess_bot: Game RfZOI22q stream error 400 - retry in 1s
+2026-12-13 21:50:07,540 WARNING [game-RfZOI22q] src.lichess_bot: Game RfZOI22q stream error 400 - retry in 2s
+2026-12-13 21:50:09,625 WARNING [game-RfZOI22q] src.lichess_bot: Game RfZOI22q stream error 400 - retry in 4s
+2026-12-13 21:50:13,681 WARNING [game-RfZOI22q] src.lichess_bot: Game RfZOI22q stream error 400 - retry in 8s
+2026-12-13 21:50:21,737 WARNING [game-RfZOI22q] src.lichess_bot: Game RfZOI22q stream error 400 - retry in 16s
+2026-12-13 21:50:37,873 WARNING [game-RfZOI22q] src.lichess_bot: Game RfZOI22q stream error 400 - retry in 30s
+2026-12-13 21:50:56,549 INFO    [MainThread] src.lichess_bot: Logged in as BOT account ReticentBot
+2026-12-13 21:50:56,599 INFO    [MainThread] src.lichess_bot: Loaded best model: version 1
+2026-12-13 21:50:56,600 INFO    [MainThread] src.lichess_bot: Listening for challenges (max 1 concurrent game(s))...
+2026-12-13 21:50:56,722 INFO    [MainThread] src.lichess_bot: Resuming ongoing game RfZOI22q
+2026-12-13 21:50:56,854 WARNING [game-RfZOI22q] src.lichess_bot: Game RfZOI22q stream error 400 - retry in 1s
+2026-12-13 21:50:57,926 WARNING [game-RfZOI22q] src.lichess_bot: Game RfZOI22q stream error 400 - retry in 2s
+2026-12-13 21:51:00,023 WARNING [game-RfZOI22q] src.lichess_bot: Game RfZOI22q stream error 400 - retry in 4s
+2026-12-13 21:51:04,089 WARNING [game-RfZOI22q] src.lichess_bot: Game RfZOI22q stream error 400 - retry in 8s
+2026-12-13 21:51:11,300 INFO    [game-M4VW9PQ6] src.lichess_bot: Game M4VW9PQ6 started: white vs ? (casual, bullet)
+2026-12-13 21:51:12,130 INFO    [game-M4VW9PQ6] src.lichess_bot: Game M4VW9PQ6 ply 0: Na3 | 248 sims 0.69s (budget 0.67s, clock 30.0s) | value +0.03 | 359 nps
+2026-12-13 21:51:12,159 WARNING [game-RfZOI22q] src.lichess_bot: Game RfZOI22q stream error 400 - retry in 16s
+2026-12-13 21:51:15,578 INFO    [game-M4VW9PQ6] src.lichess_bot: Game M4VW9PQ6 ply 2: Rb1 | 272 sims 0.71s (budget 0.69s, clock 30.0s) | value +0.03 | 385 nps
+2026-12-13 21:51:17,725 INFO    [game-M4VW9PQ6] src.lichess_bot: Game M4VW9PQ6 ply 4: d4 | 264 sims 0.70s (budget 0.69s, clock 29.2s) | value +0.16 | 379 nps
+2026-12-13 21:51:20,241 INFO    [game-M4VW9PQ6] src.lichess_bot: Game M4VW9PQ6 ply 6: Nh3 | 264 sims 0.71s (budget 0.69s, clock 28.5s) | value +0.13 | 373 nps
+2026-12-13 21:51:22,854 INFO    [game-M4VW9PQ6] src.lichess_bot: Game M4VW9PQ6 ply 8: f4 | 256 sims 0.69s (budget 0.68s, clock 27.7s) | value +0.17 | 371 nps
+2026-12-13 21:51:25,071 INFO    [game-M4VW9PQ6] src.lichess_bot: Game M4VW9PQ6 ply 10: gxh3 | 264 sims 0.69s (budget 0.68s, clock 26.8s) | value +0.13 | 384 nps
+2026-12-13 21:51:27,735 INFO    [game-M4VW9PQ6] src.lichess_bot: Game M4VW9PQ6 ply 12: Qd3 | 248 sims 0.69s (budget 0.68s, clock 26.1s) | value +0.11 | 358 nps
+2026-12-13 21:51:28,524 WARNING [game-RfZOI22q] src.lichess_bot: Game RfZOI22q stream error 400 - retry in 30s
+2026-12-13 21:51:30,382 INFO    [game-M4VW9PQ6] src.lichess_bot: Game M4VW9PQ6 ply 14: Kd1 | 250 sims 0.67s (budget 0.67s, clock 25.0s) | value -0.10 | 371 nps
+2026-12-13 21:51:32,469 INFO    [game-M4VW9PQ6] src.lichess_bot: Game M4VW9PQ6 ply 16: Kd2 | 256 sims 0.67s (budget 0.66s, clock 23.9s) | value -0.23 | 380 nps
+2026-12-13 21:51:34,724 INFO    [game-M4VW9PQ6] src.lichess_bot: Game M4VW9PQ6 ply 18: Kxd3 | 248 sims 0.66s (budget 0.65s, clock 23.0s) | value -0.29 | 374 nps
+2026-12-13 21:51:36,547 INFO    [game-M4VW9PQ6] src.lichess_bot: Game M4VW9PQ6 ply 20: e4 | 256 sims 0.66s (budget 0.65s, clock 22.3s) | value -0.19 | 387 nps
+2026-12-13 21:51:38,339 INFO    [game-M4VW9PQ6] src.lichess_bot: Game M4VW9PQ6 ply 22: Kxe4 | 196 sims 0.66s (budget 0.64s, clock 21.6s) | value -0.15 | 298 nps
+2026-12-13 21:51:40,140 INFO    [game-M4VW9PQ6] src.lichess_bot: Game M4VW9PQ6 ply 24: Kxd4 | 240 sims 0.66s (budget 0.64s, clock 20.9s) | value -0.02 | 366 nps
+2026-12-13 21:51:42,436 INFO    [game-M4VW9PQ6] src.lichess_bot: Game M4VW9PQ6 ply 26: Kd3 | 244 sims 0.66s (budget 0.64s, clock 20.1s) | value +0.05 | 371 nps
+2026-12-13 21:51:44,477 INFO    [game-M4VW9PQ6] src.lichess_bot: Game M4VW9PQ6 ply 28: Ke2 | 242 sims 0.64s (budget 0.63s, clock 19.1s) | value +0.10 | 377 nps
+2026-12-13 21:51:46,621 INFO    [game-M4VW9PQ6] src.lichess_bot: Game M4VW9PQ6 ply 30: Kd2 | 227 sims 0.64s (budget 0.62s, clock 18.4s) | value -0.10 | 353 nps
+2026-12-13 21:51:48,891 INFO    [game-M4VW9PQ6] src.lichess_bot: Game M4VW9PQ6 ply 32: c3 | 226 sims 0.62s (budget 0.62s, clock 17.6s) | value +0.13 | 364 nps
+2026-12-13 21:51:50,883 INFO    [game-M4VW9PQ6] src.lichess_bot: Game M4VW9PQ6 ply 34: cxb4 | 232 sims 0.63s (budget 0.61s, clock 16.9s) | value +0.22 | 369 nps
+2026-12-13 21:51:52,192 INFO    [game-M4VW9PQ6] src.lichess_bot: Game M4VW9PQ6 ply 36: Kc3 | 226 sims 0.62s (budget 0.61s, clock 16.2s) | value +0.13 | 367 nps
+2026-12-13 21:51:53,658 INFO    [game-M4VW9PQ6] src.lichess_bot: Game M4VW9PQ6 ply 38: Kc4 | 224 sims 0.61s (budget 0.60s, clock 15.4s) | value +0.16 | 366 nps
+2026-12-13 21:51:54,918 INFO    [game-M4VW9PQ6] src.lichess_bot: Game M4VW9PQ6 ply 40: Kb5 | 232 sims 0.61s (budget 0.60s, clock 14.7s) | value +0.06 | 378 nps
+2026-12-13 21:51:55,556 INFO    [game-M4VW9PQ6] src.lichess_bot: Game M4VW9PQ6 ply 42: Ka4 | 0 sims 0.01s (budget 0.59s, clock 14.0s) | value +0.33 | 0 nps
+2026-12-13 21:51:56,207 INFO    [game-M4VW9PQ6] src.lichess_bot: Game M4VW9PQ6 finished: status=mate winner=black -> loss (44 plies)
+2026-12-13 21:51:56,311 INFO    [game-M4VW9PQ6] src.lichess_bot: Stored 44 positions from game M4VW9PQ6 -> live_01797195116293538600_20236_8967d5.npz
+2026-12-13 21:51:58,752 WARNING [game-RfZOI22q] src.lichess_bot: Game RfZOI22q stream error 400 - retry in 30s
+2026-12-13 21:52:28,813 WARNING [game-RfZOI22q] src.lichess_bot: Game RfZOI22q stream error 400 - retry in 30s
+2026-12-13 21:52:55,037 INFO    [game-sXvrrHHK] src.lichess_bot: Game sXvrrHHK started: black vs ? (casual, bullet)
+2026-12-13 21:52:57,677 INFO    [game-sXvrrHHK] src.lichess_bot: Game sXvrrHHK ply 1: c5 | 272 sims 0.68s (budget 0.67s, clock 30.0s) | value -0.14 | 401 nps
+2026-12-13 21:52:58,944 WARNING [game-RfZOI22q] src.lichess_bot: Game RfZOI22q stream error 400 - retry in 30s
+2026-12-13 21:52:59,180 INFO    [game-sXvrrHHK] src.lichess_bot: Game sXvrrHHK ply 3: a6 | 248 sims 0.70s (budget 0.69s, clock 30.0s) | value +0.09 | 352 nps
+2026-12-13 21:53:00,745 INFO    [game-sXvrrHHK] src.lichess_bot: Game sXvrrHHK ply 5: Ra7 | 264 sims 0.70s (budget 0.69s, clock 29.2s) | value +0.05 | 376 nps
+2026-12-13 21:53:03,315 INFO    [game-sXvrrHHK] src.lichess_bot: Game sXvrrHHK ply 7: Qc7 | 216 sims 0.71s (budget 0.69s, clock 28.5s) | value +0.08 | 303 nps
+2026-12-13 21:53:05,588 INFO    [game-sXvrrHHK] src.lichess_bot: Game sXvrrHHK ply 9: f5 | 240 sims 0.69s (budget 0.68s, clock 27.7s) | value +0.09 | 347 nps
+2026-12-13 21:53:08,094 INFO    [game-sXvrrHHK] src.lichess_bot: Game sXvrrHHK ply 11: Qd8 | 272 sims 0.71s (budget 0.68s, clock 26.9s) | value +0.04 | 381 nps
+2026-12-13 21:53:10,757 INFO    [game-sXvrrHHK] src.lichess_bot: Game sXvrrHHK ply 13: cxd4 | 264 sims 0.70s (budget 0.68s, clock 26.1s) | value +0.27 | 378 nps
+2026-12-13 21:53:11,891 INFO    [game-sXvrrHHK] src.lichess_bot: Game sXvrrHHK ply 15: g6 | 0 sims 0.00s (budget 0.68s, clock 25.4s) | value +0.61 | 0 nps
+2026-12-13 21:53:14,021 INFO    [game-sXvrrHHK] src.lichess_bot: Game sXvrrHHK ply 17: Bg7 | 264 sims 0.70s (budget 0.69s, clock 25.3s) | value +0.25 | 379 nps
+2026-12-13 21:53:14,773 INFO    [game-sXvrrHHK] src.lichess_bot: Game sXvrrHHK ply 19: Kf8 | 0 sims 0.00s (budget 0.69s, clock 24.5s) | value +0.63 | 0 nps
+2026-12-13 21:53:15,394 INFO    [game-sXvrrHHK] src.lichess_bot: Game sXvrrHHK finished: status=mate winner=white -> loss (21 plies)
+2026-12-13 21:53:15,498 INFO    [game-sXvrrHHK] src.lichess_bot: Stored 21 positions from game sXvrrHHK -> live_01797195195479916800_20236_27e86b.npz
+2026-12-13 21:53:18,565 INFO    [game-UydDJEmc] src.lichess_bot: Game UydDJEmc started: white vs ? (casual, bullet)
+2026-12-13 21:53:19,315 INFO    [game-UydDJEmc] src.lichess_bot: Game UydDJEmc ply 0: c4 | 280 sims 0.68s (budget 0.67s, clock 30.0s) | value +0.02 | 409 nps
+2026-12-13 21:53:22,684 INFO    [game-UydDJEmc] src.lichess_bot: Game UydDJEmc ply 2: h4 | 480 sims 0.69s (budget 0.69s, clock 30.0s) | value +0.11 | 692 nps
+2026-12-13 21:53:24,253 INFO    [game-UydDJEmc] src.lichess_bot: Game UydDJEmc ply 4: Nh3 | 496 sims 0.70s (budget 0.69s, clock 29.2s) | value +0.06 | 712 nps
+2026-12-13 21:53:25,745 INFO    [game-UydDJEmc] src.lichess_bot: Game UydDJEmc ply 6: Ng5 | 472 sims 0.69s (budget 0.68s, clock 28.4s) | value +0.14 | 681 nps
+2026-12-13 21:53:27,789 INFO    [game-UydDJEmc] src.lichess_bot: Game UydDJEmc ply 8: Qc2 | 264 sims 0.70s (budget 0.68s, clock 27.6s) | value +0.21 | 379 nps
+2026-12-13 21:53:29,091 WARNING [game-RfZOI22q] src.lichess_bot: Game RfZOI22q stream error 400 - retry in 30s
+2026-12-13 21:53:30,215 INFO    [game-UydDJEmc] src.lichess_bot: Game UydDJEmc ply 10: g4 | 408 sims 0.69s (budget 0.68s, clock 26.9s) | value +0.30 | 594 nps
+2026-12-13 21:53:33,083 INFO    [game-UydDJEmc] src.lichess_bot: Game UydDJEmc ply 12: d3 | 464 sims 0.68s (budget 0.68s, clock 26.1s) | value +0.17 | 678 nps
+2026-12-13 21:53:35,421 INFO    [game-UydDJEmc] src.lichess_bot: Game UydDJEmc ply 14: e3 | 248 sims 0.68s (budget 0.68s, clock 25.4s) | value +0.20 | 363 nps
+2026-12-13 21:53:37,476 INFO    [game-UydDJEmc] src.lichess_bot: Game UydDJEmc ply 16: d4 | 400 sims 0.69s (budget 0.67s, clock 24.6s) | value -0.21 | 581 nps
+2026-12-13 21:53:39,765 INFO    [game-UydDJEmc] src.lichess_bot: Game UydDJEmc ply 18: d5 | 256 sims 0.69s (budget 0.67s, clock 23.8s) | value -0.13 | 372 nps
+2026-12-13 21:53:42,125 INFO    [game-UydDJEmc] src.lichess_bot: Game UydDJEmc ply 20: Nd2 | 248 sims 0.68s (budget 0.67s, clock 23.1s) | value -0.22 | 362 nps
+2026-12-13 21:53:44,014 INFO    [game-UydDJEmc] src.lichess_bot: Game UydDJEmc ply 22: Nh7 | 256 sims 0.68s (budget 0.67s, clock 22.3s) | value -0.13 | 376 nps
+2026-12-13 21:53:45,859 INFO    [game-UydDJEmc] src.lichess_bot: Game UydDJEmc ply 24: e4 | 248 sims 0.67s (budget 0.66s, clock 21.6s) | value -0.45 | 370 nps
+2026-12-13 21:53:47,816 INFO    [game-UydDJEmc] src.lichess_bot: Game UydDJEmc ply 26: f4 | 256 sims 0.68s (budget 0.66s, clock 20.8s) | value -0.28 | 374 nps
+2026-12-13 21:53:49,566 INFO    [game-UydDJEmc] src.lichess_bot: Game UydDJEmc ply 28: Nxf3 | 248 sims 0.68s (budget 0.66s, clock 20.1s) | value -0.42 | 364 nps
+2026-12-13 21:53:51,851 INFO    [game-UydDJEmc] src.lichess_bot: Game UydDJEmc ply 30: Kf2 | 248 sims 0.68s (budget 0.65s, clock 19.3s) | value -0.50 | 367 nps
+2026-12-13 21:53:53,418 INFO    [game-UydDJEmc] src.lichess_bot: Game UydDJEmc ply 32: Kg3 | 187 sims 0.66s (budget 0.65s, clock 18.6s) | value -0.37 | 284 nps
+2026-12-13 21:53:54,072 INFO    [game-UydDJEmc] src.lichess_bot: Game UydDJEmc ply 34: Kg4 | 0 sims 0.01s (budget 0.65s, clock 17.8s) | value -0.30 | 0 nps
+2026-12-13 21:53:54,772 INFO    [game-UydDJEmc] src.lichess_bot: Game UydDJEmc finished: status=mate winner=black -> loss (36 plies)
+2026-12-13 21:53:54,884 INFO    [game-UydDJEmc] src.lichess_bot: Stored 36 positions from game UydDJEmc -> live_01797195234876227300_20236_944022.npz
+2026-12-13 21:53:59,296 WARNING [game-RfZOI22q] src.lichess_bot: Game RfZOI22q stream error 400 - retry in 30s
+2026-12-13 21:54:04,393 INFO    [game-yYPSWpae] src.lichess_bot: Game yYPSWpae started: black vs ? (casual, bullet)
+2026-12-13 21:54:07,039 INFO    [game-yYPSWpae] src.lichess_bot: Game yYPSWpae ply 1: h5 | 256 sims 0.69s (budget 0.67s, clock 30.0s) | value +0.15 | 371 nps
+2026-12-13 21:54:08,555 INFO    [game-yYPSWpae] src.lichess_bot: Game yYPSWpae ply 3: f5 | 256 sims 0.69s (budget 0.69s, clock 30.0s) | value +0.23 | 369 nps
+2026-12-13 21:54:10,113 INFO    [game-yYPSWpae] src.lichess_bot: Game yYPSWpae ply 5: Na6 | 264 sims 0.71s (budget 0.69s, clock 29.2s) | value +0.30 | 372 nps
+2026-12-13 21:54:11,697 INFO    [game-yYPSWpae] src.lichess_bot: Game yYPSWpae ply 7: Kf7 | 256 sims 0.70s (budget 0.69s, clock 28.5s) | value +0.41 | 363 nps
+2026-12-13 21:54:13,275 INFO    [game-yYPSWpae] src.lichess_bot: Game yYPSWpae ply 9: c6 | 256 sims 0.69s (budget 0.68s, clock 27.7s) | value +0.51 | 369 nps
+2026-12-13 21:54:14,875 INFO    [game-yYPSWpae] src.lichess_bot: Game yYPSWpae ply 11: Nb8 | 256 sims 0.70s (budget 0.68s, clock 26.9s) | value +0.44 | 364 nps
+2026-12-13 21:54:16,499 INFO    [game-yYPSWpae] src.lichess_bot: Game yYPSWpae ply 13: a6 | 264 sims 0.69s (budget 0.68s, clock 26.1s) | value +0.50 | 384 nps
+2026-12-13 21:54:18,261 INFO    [game-yYPSWpae] src.lichess_bot: Game yYPSWpae ply 15: Ke6 | 264 sims 0.69s (budget 0.68s, clock 25.4s) | value +0.51 | 385 nps
+2026-12-13 21:54:19,912 INFO    [game-yYPSWpae] src.lichess_bot: Game yYPSWpae ply 17: Ra7 | 248 sims 0.68s (budget 0.67s, clock 24.6s) | value +0.52 | 365 nps
+2026-12-13 21:54:21,444 INFO    [game-yYPSWpae] src.lichess_bot: Game yYPSWpae ply 19: Kf6 | 256 sims 0.68s (budget 0.67s, clock 23.9s) | value +0.48 | 379 nps
+2026-12-13 21:54:22,723 INFO    [game-yYPSWpae] src.lichess_bot: Game yYPSWpae ply 21: d6 | 256 sims 0.67s (budget 0.67s, clock 23.1s) | value +0.33 | 379 nps
+2026-12-13 21:54:23,401 INFO    [game-yYPSWpae] src.lichess_bot: Game yYPSWpae ply 23: Ke6 | 0 sims 0.01s (budget 0.67s, clock 22.4s) | value +0.46 | 0 nps
+2026-12-13 21:54:24,701 INFO    [game-yYPSWpae] src.lichess_bot: Game yYPSWpae ply 25: b6 | 232 sims 0.70s (budget 0.69s, clock 22.3s) | value +0.15 | 330 nps
+2026-12-13 21:54:26,000 INFO    [game-yYPSWpae] src.lichess_bot: Game yYPSWpae ply 27: Qc7 | 256 sims 0.69s (budget 0.68s, clock 21.5s) | value +0.15 | 369 nps
+2026-12-13 21:54:27,436 INFO    [game-yYPSWpae] src.lichess_bot: Game yYPSWpae ply 29: f4 | 256 sims 0.68s (budget 0.68s, clock 20.7s) | value +0.07 | 374 nps
+2026-12-13 21:54:28,814 INFO    [game-yYPSWpae] src.lichess_bot: Game yYPSWpae ply 31: fxe3 | 264 sims 0.69s (budget 0.67s, clock 19.9s) | value +0.19 | 383 nps
+2026-12-13 21:54:29,415 WARNING [game-RfZOI22q] src.lichess_bot: Game RfZOI22q stream error 400 - retry in 30s
+2026-12-13 21:54:30,123 INFO    [game-yYPSWpae] src.lichess_bot: Game yYPSWpae ply 33: e2 | 256 sims 0.69s (budget 0.67s, clock 19.1s) | value +0.18 | 372 nps
+2026-12-13 21:54:31,397 INFO    [game-yYPSWpae] src.lichess_bot: Game yYPSWpae ply 35: Kd7 | 248 sims 0.67s (budget 0.67s, clock 18.4s) | value -0.10 | 368 nps
+2026-12-13 21:54:32,720 INFO    [game-yYPSWpae] src.lichess_bot: Game yYPSWpae ply 37: e5 | 248 sims 0.68s (budget 0.66s, clock 17.6s) | value +0.04 | 363 nps
+2026-12-13 21:54:34,052 INFO    [game-yYPSWpae] src.lichess_bot: Game yYPSWpae ply 39: Nh6 | 240 sims 0.68s (budget 0.66s, clock 16.8s) | value -0.18 | 354 nps
+2026-12-13 21:54:35,366 INFO    [game-yYPSWpae] src.lichess_bot: Game yYPSWpae ply 41: d5 | 240 sims 0.67s (budget 0.65s, clock 16.0s) | value -0.14 | 359 nps
+2026-12-13 21:54:36,734 INFO    [game-yYPSWpae] src.lichess_bot: Game yYPSWpae ply 43: Ke8 | 232 sims 0.66s (budget 0.65s, clock 15.2s) | value +0.10 | 352 nps
+2026-12-13 21:54:38,020 INFO    [game-yYPSWpae] src.lichess_bot: Game yYPSWpae ply 45: Bf5 | 224 sims 0.66s (budget 0.64s, clock 14.5s) | value -0.16 | 339 nps
+2026-12-13 21:54:39,459 INFO    [game-yYPSWpae] src.lichess_bot: Game yYPSWpae ply 47: Bxd3 | 224 sims 0.65s (budget 0.64s, clock 13.7s) | value -0.05 | 345 nps
+2026-12-13 21:54:40,831 INFO    [game-yYPSWpae] src.lichess_bot: Game yYPSWpae ply 49: Ng4 | 192 sims 0.66s (budget 0.63s, clock 12.9s) | value -0.05 | 291 nps
+2026-12-13 21:54:42,236 INFO    [game-yYPSWpae] src.lichess_bot: Game yYPSWpae ply 51: Ne5 | 168 sims 0.64s (budget 0.62s, clock 12.2s) | value -0.02 | 262 nps
+2026-12-13 21:54:43,517 INFO    [game-yYPSWpae] src.lichess_bot: Game yYPSWpae ply 53: Nxg6 | 168 sims 0.63s (budget 0.61s, clock 11.4s) | value +0.01 | 266 nps
+2026-12-13 21:54:44,888 INFO    [game-yYPSWpae] src.lichess_bot: Game yYPSWpae ply 55: b5 | 168 sims 0.63s (budget 0.60s, clock 10.6s) | value -0.12 | 265 nps
+2026-12-13 21:54:46,181 INFO    [game-yYPSWpae] src.lichess_bot: Game yYPSWpae ply 57: Bd6 | 208 sims 0.60s (budget 0.60s, clock 9.9s) | value -0.18 | 346 nps
+2026-12-13 21:54:47,457 INFO    [game-yYPSWpae] src.lichess_bot: Game yYPSWpae ply 59: bxa4 | 216 sims 0.61s (budget 0.59s, clock 9.2s) | value -0.11 | 356 nps
+2026-12-13 21:54:48,838 INFO    [game-yYPSWpae] src.lichess_bot: Game yYPSWpae ply 61: Qb6 | 216 sims 0.60s (budget 0.58s, clock 8.5s) | value +0.05 | 361 nps
+2026-12-13 21:54:50,045 INFO    [game-yYPSWpae] src.lichess_bot: Game yYPSWpae ply 63: Be5 | 208 sims 0.59s (budget 0.57s, clock 7.8s) | value +0.07 | 353 nps
+2026-12-13 21:54:51,331 INFO    [game-yYPSWpae] src.lichess_bot: Game yYPSWpae ply 65: Qxb5 | 208 sims 0.58s (budget 0.56s, clock 7.1s) | value +0.06 | 360 nps
+2026-12-13 21:54:52,593 INFO    [game-yYPSWpae] src.lichess_bot: Game yYPSWpae ply 67: a3 | 184 sims 0.52s (budget 0.51s, clock 6.5s) | value -0.04 | 354 nps
+2026-12-13 21:54:53,868 INFO    [game-yYPSWpae] src.lichess_bot: Game yYPSWpae ply 69: Rb7 | 160 sims 0.47s (budget 0.46s, clock 5.9s) | value +0.06 | 342 nps
+2026-12-13 21:54:55,088 INFO    [game-yYPSWpae] src.lichess_bot: Game yYPSWpae ply 71: g6 | 152 sims 0.43s (budget 0.41s, clock 5.3s) | value -0.09 | 353 nps
+2026-12-13 21:54:56,132 INFO    [game-yYPSWpae] src.lichess_bot: Game yYPSWpae ply 73: Kf8 | 131 sims 0.37s (budget 0.37s, clock 4.8s) | value +0.04 | 350 nps
+2026-12-13 21:54:57,114 INFO    [game-yYPSWpae] src.lichess_bot: Game yYPSWpae ply 75: Nd7 | 128 sims 0.35s (budget 0.33s, clock 4.3s) | value -0.13 | 369 nps
+2026-12-13 21:54:58,019 INFO    [game-yYPSWpae] src.lichess_bot: Game yYPSWpae ply 77: Rxd7 | 104 sims 0.30s (budget 0.30s, clock 3.9s) | value -0.36 | 344 nps
+2026-12-13 21:54:58,913 INFO    [game-yYPSWpae] src.lichess_bot: Game yYPSWpae ply 79: Kg8 | 92 sims 0.27s (budget 0.26s, clock 3.5s) | value -0.66 | 336 nps
+2026-12-13 21:54:59,562 WARNING [game-RfZOI22q] src.lichess_bot: Game RfZOI22q stream error 400 - retry in 30s
+2026-12-13 21:54:59,768 INFO    [game-yYPSWpae] src.lichess_bot: Game yYPSWpae ply 81: Kh8 | 0 sims 0.01s (budget 0.23s, clock 3.2s) | value -0.04 | 0 nps
+2026-12-13 21:55:00,507 INFO    [game-yYPSWpae] src.lichess_bot: Game yYPSWpae finished: status=mate winner=white -> loss (83 plies)
+2026-12-13 21:55:00,605 INFO    [game-yYPSWpae] src.lichess_bot: Stored 83 positions from game yYPSWpae -> live_01797195300588128000_20236_b7c570.npz
+2026-12-13 21:55:07,273 INFO    [game-ZvQuLXHd] src.lichess_bot: Game ZvQuLXHd started: black vs ? (casual, bullet)
+2026-12-13 21:55:09,792 INFO    [game-ZvQuLXHd] src.lichess_bot: Game ZvQuLXHd ply 1: c6 | 280 sims 0.70s (budget 0.67s, clock 30.0s) | value +0.17 | 402 nps
+2026-12-13 21:55:11,379 INFO    [game-ZvQuLXHd] src.lichess_bot: Game ZvQuLXHd ply 3: Qb6 | 248 sims 0.77s (budget 0.69s, clock 30.0s) | value +0.27 | 324 nps
+2026-12-13 21:55:12,943 INFO    [game-ZvQuLXHd] src.lichess_bot: Game ZvQuLXHd ply 5: g6 | 256 sims 0.70s (budget 0.69s, clock 29.2s) | value +0.08 | 366 nps
+2026-12-13 21:55:14,484 INFO    [game-ZvQuLXHd] src.lichess_bot: Game ZvQuLXHd ply 7: Qd8 | 256 sims 0.69s (budget 0.68s, clock 28.3s) | value -0.05 | 370 nps
+2026-12-13 21:55:15,988 INFO    [game-ZvQuLXHd] src.lichess_bot: Game ZvQuLXHd ply 9: h6 | 264 sims 0.70s (budget 0.68s, clock 27.5s) | value +0.28 | 376 nps
+2026-12-13 21:55:17,824 INFO    [game-ZvQuLXHd] src.lichess_bot: Game ZvQuLXHd ply 11: a6 | 272 sims 0.70s (budget 0.68s, clock 26.8s) | value +0.33 | 388 nps
+2026-12-13 21:55:19,457 INFO    [game-ZvQuLXHd] src.lichess_bot: Game ZvQuLXHd ply 13: Rh7 | 256 sims 0.70s (budget 0.67s, clock 26.0s) | value +0.49 | 368 nps
+2026-12-13 21:55:21,095 INFO    [game-ZvQuLXHd] src.lichess_bot: Game ZvQuLXHd ply 15: Nf6 | 248 sims 0.69s (budget 0.67s, clock 25.2s) | value +0.58 | 357 nps
+2026-12-13 21:55:22,749 INFO    [game-ZvQuLXHd] src.lichess_bot: Game ZvQuLXHd ply 17: Ne4 | 248 sims 0.69s (budget 0.67s, clock 24.4s) | value +0.30 | 357 nps
+2026-12-13 21:55:24,298 INFO    [game-ZvQuLXHd] src.lichess_bot: Game ZvQuLXHd ply 19: Qc7 | 240 sims 0.67s (budget 0.67s, clock 23.7s) | value +0.21 | 356 nps
+2026-12-13 21:55:25,670 INFO    [game-ZvQuLXHd] src.lichess_bot: Game ZvQuLXHd ply 21: b6 | 264 sims 0.68s (budget 0.66s, clock 22.9s) | value +0.19 | 387 nps
+2026-12-13 21:55:26,977 INFO    [game-ZvQuLXHd] src.lichess_bot: Game ZvQuLXHd ply 23: c5 | 232 sims 0.66s (budget 0.66s, clock 22.1s) | value +0.28 | 350 nps
+2026-12-13 21:55:28,663 INFO    [game-ZvQuLXHd] src.lichess_bot: Game ZvQuLXHd ply 25: Nxc3 | 232 sims 0.67s (budget 0.65s, clock 21.1s) | value +0.54 | 348 nps
+2026-12-13 21:55:29,690 WARNING [game-RfZOI22q] src.lichess_bot: Game RfZOI22q stream error 400 - retry in 30s
+2026-12-13 21:55:29,955 INFO    [game-ZvQuLXHd] src.lichess_bot: Game ZvQuLXHd ply 27: f5 | 240 sims 0.66s (budget 0.65s, clock 20.4s) | value +0.27 | 363 nps
+2026-12-13 21:55:31,219 INFO    [game-ZvQuLXHd] src.lichess_bot: Game ZvQuLXHd ply 29: cxb4 | 168 sims 0.65s (budget 0.64s, clock 19.6s) | value +0.19 | 256 nps
+2026-12-13 21:55:32,494 INFO    [game-ZvQuLXHd] src.lichess_bot: Game ZvQuLXHd ply 31: bxa5 | 232 sims 0.65s (budget 0.64s, clock 18.9s) | value +0.23 | 358 nps
+2026-12-13 21:55:33,853 INFO    [game-ZvQuLXHd] src.lichess_bot: Game ZvQuLXHd ply 33: Qc5 | 232 sims 0.65s (budget 0.63s, clock 18.1s) | value +0.15 | 354 nps
+2026-12-13 21:55:35,325 INFO    [game-ZvQuLXHd] src.lichess_bot: Game ZvQuLXHd ply 35: f4 | 232 sims 0.65s (budget 0.63s, clock 17.4s) | value +0.20 | 356 nps
+2026-12-13 21:55:36,557 INFO    [game-ZvQuLXHd] src.lichess_bot: Game ZvQuLXHd ply 37: Rh8 | 240 sims 0.64s (budget 0.63s, clock 16.7s) | value +0.19 | 376 nps
+2026-12-13 21:55:37,835 INFO    [game-ZvQuLXHd] src.lichess_bot: Game ZvQuLXHd ply 39: Qb5 | 240 sims 0.65s (budget 0.62s, clock 15.9s) | value +0.18 | 371 nps
+2026-12-13 21:55:39,086 INFO    [game-ZvQuLXHd] src.lichess_bot: Game ZvQuLXHd ply 41: Bg7 | 224 sims 0.63s (budget 0.62s, clock 15.2s) | value +0.39 | 354 nps
+2026-12-13 21:55:40,368 INFO    [game-ZvQuLXHd] src.lichess_bot: Game ZvQuLXHd ply 43: Qa4 | 224 sims 0.63s (budget 0.61s, clock 14.5s) | value +0.30 | 354 nps
+2026-12-13 21:55:41,666 INFO    [game-ZvQuLXHd] src.lichess_bot: Game ZvQuLXHd ply 45: h5 | 224 sims 0.62s (budget 0.61s, clock 13.8s) | value +0.28 | 362 nps
+2026-12-13 21:55:42,885 INFO    [game-ZvQuLXHd] src.lichess_bot: Game ZvQuLXHd ply 47: Rg8 | 224 sims 0.62s (budget 0.61s, clock 13.1s) | value +0.50 | 360 nps
+2026-12-13 21:55:44,273 INFO    [game-ZvQuLXHd] src.lichess_bot: Game ZvQuLXHd ply 49: e6 | 216 sims 0.61s (budget 0.60s, clock 12.4s) | value +0.49 | 355 nps
+2026-12-13 21:55:45,554 INFO    [game-ZvQuLXHd] src.lichess_bot: Game ZvQuLXHd ply 51: Nc6 | 216 sims 0.62s (budget 0.60s, clock 11.7s) | value +0.42 | 350 nps
+2026-12-13 21:55:46,789 INFO    [game-ZvQuLXHd] src.lichess_bot: Game ZvQuLXHd ply 53: Nxe5 | 176 sims 0.60s (budget 0.59s, clock 11.0s) | value +0.57 | 290 nps
+2026-12-13 21:55:47,482 INFO    [game-ZvQuLXHd] src.lichess_bot: Game ZvQuLXHd finished: status=mate winner=white -> loss (55 plies)
+2026-12-13 21:55:47,585 INFO    [game-ZvQuLXHd] src.lichess_bot: Stored 55 positions from game ZvQuLXHd -> live_01797195347567708100_20236_4ef1e2.npz
+2026-12-13 21:55:59,881 WARNING [game-RfZOI22q] src.lichess_bot: Game RfZOI22q stream error 400 - retry in 30s
+2026-12-13 21:56:29,942 WARNING [game-RfZOI22q] src.lichess_bot: Game RfZOI22q stream error 400 - retry in 30s
+2026-12-13 21:57:00,063 WARNING [game-RfZOI22q] src.lichess_bot: Game RfZOI22q stream error 400 - retry in 30s
+2026-12-13 21:57:16,135 INFO    [game-BOP9Qh5G] src.lichess_bot: Game BOP9Qh5G started: white vs ? (casual, bullet)
+2026-12-13 21:57:16,895 INFO    [game-BOP9Qh5G] src.lichess_bot: Game BOP9Qh5G ply 0: c4 | 256 sims 0.70s (budget 0.67s, clock 30.0s) | value +0.03 | 368 nps
+2026-12-13 21:57:20,231 INFO    [game-BOP9Qh5G] src.lichess_bot: Game BOP9Qh5G ply 2: Qc2 | 248 sims 0.70s (budget 0.69s, clock 30.0s) | value +0.10 | 355 nps
+2026-12-13 21:57:21,852 INFO    [game-BOP9Qh5G] src.lichess_bot: Game BOP9Qh5G ply 4: d3 | 264 sims 0.70s (budget 0.69s, clock 29.2s) | value +0.19 | 374 nps
+2026-12-13 21:57:23,557 INFO    [game-BOP9Qh5G] src.lichess_bot: Game BOP9Qh5G ply 6: Nf3 | 272 sims 0.70s (budget 0.68s, clock 28.2s) | value +0.37 | 390 nps
+2026-12-13 21:57:25,275 INFO    [game-BOP9Qh5G] src.lichess_bot: Game BOP9Qh5G ply 8: a3 | 248 sims 0.68s (budget 0.68s, clock 27.4s) | value +0.37 | 363 nps
+2026-12-13 21:57:26,768 INFO    [game-BOP9Qh5G] src.lichess_bot: Game BOP9Qh5G ply 10: e3 | 256 sims 0.68s (budget 0.67s, clock 26.6s) | value +0.35 | 375 nps
+2026-12-13 21:57:28,655 INFO    [game-BOP9Qh5G] src.lichess_bot: Game BOP9Qh5G ply 12: e4 | 248 sims 0.68s (budget 0.66s, clock 25.5s) | value +0.22 | 366 nps
+2026-12-13 21:57:30,122 WARNING [game-RfZOI22q] src.lichess_bot: Game RfZOI22q stream error 400 - retry in 30s
+2026-12-13 21:57:30,334 INFO    [game-BOP9Qh5G] src.lichess_bot: Game BOP9Qh5G ply 14: Ra2 | 248 sims 0.67s (budget 0.66s, clock 24.7s) | value +0.21 | 370 nps
+2026-12-13 21:57:31,825 INFO    [game-BOP9Qh5G] src.lichess_bot: Game BOP9Qh5G ply 16: h3 | 248 sims 0.67s (budget 0.65s, clock 23.9s) | value +0.14 | 370 nps
+2026-12-13 21:57:33,555 INFO    [game-BOP9Qh5G] src.lichess_bot: Game BOP9Qh5G ply 18: b4 | 248 sims 0.65s (budget 0.65s, clock 23.1s) | value +0.12 | 379 nps
+2026-12-13 21:57:35,083 INFO    [game-BOP9Qh5G] src.lichess_bot: Game BOP9Qh5G ply 20: b5 | 240 sims 0.65s (budget 0.65s, clock 22.3s) | value +0.33 | 368 nps
+2026-12-13 21:57:36,376 INFO    [game-BOP9Qh5G] src.lichess_bot: Game BOP9Qh5G ply 22: cxb5 | 240 sims 0.65s (budget 0.64s, clock 21.6s) | value +0.38 | 366 nps
+2026-12-13 21:57:37,724 INFO    [game-BOP9Qh5G] src.lichess_bot: Game BOP9Qh5G ply 24: bxa6 | 200 sims 0.67s (budget 0.64s, clock 20.9s) | value +0.35 | 300 nps
+2026-12-13 21:57:38,994 INFO    [game-BOP9Qh5G] src.lichess_bot: Game BOP9Qh5G ply 26: Qxb3 | 248 sims 0.66s (budget 0.64s, clock 20.1s) | value +0.28 | 378 nps
+2026-12-13 21:57:40,548 INFO    [game-BOP9Qh5G] src.lichess_bot: Game BOP9Qh5G ply 28: Kd2 | 235 sims 0.64s (budget 0.63s, clock 19.2s) | value +0.20 | 364 nps
+2026-12-13 21:57:41,899 INFO    [game-BOP9Qh5G] src.lichess_bot: Game BOP9Qh5G ply 30: axb7 | 240 sims 0.63s (budget 0.62s, clock 18.4s) | value +0.37 | 379 nps
+2026-12-13 21:57:43,201 INFO    [game-BOP9Qh5G] src.lichess_bot: Game BOP9Qh5G ply 32: Qc2 | 240 sims 0.64s (budget 0.62s, clock 17.7s) | value +0.23 | 375 nps
+2026-12-13 21:57:44,563 INFO    [game-BOP9Qh5G] src.lichess_bot: Game BOP9Qh5G ply 34: Kc1 | 240 sims 0.64s (budget 0.62s, clock 17.0s) | value +0.36 | 377 nps
+2026-12-13 21:57:45,863 INFO    [game-BOP9Qh5G] src.lichess_bot: Game BOP9Qh5G ply 36: Nxd4 | 232 sims 0.62s (budget 0.61s, clock 16.3s) | value +0.27 | 372 nps
+2026-12-13 21:57:47,123 INFO    [game-BOP9Qh5G] src.lichess_bot: Game BOP9Qh5G ply 38: e5 | 232 sims 0.62s (budget 0.61s, clock 15.6s) | value +0.23 | 375 nps
+2026-12-13 21:57:48,407 INFO    [game-BOP9Qh5G] src.lichess_bot: Game BOP9Qh5G ply 40: Nd2 | 228 sims 0.62s (budget 0.60s, clock 14.9s) | value +0.54 | 369 nps
+2026-12-13 21:57:49,676 INFO    [game-BOP9Qh5G] src.lichess_bot: Game BOP9Qh5G ply 42: exd6 | 240 sims 0.62s (budget 0.60s, clock 14.2s) | value +0.38 | 386 nps
+2026-12-13 21:57:50,922 INFO    [game-BOP9Qh5G] src.lichess_bot: Game BOP9Qh5G ply 44: Ne4 | 232 sims 0.61s (budget 0.60s, clock 13.5s) | value +0.41 | 381 nps
+2026-12-13 21:57:52,381 INFO    [game-BOP9Qh5G] src.lichess_bot: Game BOP9Qh5G ply 46: Kd2 | 224 sims 0.61s (budget 0.59s, clock 12.7s) | value +0.25 | 369 nps
+2026-12-13 21:57:53,774 INFO    [game-BOP9Qh5G] src.lichess_bot: Game BOP9Qh5G ply 48: Kd1 | 221 sims 0.60s (budget 0.58s, clock 12.0s) | value +0.31 | 368 nps
+2026-12-13 21:57:55,032 INFO    [game-BOP9Qh5G] src.lichess_bot: Game BOP9Qh5G ply 50: Kxc2 | 184 sims 0.59s (budget 0.57s, clock 11.2s) | value -0.09 | 309 nps
+2026-12-13 21:57:56,259 INFO    [game-BOP9Qh5G] src.lichess_bot: Game BOP9Qh5G ply 52: Kb2 | 208 sims 0.57s (budget 0.56s, clock 10.5s) | value +0.34 | 366 nps
+2026-12-13 21:57:57,531 INFO    [game-BOP9Qh5G] src.lichess_bot: Game BOP9Qh5G ply 54: h4 | 208 sims 0.57s (budget 0.56s, clock 9.9s) | value +0.14 | 366 nps
+2026-12-13 21:57:59,058 INFO    [game-BOP9Qh5G] src.lichess_bot: Game BOP9Qh5G ply 56: Kc1 | 216 sims 0.56s (budget 0.55s, clock 9.2s) | value +0.13 | 382 nps
+2026-12-13 21:58:00,251 WARNING [game-RfZOI22q] src.lichess_bot: Game RfZOI22q stream error 400 - retry in 30s
+2026-12-13 21:58:00,296 INFO    [game-BOP9Qh5G] src.lichess_bot: Game BOP9Qh5G ply 58: Nc5 | 200 sims 0.53s (budget 0.52s, clock 8.2s) | value -0.25 | 378 nps
+2026-12-13 21:58:01,431 INFO    [game-BOP9Qh5G] src.lichess_bot: Game BOP9Qh5G ply 60: Nb7 | 200 sims 0.53s (budget 0.52s, clock 7.6s) | value -0.16 | 374 nps
+2026-12-13 21:58:02,591 INFO    [game-BOP9Qh5G] src.lichess_bot: Game BOP9Qh5G ply 62: Nc5 | 192 sims 0.52s (budget 0.51s, clock 7.0s) | value -0.22 | 366 nps
+2026-12-13 21:58:03,223 INFO    [game-BOP9Qh5G] src.lichess_bot: Game BOP9Qh5G finished: status=mate winner=black -> loss (64 plies)
+2026-12-13 21:58:03,407 INFO    [game-BOP9Qh5G] src.lichess_bot: Stored 64 positions from game BOP9Qh5G -> live_01797195483390316600_20236_cdf2d5.npz
+2026-12-13 21:58:30,523 WARNING [game-RfZOI22q] src.lichess_bot: Game RfZOI22q stream error 400 - retry in 30s
+2026-12-13 21:59:00,736 WARNING [game-RfZOI22q] src.lichess_bot: Game RfZOI22q stream error 400 - retry in 30s
+2026-12-13 21:59:30,854 WARNING [game-RfZOI22q] src.lichess_bot: Game RfZOI22q stream error 400 - retry in 30s
+2026-12-13 22:00:01,049 WARNING [game-RfZOI22q] src.lichess_bot: Game RfZOI22q stream error 400 - retry in 30s
+2026-12-13 22:00:31,205 WARNING [game-RfZOI22q] src.lichess_bot: Game RfZOI22q stream error 400 - retry in 30s
+2026-12-13 22:01:01,336 WARNING [game-RfZOI22q] src.lichess_bot: Game RfZOI22q stream error 400 - retry in 30s
+2026-12-13 22:01:31,457 WARNING [game-RfZOI22q] src.lichess_bot: Game RfZOI22q stream error 400 - retry in 30s
+2026-12-13 22:02:01,629 WARNING [game-RfZOI22q] src.lichess_bot: Game RfZOI22q stream error 400 - retry in 30s
+2026-12-13 22:02:31,706 WARNING [game-RfZOI22q] src.lichess_bot: Game RfZOI22q stream error 400 - retry in 30s
+2026-12-13 22:03:01,826 WARNING [game-RfZOI22q] src.lichess_bot: Game RfZOI22q stream error 400 - retry in 30s
+2026-12-13 22:03:31,965 WARNING [game-RfZOI22q] src.lichess_bot: Game RfZOI22q stream error 400 - retry in 30s
+2026-12-13 22:03:49,113 INFO    [game-GqVnxZaq] src.lichess_bot: Game GqVnxZaq started: white vs ? (casual, bullet)
+2026-12-13 22:03:49,894 INFO    [game-GqVnxZaq] src.lichess_bot: Game GqVnxZaq ply 0: c4 | 248 sims 0.69s (budget 0.67s, clock 30.0s) | value +0.03 | 360 nps
+2026-12-13 22:03:53,288 INFO    [game-GqVnxZaq] src.lichess_bot: Game GqVnxZaq ply 2: cxd5 | 256 sims 0.71s (budget 0.69s, clock 30.0s) | value +0.06 | 359 nps
+2026-12-13 22:03:54,872 INFO    [game-GqVnxZaq] src.lichess_bot: Game GqVnxZaq ply 4: Qc2 | 264 sims 0.71s (budget 0.69s, clock 29.2s) | value +0.12 | 372 nps
+2026-12-13 22:03:56,404 INFO    [game-GqVnxZaq] src.lichess_bot: Game GqVnxZaq ply 6: d3 | 248 sims 0.69s (budget 0.68s, clock 28.4s) | value +0.21 | 357 nps
+2026-12-13 22:03:57,858 INFO    [game-GqVnxZaq] src.lichess_bot: Game GqVnxZaq ply 8: e4 | 248 sims 0.69s (budget 0.68s, clock 27.6s) | value +0.32 | 359 nps
+2026-12-13 22:03:59,532 INFO    [game-GqVnxZaq] src.lichess_bot: Game GqVnxZaq ply 10: Kd1 | 248 sims 0.70s (budget 0.68s, clock 26.9s) | value +0.44 | 356 nps
+2026-12-13 22:04:01,226 INFO    [game-GqVnxZaq] src.lichess_bot: Game GqVnxZaq ply 12: Bg5 | 248 sims 0.70s (budget 0.68s, clock 26.1s) | value +0.33 | 354 nps
+2026-12-13 22:04:02,083 WARNING [game-RfZOI22q] src.lichess_bot: Game RfZOI22q stream error 400 - retry in 30s
+2026-12-13 22:04:02,710 INFO    [game-GqVnxZaq] src.lichess_bot: Game GqVnxZaq ply 14: Bd2 | 248 sims 0.69s (budget 0.68s, clock 25.3s) | value +0.17 | 358 nps
+2026-12-13 22:04:04,312 INFO    [game-GqVnxZaq] src.lichess_bot: Game GqVnxZaq ply 16: Qc1 | 200 sims 0.68s (budget 0.67s, clock 24.6s) | value +0.30 | 292 nps
+2026-12-13 22:04:05,761 INFO    [game-GqVnxZaq] src.lichess_bot: Game GqVnxZaq ply 18: Be3 | 240 sims 0.68s (budget 0.67s, clock 23.8s) | value +0.37 | 352 nps
+2026-12-13 22:04:07,233 INFO    [game-GqVnxZaq] src.lichess_bot: Game GqVnxZaq ply 20: a3 | 248 sims 0.68s (budget 0.67s, clock 23.1s) | value +0.28 | 364 nps
+2026-12-13 22:04:08,652 INFO    [game-GqVnxZaq] src.lichess_bot: Game GqVnxZaq ply 22: axb4 | 256 sims 0.69s (budget 0.67s, clock 22.3s) | value +0.45 | 372 nps
+2026-12-13 22:04:09,960 INFO    [game-GqVnxZaq] src.lichess_bot: Game GqVnxZaq ply 24: bxc5 | 256 sims 0.68s (budget 0.66s, clock 21.5s) | value +0.21 | 377 nps
+2026-12-13 22:04:11,278 INFO    [game-GqVnxZaq] src.lichess_bot: Game GqVnxZaq ply 26: Nc3 | 248 sims 0.67s (budget 0.66s, clock 20.7s) | value +0.26 | 367 nps
+2026-12-13 22:04:12,584 INFO    [game-GqVnxZaq] src.lichess_bot: Game GqVnxZaq ply 28: c6 | 248 sims 0.66s (budget 0.65s, clock 20.0s) | value +0.07 | 374 nps
+2026-12-13 22:04:13,894 INFO    [game-GqVnxZaq] src.lichess_bot: Game GqVnxZaq ply 30: Na4 | 248 sims 0.66s (budget 0.65s, clock 19.2s) | value +0.14 | 374 nps
+2026-12-13 22:04:15,248 INFO    [game-GqVnxZaq] src.lichess_bot: Game GqVnxZaq ply 32: Nc5 | 240 sims 0.65s (budget 0.65s, clock 18.5s) | value +0.06 | 366 nps
+2026-12-13 22:04:16,662 INFO    [game-GqVnxZaq] src.lichess_bot: Game GqVnxZaq ply 34: Nb7 | 248 sims 0.66s (budget 0.65s, clock 17.8s) | value +0.10 | 373 nps
+2026-12-13 22:04:17,899 INFO    [game-GqVnxZaq] src.lichess_bot: Game GqVnxZaq ply 36: b4 | 240 sims 0.65s (budget 0.64s, clock 17.0s) | value +0.13 | 371 nps
+2026-12-13 22:04:19,155 INFO    [game-GqVnxZaq] src.lichess_bot: Game GqVnxZaq ply 38: Ke2 | 240 sims 0.65s (budget 0.64s, clock 16.3s) | value +0.11 | 371 nps
+2026-12-13 22:04:20,389 INFO    [game-GqVnxZaq] src.lichess_bot: Game GqVnxZaq ply 40: h4 | 208 sims 0.64s (budget 0.64s, clock 15.6s) | value +0.15 | 324 nps
+2026-12-13 22:04:21,653 INFO    [game-GqVnxZaq] src.lichess_bot: Game GqVnxZaq ply 42: Kxd3 | 232 sims 0.64s (budget 0.63s, clock 14.9s) | value +0.13 | 359 nps
+2026-12-13 22:04:22,892 INFO    [game-GqVnxZaq] src.lichess_bot: Game GqVnxZaq ply 44: Kc3 | 232 sims 0.63s (budget 0.63s, clock 14.2s) | value +0.07 | 366 nps
+2026-12-13 22:04:24,210 INFO    [game-GqVnxZaq] src.lichess_bot: Game GqVnxZaq ply 46: Be2 | 232 sims 0.63s (budget 0.62s, clock 13.5s) | value +0.03 | 366 nps
+2026-12-13 22:04:25,453 INFO    [game-GqVnxZaq] src.lichess_bot: Game GqVnxZaq ply 48: Qc2 | 224 sims 0.63s (budget 0.62s, clock 12.8s) | value -0.02 | 353 nps
+2026-12-13 22:04:26,790 INFO    [game-GqVnxZaq] src.lichess_bot: Game GqVnxZaq ply 50: Kc4 | 256 sims 0.63s (budget 0.61s, clock 12.0s) | value -0.16 | 405 nps
+2026-12-13 22:04:27,408 INFO    [game-GqVnxZaq] src.lichess_bot: Game GqVnxZaq finished: status=mate winner=black -> loss (52 plies)
+2026-12-13 22:04:27,516 INFO    [game-GqVnxZaq] src.lichess_bot: Stored 52 positions from game GqVnxZaq -> live_01797195867498348800_20236_ab908e.npz
+2026-12-13 22:04:32,084 ERROR   [game-RfZOI22q] src.lichess_bot: Game RfZOI22q: too many failures - giving up
+2026-12-13 22:08:27,113 INFO    [MainThread] src.lichess_bot: Logged in as BOT account ReticentBot
+2026-12-13 22:08:27,158 INFO    [MainThread] src.lichess_bot: Loaded best model: version 1
+2026-12-13 22:08:27,159 INFO    [MainThread] src.lichess_bot: Listening for challenges (max 1 concurrent game(s))...
+2026-12-13 22:08:36,942 WARNING [game-oZ0atwRh] src.lichess_bot: Game oZ0atwRh stream error 400 - retry in 1s
+2026-12-13 22:08:38,003 WARNING [game-oZ0atwRh] src.lichess_bot: Game oZ0atwRh stream error 400 - retry in 2s
+2026-12-13 22:08:40,066 WARNING [game-oZ0atwRh] src.lichess_bot: Game oZ0atwRh stream error 400 - retry in 4s
+2026-12-13 22:08:44,152 WARNING [game-oZ0atwRh] src.lichess_bot: Game oZ0atwRh stream error 400 - retry in 8s
+2026-12-13 22:08:52,248 WARNING [game-oZ0atwRh] src.lichess_bot: Game oZ0atwRh stream error 400 - retry in 16s
+2026-12-13 22:09:01,360 INFO    [game-gPAS5eWY] src.lichess_bot: Game gPAS5eWY started: white vs ? (casual, bullet)
+2026-12-13 22:09:02,357 INFO    [game-gPAS5eWY] src.lichess_bot: Game gPAS5eWY ply 0: c4 | 256 sims 0.69s (budget 0.67s, clock 30.0s) | value +0.03 | 370 nps
+2026-12-13 22:09:05,726 INFO    [game-gPAS5eWY] src.lichess_bot: Game gPAS5eWY ply 2: c5 | 272 sims 0.71s (budget 0.69s, clock 30.0s) | value +0.11 | 382 nps
+2026-12-13 22:09:08,335 WARNING [game-oZ0atwRh] src.lichess_bot: Game oZ0atwRh stream error 400 - retry in 30s
+2026-12-13 22:09:08,604 INFO    [game-gPAS5eWY] src.lichess_bot: Game gPAS5eWY ply 4: g3 | 264 sims 0.70s (budget 0.69s, clock 29.2s) | value +0.05 | 378 nps
+2026-12-13 22:09:11,126 INFO    [game-gPAS5eWY] src.lichess_bot: Game gPAS5eWY ply 6: Nh3 | 240 sims 0.70s (budget 0.68s, clock 28.4s) | value +0.11 | 342 nps
+2026-12-13 22:09:13,312 INFO    [game-gPAS5eWY] src.lichess_bot: Game gPAS5eWY ply 8: b4 | 456 sims 0.69s (budget 0.68s, clock 27.6s) | value +0.15 | 659 nps
+2026-12-13 22:09:15,755 INFO    [game-gPAS5eWY] src.lichess_bot: Game gPAS5eWY ply 10: a3 | 480 sims 0.69s (budget 0.68s, clock 26.8s) | value +0.16 | 695 nps
+2026-12-13 22:09:18,490 INFO    [game-gPAS5eWY] src.lichess_bot: Game gPAS5eWY ply 12: f4 | 464 sims 0.69s (budget 0.68s, clock 26.0s) | value +0.10 | 672 nps
+2026-12-13 22:09:20,778 INFO    [game-gPAS5eWY] src.lichess_bot: Game gPAS5eWY ply 14: fxe5 | 400 sims 0.68s (budget 0.67s, clock 25.2s) | value +0.15 | 591 nps
+2026-12-13 22:09:22,548 INFO    [game-gPAS5eWY] src.lichess_bot: Game gPAS5eWY ply 16: Qc2 | 448 sims 0.70s (budget 0.67s, clock 24.5s) | value +0.22 | 643 nps
+2026-12-13 22:09:24,868 INFO    [game-gPAS5eWY] src.lichess_bot: Game gPAS5eWY ply 18: Bxh3 | 248 sims 0.69s (budget 0.67s, clock 23.7s) | value +0.27 | 361 nps
+2026-12-13 22:09:27,065 INFO    [game-gPAS5eWY] src.lichess_bot: Game gPAS5eWY ply 20: Kf1 | 232 sims 0.67s (budget 0.66s, clock 22.9s) | value +0.03 | 345 nps
+2026-12-13 22:09:29,426 INFO    [game-gPAS5eWY] src.lichess_bot: Game gPAS5eWY ply 22: e3 | 256 sims 0.68s (budget 0.66s, clock 22.2s) | value +0.06 | 375 nps
+2026-12-13 22:09:31,341 INFO    [game-gPAS5eWY] src.lichess_bot: Game gPAS5eWY ply 24: d3 | 248 sims 0.67s (budget 0.66s, clock 21.4s) | value -0.02 | 369 nps
+2026-12-13 22:09:33,229 INFO    [game-gPAS5eWY] src.lichess_bot: Game gPAS5eWY ply 26: Kf2 | 234 sims 0.67s (budget 0.66s, clock 20.7s) | value -0.36 | 348 nps
+2026-12-13 22:09:34,945 INFO    [game-gPAS5eWY] src.lichess_bot: Game gPAS5eWY ply 28: Bxg4 | 250 sims 0.67s (budget 0.65s, clock 19.9s) | value -0.31 | 372 nps
+2026-12-13 22:09:36,657 INFO    [game-gPAS5eWY] src.lichess_bot: Game gPAS5eWY ply 30: Kf3 | 254 sims 0.66s (budget 0.65s, clock 19.1s) | value -0.51 | 384 nps
+2026-12-13 22:09:38,396 WARNING [game-oZ0atwRh] src.lichess_bot: Game oZ0atwRh stream error 400 - retry in 30s
+2026-12-13 22:09:38,470 INFO    [game-gPAS5eWY] src.lichess_bot: Game gPAS5eWY ply 32: Bb2 | 232 sims 0.66s (budget 0.64s, clock 18.4s) | value -0.88 | 353 nps
+2026-12-13 22:09:40,486 INFO    [game-gPAS5eWY] src.lichess_bot: Game gPAS5eWY ply 34: e4 | 240 sims 0.66s (budget 0.64s, clock 17.6s) | value -0.91 | 363 nps
+2026-12-13 22:09:41,117 INFO    [game-gPAS5eWY] src.lichess_bot: Game gPAS5eWY finished: status=mate winner=black -> loss (36 plies)
+2026-12-13 22:09:41,215 INFO    [game-gPAS5eWY] src.lichess_bot: Stored 36 positions from game gPAS5eWY -> live_01797196181197138100_12400_1ae7e9.npz
+2026-12-13 22:10:08,676 WARNING [game-oZ0atwRh] src.lichess_bot: Game oZ0atwRh stream error 400 - retry in 30s
+2026-12-13 22:10:26,945 INFO    [MainThread] src.lichess_bot: Logged in as BOT account ReticentBot
+2026-12-13 22:10:26,991 INFO    [MainThread] src.lichess_bot: Loaded best model: version 1
+2026-12-13 22:10:26,992 INFO    [MainThread] src.lichess_bot: Listening for challenges (max 1 concurrent game(s))...
+2026-12-13 22:10:32,977 WARNING [game-iAlxKqts] src.lichess_bot: Game iAlxKqts stream error 400 - retry in 1s
+2026-12-13 22:10:34,104 WARNING [game-iAlxKqts] src.lichess_bot: Game iAlxKqts stream error 400 - retry in 2s
+2026-12-13 22:10:36,171 WARNING [game-iAlxKqts] src.lichess_bot: Game iAlxKqts stream error 400 - retry in 4s
+2026-12-13 22:10:40,228 WARNING [game-iAlxKqts] src.lichess_bot: Game iAlxKqts stream error 400 - retry in 8s
+2026-12-13 22:10:48,288 WARNING [game-iAlxKqts] src.lichess_bot: Game iAlxKqts stream error 400 - retry in 16s
+2026-12-13 22:10:50,016 INFO    [game-LD9WWuj1] src.lichess_bot: Game LD9WWuj1 started: black vs ? (casual, bullet)
+2026-12-13 22:10:52,527 INFO    [game-LD9WWuj1] src.lichess_bot: Game LD9WWuj1 ply 1: h5 | 256 sims 0.68s (budget 0.67s, clock 30.0s) | value +0.15 | 376 nps
+2026-12-13 22:10:54,106 INFO    [game-LD9WWuj1] src.lichess_bot: Game LD9WWuj1 ply 3: Nh6 | 272 sims 0.69s (budget 0.69s, clock 30.0s) | value -0.03 | 391 nps
+2026-12-13 22:10:55,547 INFO    [game-LD9WWuj1] src.lichess_bot: Game LD9WWuj1 ply 5: g6 | 248 sims 0.69s (budget 0.69s, clock 29.2s) | value +0.03 | 357 nps
+2026-12-13 22:10:58,372 INFO    [game-LD9WWuj1] src.lichess_bot: Game LD9WWuj1 ply 7: c6 | 248 sims 0.71s (budget 0.69s, clock 28.4s) | value +0.13 | 350 nps
+2026-12-13 22:11:00,856 INFO    [game-LD9WWuj1] src.lichess_bot: Game LD9WWuj1 ply 9: a6 | 264 sims 0.68s (budget 0.68s, clock 27.4s) | value +0.18 | 387 nps
+2026-12-13 22:11:03,483 INFO    [game-LD9WWuj1] src.lichess_bot: Game LD9WWuj1 ply 11: h4 | 248 sims 0.69s (budget 0.67s, clock 26.6s) | value +0.26 | 360 nps
+2026-12-13 22:11:04,431 WARNING [game-iAlxKqts] src.lichess_bot: Game iAlxKqts stream error 400 - retry in 30s
+2026-12-13 22:11:06,079 INFO    [game-LD9WWuj1] src.lichess_bot: Game LD9WWuj1 ply 13: Ng8 | 248 sims 0.69s (budget 0.67s, clock 25.9s) | value +0.25 | 357 nps
+2026-12-13 22:11:08,406 INFO    [game-LD9WWuj1] src.lichess_bot: Game LD9WWuj1 ply 15: b5 | 248 sims 0.67s (budget 0.67s, clock 25.1s) | value +0.24 | 368 nps
+2026-12-13 22:11:10,783 INFO    [game-LD9WWuj1] src.lichess_bot: Game LD9WWuj1 ply 17: bxc4 | 240 sims 0.67s (budget 0.67s, clock 24.3s) | value +0.47 | 358 nps
+2026-12-13 22:11:13,086 INFO    [game-LD9WWuj1] src.lichess_bot: Game LD9WWuj1 ply 19: d5 | 248 sims 0.68s (budget 0.66s, clock 23.6s) | value +0.42 | 364 nps
+2026-12-13 22:11:14,870 INFO    [game-LD9WWuj1] src.lichess_bot: Game LD9WWuj1 ply 21: cxd5 | 200 sims 0.67s (budget 0.66s, clock 22.8s) | value +0.33 | 300 nps
+2026-12-13 22:11:16,821 INFO    [game-LD9WWuj1] src.lichess_bot: Game LD9WWuj1 ply 23: e6 | 240 sims 0.66s (budget 0.66s, clock 22.1s) | value +0.34 | 362 nps
+2026-12-13 22:11:18,835 INFO    [game-LD9WWuj1] src.lichess_bot: Game LD9WWuj1 ply 25: Ne7 | 240 sims 0.67s (budget 0.66s, clock 21.4s) | value -0.07 | 356 nps
+2026-12-13 22:11:20,541 INFO    [game-LD9WWuj1] src.lichess_bot: Game LD9WWuj1 ply 27: Bd7 | 248 sims 0.67s (budget 0.65s, clock 20.6s) | value +0.03 | 369 nps
+2026-12-13 22:11:21,637 INFO    [game-LD9WWuj1] src.lichess_bot: Game LD9WWuj1 ply 29: Kxd8 | 0 sims 0.02s (budget 0.65s, clock 19.9s) | value -0.41 | 0 nps
+2026-12-13 22:11:23,593 INFO    [game-LD9WWuj1] src.lichess_bot: Game LD9WWuj1 ply 31: e5 | 248 sims 0.68s (budget 0.67s, clock 19.8s) | value -0.27 | 366 nps
+2026-12-13 22:11:25,602 INFO    [game-LD9WWuj1] src.lichess_bot: Game LD9WWuj1 ply 33: Rh5 | 248 sims 0.68s (budget 0.67s, clock 19.1s) | value -0.35 | 366 nps
+2026-12-13 22:11:27,396 INFO    [game-LD9WWuj1] src.lichess_bot: Game LD9WWuj1 ply 35: Ke8 | 248 sims 0.67s (budget 0.66s, clock 18.3s) | value -0.34 | 372 nps
+2026-12-13 22:11:28,345 INFO    [game-LD9WWuj1] src.lichess_bot: Game LD9WWuj1 ply 37: Kd8 | 0 sims 0.00s (budget 0.66s, clock 17.5s) | value -0.14 | 0 nps
+2026-12-13 22:11:30,193 INFO    [game-LD9WWuj1] src.lichess_bot: Game LD9WWuj1 ply 39: Rxg5 | 272 sims 0.70s (budget 0.68s, clock 17.4s) | value -0.41 | 389 nps
+2026-12-13 22:11:31,758 INFO    [game-LD9WWuj1] src.lichess_bot: Game LD9WWuj1 ply 41: Ke8 | 251 sims 0.69s (budget 0.68s, clock 16.6s) | value -0.47 | 362 nps
+2026-12-13 22:11:33,477 INFO    [game-LD9WWuj1] src.lichess_bot: Game LD9WWuj1 ply 43: Bh6 | 256 sims 0.68s (budget 0.67s, clock 15.8s) | value -0.58 | 377 nps
+2026-12-13 22:11:34,561 WARNING [game-iAlxKqts] src.lichess_bot: Game iAlxKqts stream error 400 - retry in 30s
+2026-12-13 22:11:35,130 INFO    [game-LD9WWuj1] src.lichess_bot: Game LD9WWuj1 ply 45: Nf5 | 264 sims 0.69s (budget 0.67s, clock 15.1s) | value -0.55 | 381 nps
+2026-12-13 22:11:36,716 INFO    [game-LD9WWuj1] src.lichess_bot: Game LD9WWuj1 ply 47: Kf8 | 252 sims 0.67s (budget 0.66s, clock 14.3s) | value -0.47 | 374 nps
+2026-12-13 22:11:38,206 INFO    [game-LD9WWuj1] src.lichess_bot: Game LD9WWuj1 ply 49: Kg8 | 216 sims 0.68s (budget 0.66s, clock 13.6s) | value -0.58 | 318 nps
+2026-12-13 22:11:39,630 INFO    [game-LD9WWuj1] src.lichess_bot: Game LD9WWuj1 ply 51: Nxd4 | 248 sims 0.67s (budget 0.66s, clock 12.8s) | value -0.49 | 369 nps
+2026-12-13 22:11:41,064 INFO    [game-LD9WWuj1] src.lichess_bot: Game LD9WWuj1 ply 53: Kh8 | 256 sims 0.67s (budget 0.65s, clock 12.1s) | value -0.68 | 381 nps
+2026-12-13 22:11:42,531 INFO    [game-LD9WWuj1] src.lichess_bot: Game LD9WWuj1 ply 55: Kg8 | 248 sims 0.65s (budget 0.65s, clock 11.3s) | value -0.83 | 381 nps
+2026-12-13 22:11:43,785 INFO    [game-LD9WWuj1] src.lichess_bot: Game LD9WWuj1 ply 57: Kf7 | 240 sims 0.65s (budget 0.64s, clock 10.6s) | value -0.78 | 371 nps
+2026-12-13 22:11:44,507 INFO    [game-LD9WWuj1] src.lichess_bot: Game LD9WWuj1 finished: status=outoftime winner=black -> win (58 plies)
+2026-12-13 22:11:44,596 INFO    [game-LD9WWuj1] src.lichess_bot: Game LD9WWuj1 not used for learning (status=outoftime)
+2026-12-13 22:12:04,835 WARNING [game-iAlxKqts] src.lichess_bot: Game iAlxKqts stream error 400 - retry in 30s
+2026-12-13 22:12:05,411 INFO    [MainThread] src.lichess_bot: Signal 2 - stopping
+2026-12-13 22:12:11,810 INFO    [MainThread] src.lichess_bot: Shutting down - waiting for 1 game thread(s)
+2026-12-13 22:25:12,430 INFO    [MainThread] src.lichess_bot: Logged in as BOT account ReticentBot
+2026-12-13 22:25:12,483 INFO    [MainThread] src.lichess_bot: Loaded best model: version 3
+2026-12-13 22:25:12,484 INFO    [MainThread] src.lichess_bot: Listening for challenges (max 1 concurrent game(s))...
+2026-12-13 22:25:20,568 INFO    [game-wCp2dsr9] src.lichess_bot: Game wCp2dsr9 started: white vs ? (casual, bullet)
+2026-12-13 22:25:21,460 INFO    [game-wCp2dsr9] src.lichess_bot: Game wCp2dsr9 ply 0: e4 | 240 sims 0.69s (budget 0.67s, clock 30.0s) | value +0.13 | 350 nps
+2026-12-13 22:25:24,796 INFO    [game-wCp2dsr9] src.lichess_bot: Game wCp2dsr9 ply 2: Nf3 | 264 sims 0.71s (budget 0.69s, clock 30.0s) | value +0.63 | 372 nps
+2026-12-13 22:25:26,289 INFO    [game-wCp2dsr9] src.lichess_bot: Game wCp2dsr9 ply 4: e5 | 256 sims 0.70s (budget 0.69s, clock 29.2s) | value +0.81 | 363 nps
+2026-12-13 22:25:27,815 INFO    [game-wCp2dsr9] src.lichess_bot: Game wCp2dsr9 ply 6: Ke2 | 256 sims 0.70s (budget 0.68s, clock 28.4s) | value +0.98 | 364 nps
+2026-12-13 22:25:29,355 INFO    [game-wCp2dsr9] src.lichess_bot: Game wCp2dsr9 ply 8: Ke3 | 256 sims 0.69s (budget 0.68s, clock 27.6s) | value +0.90 | 372 nps
+2026-12-13 22:25:30,886 INFO    [game-wCp2dsr9] src.lichess_bot: Game wCp2dsr9 ply 10: Nc3 | 240 sims 0.68s (budget 0.68s, clock 26.9s) | value +0.90 | 351 nps
+2026-12-13 22:25:32,483 INFO    [game-wCp2dsr9] src.lichess_bot: Game wCp2dsr9 ply 12: Ne4 | 248 sims 0.69s (budget 0.68s, clock 26.1s) | value +0.95 | 359 nps
+2026-12-13 22:25:34,080 INFO    [game-wCp2dsr9] src.lichess_bot: Game wCp2dsr9 ply 14: Kxe4 | 280 sims 0.68s (budget 0.67s, clock 25.3s) | value +0.86 | 409 nps
+2026-12-13 22:25:35,817 INFO    [game-wCp2dsr9] src.lichess_bot: Game wCp2dsr9 ply 16: b4 | 440 sims 0.75s (budget 0.67s, clock 24.6s) | value +0.81 | 587 nps
+2026-12-13 22:25:37,512 INFO    [game-wCp2dsr9] src.lichess_bot: Game wCp2dsr9 ply 18: h3 | 456 sims 0.67s (budget 0.67s, clock 23.7s) | value +0.92 | 679 nps
+2026-12-13 22:25:39,243 INFO    [game-wCp2dsr9] src.lichess_bot: Game wCp2dsr9 ply 20: Nxe5 | 248 sims 0.67s (budget 0.67s, clock 23.0s) | value +0.46 | 368 nps
+2026-12-13 22:25:40,604 INFO    [game-wCp2dsr9] src.lichess_bot: Game wCp2dsr9 ply 22: h4 | 248 sims 0.67s (budget 0.66s, clock 22.2s) | value +0.23 | 367 nps
+2026-12-13 22:25:41,927 INFO    [game-wCp2dsr9] src.lichess_bot: Game wCp2dsr9 ply 24: Nxf7 | 240 sims 0.66s (budget 0.66s, clock 21.5s) | value +0.25 | 361 nps
+2026-12-13 22:25:42,602 INFO    [game-wCp2dsr9] src.lichess_bot: Game wCp2dsr9 ply 26: Ke3 | 0 sims 0.01s (budget 0.66s, clock 20.7s) | value +0.73 | 0 nps
+2026-12-13 22:25:43,902 INFO    [game-wCp2dsr9] src.lichess_bot: Game wCp2dsr9 ply 28: f4 | 256 sims 0.69s (budget 0.68s, clock 20.6s) | value +0.38 | 370 nps
+2026-12-13 22:25:45,222 INFO    [game-wCp2dsr9] src.lichess_bot: Game wCp2dsr9 ply 30: h5 | 248 sims 0.68s (budget 0.67s, clock 19.9s) | value +0.76 | 366 nps
+2026-12-13 22:25:46,537 INFO    [game-wCp2dsr9] src.lichess_bot: Game wCp2dsr9 ply 32: a3 | 240 sims 0.68s (budget 0.67s, clock 19.1s) | value +0.89 | 353 nps
+2026-12-13 22:25:47,915 INFO    [game-wCp2dsr9] src.lichess_bot: Game wCp2dsr9 ply 34: axb4 | 240 sims 0.67s (budget 0.67s, clock 18.3s) | value +0.89 | 356 nps
+2026-12-13 22:25:49,458 INFO    [game-wCp2dsr9] src.lichess_bot: Game wCp2dsr9 ply 36: Ke2 | 248 sims 0.68s (budget 0.66s, clock 17.6s) | value +0.90 | 365 nps
+2026-12-13 22:25:50,766 INFO    [game-wCp2dsr9] src.lichess_bot: Game wCp2dsr9 ply 38: c3 | 248 sims 0.67s (budget 0.65s, clock 16.7s) | value +0.95 | 369 nps
+2026-12-13 22:25:52,028 INFO    [game-wCp2dsr9] src.lichess_bot: Game wCp2dsr9 ply 40: cxb4 | 208 sims 0.66s (budget 0.65s, clock 16.0s) | value +0.90 | 316 nps
+2026-12-13 22:25:53,335 INFO    [game-wCp2dsr9] src.lichess_bot: Game wCp2dsr9 ply 42: Qc2 | 256 sims 0.65s (budget 0.65s, clock 15.2s) | value +0.98 | 392 nps
+2026-12-13 22:25:54,675 INFO    [game-wCp2dsr9] src.lichess_bot: Game wCp2dsr9 ply 44: Qxd3 | 240 sims 0.64s (budget 0.64s, clock 14.4s) | value +0.93 | 373 nps
+2026-12-13 22:25:55,953 INFO    [game-wCp2dsr9] src.lichess_bot: Game wCp2dsr9 ply 46: Kxd3 | 248 sims 0.64s (budget 0.64s, clock 13.7s) | value +0.87 | 385 nps
+2026-12-13 22:25:57,217 INFO    [game-wCp2dsr9] src.lichess_bot: Game wCp2dsr9 ply 48: Kd4 | 229 sims 0.64s (budget 0.63s, clock 13.0s) | value +0.90 | 356 nps
+2026-12-13 22:25:58,500 INFO    [game-wCp2dsr9] src.lichess_bot: Game wCp2dsr9 ply 50: Rh3 | 228 sims 0.63s (budget 0.63s, clock 12.2s) | value +0.36 | 359 nps
+2026-12-13 22:25:59,159 INFO    [game-wCp2dsr9] src.lichess_bot: Game wCp2dsr9 finished: status=mate winner=black -> loss (52 plies)
+2026-12-13 22:25:59,271 INFO    [game-wCp2dsr9] src.lichess_bot: Stored 52 positions from game wCp2dsr9 -> live_01797197159253070500_19360_2aed45.npz
+2026-12-13 22:26:08,769 INFO    [MainThread] src.lichess_bot: Signal 2 - stopping
+2026-12-13 22:27:47,004 INFO    [MainThread] src.lichess_bot: Signal 2 - stopping
+2026-12-13 22:28:01,043 INFO    [MainThread] src.lichess_bot: Signal 2 - stopping
+2026-12-13 23:00:09,472 INFO    [MainThread] src.lichess_bot: Logged in as BOT account ReticentBot
+2026-12-13 23:00:09,522 INFO    [MainThread] src.lichess_bot: Loaded best model: version 5
+2026-12-13 23:00:09,522 INFO    [MainThread] src.lichess_bot: Listening for challenges (max 1 concurrent game(s))...
+2026-12-13 23:00:14,066 INFO    [game-xeFSlqC3] src.lichess_bot: Game xeFSlqC3 started: black vs ? (casual, bullet)
+2026-12-13 23:00:16,610 INFO    [game-xeFSlqC3] src.lichess_bot: Game xeFSlqC3 ply 1: g5 | 272 sims 0.69s (budget 0.67s, clock 30.0s) | value +0.05 | 393 nps
+2026-12-13 23:00:18,139 INFO    [game-xeFSlqC3] src.lichess_bot: Game xeFSlqC3 ply 3: e6 | 240 sims 0.70s (budget 0.69s, clock 30.0s) | value +0.41 | 342 nps
+2026-12-13 23:00:19,642 INFO    [game-xeFSlqC3] src.lichess_bot: Game xeFSlqC3 ply 5: d5 | 264 sims 0.70s (budget 0.69s, clock 29.2s) | value +0.46 | 376 nps
+2026-12-13 23:00:21,209 INFO    [game-xeFSlqC3] src.lichess_bot: Game xeFSlqC3 ply 7: f5 | 256 sims 0.70s (budget 0.69s, clock 28.4s) | value +0.70 | 368 nps
+2026-12-13 23:00:22,203 INFO    [game-xeFSlqC3] src.lichess_bot: Game xeFSlqC3 ply 9: Ke7 | 0 sims 0.01s (budget 0.68s, clock 27.7s) | value +0.84 | 0 nps
+2026-12-13 23:00:24,098 INFO    [game-xeFSlqC3] src.lichess_bot: Game xeFSlqC3 ply 11: Nc6 | 247 sims 0.73s (budget 0.70s, clock 27.6s) | value +0.60 | 340 nps
+2026-12-13 23:00:25,097 INFO    [game-xeFSlqC3] src.lichess_bot: Game xeFSlqC3 ply 13: Kd6 | 0 sims 0.01s (budget 0.70s, clock 26.8s) | value -0.08 | 0 nps
+2026-12-13 23:00:26,662 INFO    [game-xeFSlqC3] src.lichess_bot: Game xeFSlqC3 ply 15: fxe4 | 248 sims 0.73s (budget 0.71s, clock 26.7s) | value +0.14 | 339 nps
+2026-12-13 23:00:28,288 INFO    [game-xeFSlqC3] src.lichess_bot: Game xeFSlqC3 ply 17: Nxe5 | 216 sims 0.72s (budget 0.71s, clock 25.9s) | value -0.14 | 299 nps
+2026-12-13 23:00:29,996 INFO    [game-xeFSlqC3] src.lichess_bot: Game xeFSlqC3 ply 19: Kxe5 | 256 sims 0.73s (budget 0.71s, clock 25.0s) | value -0.36 | 348 nps
+2026-12-13 23:00:30,616 INFO    [game-xeFSlqC3] src.lichess_bot: Game xeFSlqC3 ply 21: Kd4 | 0 sims 0.01s (budget 0.70s, clock 24.2s) | value -0.92 | 0 nps
+2026-12-13 23:00:31,980 INFO    [game-xeFSlqC3] src.lichess_bot: Game xeFSlqC3 ply 23: Bd7 | 262 sims 0.74s (budget 0.72s, clock 24.1s) | value +0.47 | 354 nps
+2026-12-13 23:00:33,385 INFO    [game-xeFSlqC3] src.lichess_bot: Game xeFSlqC3 ply 25: Kc5 | 216 sims 0.73s (budget 0.72s, clock 23.3s) | value +0.67 | 294 nps
+2026-12-13 23:00:34,721 INFO    [game-xeFSlqC3] src.lichess_bot: Game xeFSlqC3 ply 27: Bg7 | 256 sims 0.72s (budget 0.71s, clock 22.5s) | value +0.85 | 353 nps
+2026-12-13 23:00:36,072 INFO    [game-xeFSlqC3] src.lichess_bot: Game xeFSlqC3 ply 29: Bf8 | 248 sims 0.72s (budget 0.71s, clock 21.7s) | value +0.62 | 344 nps
+2026-12-13 23:00:37,561 INFO    [game-xeFSlqC3] src.lichess_bot: Game xeFSlqC3 ply 31: Bg7 | 240 sims 0.72s (budget 0.71s, clock 20.9s) | value +0.85 | 331 nps
+2026-12-13 23:00:38,883 INFO    [game-xeFSlqC3] src.lichess_bot: Game xeFSlqC3 ply 33: Ne7 | 240 sims 0.72s (budget 0.70s, clock 20.1s) | value +0.84 | 335 nps
+2026-12-13 23:00:40,253 INFO    [game-xeFSlqC3] src.lichess_bot: Game xeFSlqC3 ply 35: Ng6 | 224 sims 0.71s (budget 0.70s, clock 19.3s) | value +0.85 | 316 nps
+2026-12-13 23:00:40,964 INFO    [game-xeFSlqC3] src.lichess_bot: Game xeFSlqC3 ply 37: Kc6 | 0 sims 0.01s (budget 0.70s, clock 18.5s) | value +0.96 | 0 nps
+2026-12-13 23:00:41,748 INFO    [game-xeFSlqC3] src.lichess_bot: Game xeFSlqC3 finished: status=mate winner=white -> loss (39 plies)
+2026-12-13 23:00:41,849 INFO    [game-xeFSlqC3] src.lichess_bot: Stored 39 positions from game xeFSlqC3 -> live_01797199241839298400_16084_79ee24.npz
+2026-12-13 23:00:44,482 INFO    [game-U1831WZi] src.lichess_bot: Game U1831WZi started: white vs ? (casual, bullet)
+2026-12-13 23:00:45,225 INFO    [game-U1831WZi] src.lichess_bot: Game U1831WZi ply 0: g4 | 272 sims 0.69s (budget 0.67s, clock 30.0s) | value -0.07 | 394 nps
+2026-12-13 23:00:48,581 INFO    [game-U1831WZi] src.lichess_bot: Game U1831WZi ply 2: f4 | 224 sims 0.71s (budget 0.69s, clock 30.0s) | value +0.61 | 316 nps
+2026-12-13 23:00:50,086 INFO    [game-U1831WZi] src.lichess_bot: Game U1831WZi ply 4: Bg2 | 232 sims 0.70s (budget 0.69s, clock 29.2s) | value +0.87 | 329 nps
+2026-12-13 23:00:51,644 INFO    [game-U1831WZi] src.lichess_bot: Game U1831WZi ply 6: Na3 | 240 sims 0.69s (budget 0.69s, clock 28.4s) | value +0.47 | 345 nps
+2026-12-13 23:00:53,230 INFO    [game-U1831WZi] src.lichess_bot: Game U1831WZi ply 8: fxe5 | 224 sims 0.69s (budget 0.68s, clock 27.7s) | value +0.58 | 324 nps
+2026-12-13 23:00:54,247 INFO    [game-U1831WZi] src.lichess_bot: Game U1831WZi finished: status=mate winner=black -> loss (10 plies)
+2026-12-13 23:00:54,337 INFO    [game-U1831WZi] src.lichess_bot: Stored 10 positions from game U1831WZi -> live_01797199254327215400_16084_ef6df0.npz
+2026-12-13 23:00:56,465 INFO    [game-60GirQri] src.lichess_bot: Game 60GirQri started: black vs ? (casual, bullet)
+2026-12-13 23:00:58,879 INFO    [game-60GirQri] src.lichess_bot: Game 60GirQri ply 1: g5 | 288 sims 0.68s (budget 0.67s, clock 30.0s) | value +0.04 | 424 nps
+2026-12-13 23:01:00,431 INFO    [game-60GirQri] src.lichess_bot: Game 60GirQri ply 3: d5 | 224 sims 0.70s (budget 0.69s, clock 30.0s) | value +0.47 | 318 nps
+2026-12-13 23:01:01,933 INFO    [game-60GirQri] src.lichess_bot: Game 60GirQri ply 5: Be6 | 216 sims 0.75s (budget 0.69s, clock 29.2s) | value +0.67 | 289 nps
+2026-12-13 23:01:03,408 INFO    [game-60GirQri] src.lichess_bot: Game 60GirQri ply 7: f6 | 264 sims 0.70s (budget 0.68s, clock 28.4s) | value +0.50 | 377 nps
+2026-12-13 23:01:04,984 INFO    [game-60GirQri] src.lichess_bot: Game 60GirQri ply 9: exf6 | 248 sims 0.69s (budget 0.68s, clock 27.6s) | value +0.41 | 358 nps
+2026-12-13 23:01:06,574 INFO    [game-60GirQri] src.lichess_bot: Game 60GirQri ply 11: Bb4+ | 208 sims 0.69s (budget 0.68s, clock 26.9s) | value +0.48 | 303 nps
+2026-12-13 23:01:08,223 INFO    [game-60GirQri] src.lichess_bot: Game 60GirQri ply 13: Bc5 | 224 sims 0.69s (budget 0.68s, clock 26.1s) | value +0.58 | 323 nps
+2026-12-13 23:01:09,887 INFO    [game-60GirQri] src.lichess_bot: Game 60GirQri ply 15: Nd7 | 224 sims 0.69s (budget 0.68s, clock 25.4s) | value +0.79 | 326 nps
+2026-12-13 23:01:11,595 INFO    [game-60GirQri] src.lichess_bot: Game 60GirQri ply 17: c6 | 248 sims 0.70s (budget 0.67s, clock 24.6s) | value +0.45 | 356 nps
+2026-12-13 23:01:13,239 INFO    [game-60GirQri] src.lichess_bot: Game 60GirQri ply 19: Bg4 | 248 sims 0.68s (budget 0.67s, clock 23.8s) | value +0.43 | 365 nps
+2026-12-13 23:01:14,552 INFO    [game-60GirQri] src.lichess_bot: Game 60GirQri ply 21: Bxe2 | 224 sims 0.67s (budget 0.67s, clock 23.0s) | value +0.62 | 332 nps
+2026-12-13 23:01:16,050 INFO    [game-60GirQri] src.lichess_bot: Game 60GirQri ply 23: f5 | 248 sims 0.69s (budget 0.66s, clock 22.2s) | value +0.58 | 360 nps
+2026-12-13 23:01:17,338 INFO    [game-60GirQri] src.lichess_bot: Game 60GirQri ply 25: Nh6 | 248 sims 0.67s (budget 0.66s, clock 21.5s) | value +0.90 | 371 nps
+2026-12-13 23:01:18,652 INFO    [game-60GirQri] src.lichess_bot: Game 60GirQri ply 27: Ng4 | 232 sims 0.67s (budget 0.66s, clock 20.7s) | value +0.74 | 348 nps
+2026-12-13 23:01:20,006 INFO    [game-60GirQri] src.lichess_bot: Game 60GirQri ply 29: Kf7 | 210 sims 0.66s (budget 0.65s, clock 20.0s) | value +0.16 | 319 nps
+2026-12-13 23:01:21,372 INFO    [game-60GirQri] src.lichess_bot: Game 60GirQri ply 31: Kg6 | 192 sims 0.65s (budget 0.65s, clock 19.2s) | value +0.08 | 294 nps
+2026-12-13 23:01:22,704 INFO    [game-60GirQri] src.lichess_bot: Game 60GirQri ply 33: Ne3 | 208 sims 0.66s (budget 0.64s, clock 18.4s) | value -0.01 | 314 nps
+2026-12-13 23:01:23,999 INFO    [game-60GirQri] src.lichess_bot: Game 60GirQri ply 35: Kg7 | 250 sims 0.66s (budget 0.64s, clock 17.7s) | value -0.27 | 379 nps
+2026-12-13 23:01:25,292 INFO    [game-60GirQri] src.lichess_bot: Game 60GirQri ply 37: Kg6 | 208 sims 0.65s (budget 0.64s, clock 16.9s) | value -0.65 | 319 nps
+2026-12-13 23:01:26,550 INFO    [game-60GirQri] src.lichess_bot: Game 60GirQri ply 39: Rxd8 | 208 sims 0.65s (budget 0.63s, clock 16.2s) | value -0.32 | 320 nps
+2026-12-13 23:01:27,817 INFO    [game-60GirQri] src.lichess_bot: Game 60GirQri ply 41: Kh6 | 251 sims 0.65s (budget 0.63s, clock 15.5s) | value -0.18 | 388 nps
+2026-12-13 23:01:29,066 INFO    [game-60GirQri] src.lichess_bot: Game 60GirQri ply 43: Kg5 | 250 sims 0.64s (budget 0.63s, clock 14.8s) | value -0.73 | 389 nps
+2026-12-13 23:01:29,694 INFO    [game-60GirQri] src.lichess_bot: Game 60GirQri finished: status=mate winner=white -> loss (45 plies)
+2026-12-13 23:01:29,791 INFO    [game-60GirQri] src.lichess_bot: Stored 45 positions from game 60GirQri -> live_01797199289769443800_16084_4e6dd1.npz
+2026-12-13 23:01:40,890 INFO    [MainThread] src.lichess_bot: Signal 2 - stopping
+2026-12-13 23:01:47,909 INFO    [MainThread] src.lichess_bot: Signal 2 - stopping
+2026-12-13 23:01:54,921 INFO    [MainThread] src.lichess_bot: Signal 2 - stopping
+2026-12-13 23:32:29,729 INFO    [MainThread] src.lichess_bot: Logged in as BOT account ReticentBot
+2026-12-13 23:32:29,788 INFO    [MainThread] src.lichess_bot: Loaded best model: version 7
+2026-12-13 23:32:29,789 INFO    [MainThread] src.lichess_bot: Listening for challenges (max 1 concurrent game(s))...
+2026-12-13 23:32:36,363 INFO    [game-om3y4poV] src.lichess_bot: Game om3y4poV started: black vs ? (casual, bullet)
+2026-12-13 23:32:38,920 INFO    [game-om3y4poV] src.lichess_bot: Game om3y4poV ply 1: f6 | 256 sims 0.69s (budget 0.67s, clock 30.0s) | value +0.13 | 370 nps
+2026-12-13 23:32:40,495 INFO    [game-om3y4poV] src.lichess_bot: Game om3y4poV ply 3: e5 | 248 sims 0.70s (budget 0.69s, clock 30.0s) | value +0.11 | 356 nps
+2026-12-13 23:32:42,018 INFO    [game-om3y4poV] src.lichess_bot: Game om3y4poV ply 5: Nc6 | 248 sims 0.70s (budget 0.69s, clock 29.2s) | value +0.30 | 353 nps
+2026-12-13 23:32:43,511 INFO    [game-om3y4poV] src.lichess_bot: Game om3y4poV ply 7: g5 | 248 sims 0.70s (budget 0.69s, clock 28.4s) | value +0.53 | 353 nps
+2026-12-13 23:32:45,097 INFO    [game-om3y4poV] src.lichess_bot: Game om3y4poV ply 9: Nb4 | 248 sims 0.69s (budget 0.68s, clock 27.6s) | value +0.61 | 359 nps
+2026-12-13 23:32:46,725 INFO    [game-om3y4poV] src.lichess_bot: Game om3y4poV ply 11: Nxf6 | 240 sims 0.69s (budget 0.68s, clock 26.9s) | value +0.45 | 348 nps
+2026-12-13 23:32:48,429 INFO    [game-om3y4poV] src.lichess_bot: Game om3y4poV ply 13: exd4 | 232 sims 0.68s (budget 0.68s, clock 26.1s) | value +0.51 | 340 nps
+2026-12-13 23:32:50,066 INFO    [game-om3y4poV] src.lichess_bot: Game om3y4poV ply 15: Nxa2 | 248 sims 0.70s (budget 0.68s, clock 25.4s) | value +0.30 | 353 nps
+2026-12-13 23:32:51,640 INFO    [game-om3y4poV] src.lichess_bot: Game om3y4poV ply 17: Bc5 | 240 sims 0.68s (budget 0.67s, clock 24.6s) | value +0.45 | 351 nps
+2026-12-13 23:32:53,236 INFO    [game-om3y4poV] src.lichess_bot: Game om3y4poV ply 19: Nh5 | 240 sims 0.68s (budget 0.67s, clock 23.8s) | value +0.46 | 352 nps
+2026-12-13 23:32:54,506 INFO    [game-om3y4poV] src.lichess_bot: Game om3y4poV ply 21: Ke7 | 192 sims 0.67s (budget 0.67s, clock 23.1s) | value +0.53 | 286 nps
+2026-12-13 23:32:55,993 INFO    [game-om3y4poV] src.lichess_bot: Game om3y4poV ply 23: Rf8 | 248 sims 0.68s (budget 0.67s, clock 22.3s) | value +0.28 | 363 nps
+2026-12-13 23:32:57,421 INFO    [game-om3y4poV] src.lichess_bot: Game om3y4poV ply 25: c6 | 232 sims 0.68s (budget 0.66s, clock 21.4s) | value +0.38 | 342 nps
+2026-12-13 23:32:58,702 INFO    [game-om3y4poV] src.lichess_bot: Game om3y4poV ply 27: Bxd4 | 227 sims 0.68s (budget 0.66s, clock 20.7s) | value +0.49 | 335 nps
+2026-12-13 23:32:59,984 INFO    [game-om3y4poV] src.lichess_bot: Game om3y4poV ply 29: Rb8 | 240 sims 0.66s (budget 0.65s, clock 19.9s) | value +0.23 | 364 nps
+2026-12-13 23:33:01,299 INFO    [game-om3y4poV] src.lichess_bot: Game om3y4poV ply 31: b5 | 232 sims 0.67s (budget 0.65s, clock 19.2s) | value +0.66 | 347 nps
+2026-12-13 23:33:02,563 INFO    [game-om3y4poV] src.lichess_bot: Game om3y4poV ply 33: c5 | 232 sims 0.66s (budget 0.65s, clock 18.5s) | value +0.53 | 350 nps
+2026-12-13 23:33:03,972 INFO    [game-om3y4poV] src.lichess_bot: Game om3y4poV ply 35: Kd6 | 228 sims 0.66s (budget 0.64s, clock 17.7s) | value +0.62 | 346 nps
+2026-12-13 23:33:05,266 INFO    [game-om3y4poV] src.lichess_bot: Game om3y4poV ply 37: Rxf6 | 229 sims 0.65s (budget 0.64s, clock 16.9s) | value +0.40 | 354 nps
+2026-12-13 23:33:05,914 INFO    [game-om3y4poV] src.lichess_bot: Game om3y4poV finished: status=mate winner=white -> loss (39 plies)
+2026-12-13 23:33:06,020 INFO    [game-om3y4poV] src.lichess_bot: Stored 39 positions from game om3y4poV -> live_01797201186013265100_5784_66c2ef.npz
+2026-12-13 23:34:08,294 INFO    [MainThread] src.lichess_bot: Signal 2 - stopping

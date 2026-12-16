@@ -1,0 +1,40 @@
+2026-12-13 20:58:08,987 INFO    [MainThread] src.pretrain: heuristic games 10/300  positions=1428  (13s)
+2026-12-13 20:58:17,769 INFO    [MainThread] src.pretrain: heuristic games 20/300  positions=2823  (21s)
+2026-12-13 20:58:39,469 INFO    [MainThread] src.pretrain: heuristic games 30/300  positions=4154  (43s)
+2026-12-13 20:59:01,531 INFO    [MainThread] src.pretrain: heuristic games 40/300  positions=5626  (65s)
+2026-12-13 20:59:11,017 INFO    [MainThread] src.pretrain: heuristic games 50/300  positions=7036  (75s)
+2026-12-13 20:59:21,545 INFO    [MainThread] src.pretrain: heuristic games 60/300  positions=8607  (85s)
+2026-12-13 20:59:31,408 INFO    [MainThread] src.pretrain: heuristic games 70/300  positions=10078  (95s)
+2026-12-13 20:59:41,488 INFO    [MainThread] src.pretrain: heuristic games 80/300  positions=11474  (105s)
+2026-12-13 20:59:50,876 INFO    [MainThread] src.pretrain: heuristic games 90/300  positions=12956  (114s)
+2026-12-13 21:00:01,328 INFO    [MainThread] src.pretrain: heuristic games 100/300  positions=14412  (125s)
+2026-12-13 21:00:09,252 INFO    [MainThread] src.pretrain: heuristic games 110/300  positions=15690  (133s)
+2026-12-13 21:00:19,561 INFO    [MainThread] src.pretrain: heuristic games 120/300  positions=17137  (143s)
+2026-12-13 21:00:27,983 INFO    [MainThread] src.pretrain: heuristic games 130/300  positions=18391  (152s)
+2026-12-13 21:00:37,014 INFO    [MainThread] src.pretrain: heuristic games 140/300  positions=19816  (161s)
+2026-12-13 21:00:46,641 INFO    [MainThread] src.pretrain: heuristic games 150/300  positions=21176  (170s)
+2026-12-13 21:00:55,831 INFO    [MainThread] src.pretrain: heuristic games 160/300  positions=22541  (179s)
+2026-12-13 21:01:06,693 INFO    [MainThread] src.pretrain: heuristic games 170/300  positions=24141  (190s)
+2026-12-13 21:01:18,843 INFO    [MainThread] src.pretrain: heuristic games 180/300  positions=25556  (202s)
+2026-12-13 21:01:43,419 INFO    [MainThread] src.pretrain: heuristic games 190/300  positions=26814  (227s)
+2026-12-13 21:01:58,729 INFO    [MainThread] src.pretrain: heuristic games 200/300  positions=28017  (242s)
+2026-12-13 21:02:08,383 INFO    [MainThread] src.pretrain: heuristic games 210/300  positions=29411  (252s)
+2026-12-13 21:02:18,902 INFO    [MainThread] src.pretrain: heuristic games 220/300  positions=30841  (262s)
+2026-12-13 21:02:28,297 INFO    [MainThread] src.pretrain: heuristic games 230/300  positions=32194  (272s)
+2026-12-13 21:02:37,204 INFO    [MainThread] src.pretrain: heuristic games 240/300  positions=33547  (281s)
+2026-12-13 21:02:47,187 INFO    [MainThread] src.pretrain: heuristic games 250/300  positions=35030  (291s)
+2026-12-13 21:02:55,537 INFO    [MainThread] src.pretrain: heuristic games 260/300  positions=36356  (299s)
+2026-12-13 21:03:05,825 INFO    [MainThread] src.pretrain: heuristic games 270/300  positions=37776  (309s)
+2026-12-13 21:03:13,875 INFO    [MainThread] src.pretrain: heuristic games 280/300  positions=39008  (317s)
+2026-12-13 21:03:24,482 INFO    [MainThread] src.pretrain: heuristic games 290/300  positions=40542  (328s)
+2026-12-13 21:03:34,835 INFO    [MainThread] src.pretrain: heuristic games 300/300  positions=42007  (338s)
+2026-12-13 21:03:34,888 INFO    [MainThread] src.pretrain: heuristic: training 532252-parameter network on 42007 positions for 6 epochs
+2026-12-13 21:04:41,761 INFO    [MainThread] src.pretrain: heuristic epoch 1/6 | loss 4.881 policy 4.019 value 0.862 top1 0.10 | 65s
+2026-12-13 21:05:44,534 INFO    [MainThread] src.pretrain: heuristic epoch 2/6 | loss 3.743 policy 3.064 value 0.679 top1 0.15 | 128s
+2026-12-13 21:06:47,525 INFO    [MainThread] src.pretrain: heuristic epoch 3/6 | loss 3.556 policy 2.973 value 0.583 top1 0.17 | 191s
+2026-12-13 21:07:50,015 INFO    [MainThread] src.pretrain: heuristic epoch 4/6 | loss 3.437 policy 2.918 value 0.519 top1 0.19 | 253s
+2026-12-13 21:08:52,057 INFO    [MainThread] src.pretrain: heuristic epoch 5/6 | loss 3.363 policy 2.885 value 0.478 top1 0.21 | 316s
+2026-12-13 21:09:53,266 INFO    [MainThread] src.pretrain: heuristic epoch 6/6 | loss 3.321 policy 2.865 value 0.456 top1 0.22 | 377s
+2026-12-13 21:09:53,287 INFO    [MainThread] src.checkpoint: Saved best model: version=1 step=0 score=None
+2026-12-13 21:09:53,308 INFO    [MainThread] src.pretrain: Pretraining finished -> models\best.pt (version 1)
+2026-12-13 21:10:11,294 INFO    [MainThread] src.pretrain: Sanity check vs random mover (4 games, 48 sims): +4 =0 -0 (score 1.00)

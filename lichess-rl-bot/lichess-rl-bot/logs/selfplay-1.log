@@ -1,0 +1,138 @@
+2026-12-13 21:36:35,359 INFO    [MainThread] src.trainer: Self-play worker 1 started (model v1)
+2026-12-13 21:36:42,431 INFO    [MainThread] src.trainer: game 1: B plies=28 result=-1 (terminal) 7.1s v1
+2026-12-13 21:38:29,501 INFO    [MainThread] src.trainer: game 2: B plies=260 result=-1 (max_plies) 107.1s v1
+2026-12-13 21:39:28,779 INFO    [MainThread] src.trainer: game 3: D plies=231 result=+0 (terminal) 59.3s v1
+2026-12-13 21:40:39,791 INFO    [MainThread] src.trainer: game 4: W plies=260 result=+1 (max_plies) 71.0s v1
+2026-12-13 21:42:07,440 INFO    [MainThread] src.trainer: game 5: W plies=260 result=+1 (max_plies) 87.6s v1
+2026-12-13 21:43:22,065 INFO    [MainThread] src.trainer: game 6: W plies=260 result=+1 (max_plies) 74.6s v1
+2026-12-13 21:44:26,394 INFO    [MainThread] src.trainer: game 7: W plies=260 result=+1 (max_plies) 64.3s v1
+2026-12-13 21:44:59,281 INFO    [MainThread] src.trainer: game 8: B plies=130 result=-1 (terminal) 32.9s v1
+2026-12-13 21:45:44,181 INFO    [MainThread] src.trainer: Self-play worker 1 stopped after 8 games
+2026-12-13 22:12:39,163 INFO    [MainThread] src.trainer: Self-play worker 1 started (model v1)
+2026-12-13 22:12:59,748 INFO    [MainThread] src.trainer: game 1: D plies=78 result=+0 (terminal) 20.6s v1
+2026-12-13 22:13:17,500 INFO    [MainThread] src.trainer: game 2: W plies=67 result=+1 (terminal) 17.7s v1
+2026-12-13 22:13:37,843 INFO    [MainThread] src.trainer: game 3: W plies=77 result=+1 (terminal) 20.3s v1
+2026-12-13 22:13:51,053 INFO    [MainThread] src.trainer: game 4: W plies=53 result=+1 (terminal) 13.2s v1
+2026-12-13 22:14:10,968 INFO    [MainThread] src.trainer: game 5: W plies=81 result=+1 (terminal) 19.9s v1
+2026-12-13 22:15:13,194 INFO    [MainThread] src.trainer: game 6: B plies=260 result=-1 (max_plies) 62.2s v1
+2026-12-13 22:16:27,312 INFO    [MainThread] src.trainer: game 7: W plies=260 result=+1 (max_plies) 74.1s v1
+2026-12-13 22:16:27,336 INFO    [MainThread] src.checkpoint: Loaded best model version 2
+2026-12-13 22:17:05,118 INFO    [MainThread] src.trainer: game 8: B plies=144 result=-1 (terminal) 37.8s v2
+2026-12-13 22:17:35,856 INFO    [MainThread] src.trainer: game 9: B plies=130 result=-1 (terminal) 30.7s v2
+2026-12-13 22:17:36,965 INFO    [MainThread] src.trainer: game 10: W plies=5 result=+1 (terminal) 1.1s v2
+2026-12-13 22:17:38,680 INFO    [MainThread] src.trainer: game 11: W plies=7 result=+1 (terminal) 1.7s v2
+2026-12-13 22:18:01,869 INFO    [MainThread] src.trainer: game 12: B plies=90 result=-1 (terminal) 23.2s v2
+2026-12-13 22:18:01,900 INFO    [MainThread] src.checkpoint: Loaded best model version 3
+2026-12-13 22:19:18,458 INFO    [MainThread] src.trainer: game 13: B plies=260 result=-1 (max_plies) 76.5s v3
+2026-12-13 22:20:05,078 INFO    [MainThread] src.trainer: game 14: B plies=180 result=-1 (terminal) 46.6s v3
+2026-12-13 22:20:26,580 INFO    [MainThread] src.trainer: game 15: B plies=86 result=-1 (terminal) 21.5s v3
+2026-12-13 22:21:30,839 INFO    [MainThread] src.trainer: game 16: W plies=260 result=+1 (max_plies) 64.2s v3
+2026-12-13 22:21:43,957 INFO    [MainThread] src.trainer: game 17: W plies=51 result=+1 (terminal) 13.1s v3
+2026-12-13 22:22:47,125 INFO    [MainThread] src.trainer: game 18: W plies=260 result=+1 (max_plies) 63.2s v3
+2026-12-13 22:23:21,410 INFO    [MainThread] src.trainer: game 19: W plies=139 result=+1 (terminal) 34.3s v3
+2026-12-13 22:23:54,992 INFO    [MainThread] src.trainer: game 20: W plies=141 result=+1 (terminal) 33.6s v3
+2026-12-13 22:23:56,018 INFO    [MainThread] src.trainer: game 21: W plies=5 result=+1 (terminal) 1.0s v3
+2026-12-13 22:24:32,550 INFO    [MainThread] src.trainer: game 22: B plies=160 result=-1 (terminal) 36.5s v3
+2026-12-13 22:25:02,445 INFO    [MainThread] src.trainer: Self-play worker 1 stopped after 22 games
+2026-12-13 22:28:43,918 INFO    [MainThread] src.trainer: Self-play worker 1 started (model v3)
+2026-12-13 22:29:11,314 INFO    [MainThread] src.trainer: game 1: B plies=102 result=-1 (terminal) 27.4s v3
+2026-12-13 22:29:38,466 INFO    [MainThread] src.trainer: game 2: W plies=87 result=+1 (terminal) 27.1s v3
+2026-12-13 22:30:10,415 INFO    [MainThread] src.trainer: game 3: W plies=123 result=+1 (terminal) 31.9s v3
+2026-12-13 22:30:47,393 INFO    [MainThread] src.trainer: game 4: B plies=146 result=-1 (terminal) 37.0s v3
+2026-12-13 22:30:56,639 INFO    [MainThread] src.trainer: game 5: B plies=36 result=-1 (terminal) 9.2s v3
+2026-12-13 22:31:25,855 INFO    [MainThread] src.trainer: game 6: D plies=128 result=+0 (terminal) 29.2s v3
+2026-12-13 22:31:38,724 INFO    [MainThread] src.trainer: game 7: W plies=67 result=+1 (terminal) 12.9s v3
+2026-12-13 22:32:29,300 INFO    [MainThread] src.trainer: game 8: W plies=260 result=+1 (max_plies) 50.6s v3
+2026-12-13 22:32:59,873 INFO    [MainThread] src.trainer: game 9: B plies=158 result=-1 (terminal) 30.6s v3
+2026-12-13 22:34:20,547 INFO    [MainThread] src.trainer: game 10: D plies=231 result=+0 (terminal) 80.7s v3
+2026-12-13 22:35:13,330 INFO    [MainThread] src.trainer: game 11: W plies=260 result=+1 (max_plies) 52.8s v3
+2026-12-13 22:36:04,148 INFO    [MainThread] src.trainer: game 12: B plies=260 result=-1 (max_plies) 50.8s v3
+2026-12-13 22:36:10,815 INFO    [MainThread] src.trainer: game 13: W plies=35 result=+1 (terminal) 6.7s v3
+2026-12-13 22:37:01,019 INFO    [MainThread] src.trainer: game 14: W plies=260 result=+1 (max_plies) 50.2s v3
+2026-12-13 22:37:24,767 INFO    [MainThread] src.trainer: game 15: D plies=121 result=+0 (terminal) 23.7s v3
+2026-12-13 22:37:40,569 INFO    [MainThread] src.trainer: game 16: B plies=72 result=-1 (terminal) 15.8s v3
+2026-12-13 22:38:31,325 INFO    [MainThread] src.trainer: game 17: W plies=260 result=+1 (max_plies) 50.7s v3
+2026-12-13 22:39:21,143 INFO    [MainThread] src.trainer: game 18: W plies=260 result=+1 (max_plies) 49.8s v3
+2026-12-13 22:39:21,152 INFO    [MainThread] src.checkpoint: Loaded best model version 4
+2026-12-13 22:40:07,178 INFO    [MainThread] src.trainer: game 19: D plies=244 result=+0 (terminal) 46.0s v4
+2026-12-13 22:40:16,484 INFO    [MainThread] src.trainer: game 20: W plies=47 result=+1 (terminal) 9.3s v4
+2026-12-13 22:41:04,436 INFO    [MainThread] src.trainer: game 21: W plies=260 result=+1 (max_plies) 47.9s v4
+2026-12-13 22:41:55,240 INFO    [MainThread] src.trainer: game 22: B plies=260 result=-1 (max_plies) 50.8s v4
+2026-12-13 22:42:28,751 INFO    [MainThread] src.trainer: game 23: W plies=173 result=+1 (terminal) 33.5s v4
+2026-12-13 22:43:06,393 INFO    [MainThread] src.trainer: game 24: D plies=207 result=+0 (terminal) 37.6s v4
+2026-12-13 22:43:51,745 INFO    [MainThread] src.trainer: game 25: D plies=243 result=+0 (terminal) 45.3s v4
+2026-12-13 22:44:02,895 INFO    [MainThread] src.trainer: game 26: W plies=57 result=+1 (terminal) 11.1s v4
+2026-12-13 22:44:43,168 INFO    [MainThread] src.trainer: game 27: D plies=212 result=+0 (terminal) 40.3s v4
+2026-12-13 22:45:32,356 INFO    [MainThread] src.trainer: game 28: B plies=260 result=-1 (max_plies) 49.2s v4
+2026-12-13 22:46:51,122 INFO    [MainThread] src.trainer: game 29: B plies=238 result=-1 (terminal) 78.8s v4
+2026-12-13 22:47:34,234 INFO    [MainThread] src.trainer: game 30: D plies=224 result=+0 (terminal) 43.1s v4
+2026-12-13 22:47:34,259 INFO    [MainThread] src.checkpoint: Loaded best model version 5
+2026-12-13 22:47:45,179 INFO    [MainThread] src.trainer: game 31: B plies=54 result=-1 (terminal) 10.9s v5
+2026-12-13 22:48:33,916 INFO    [MainThread] src.trainer: game 32: D plies=260 result=+0 (max_plies) 48.7s v5
+2026-12-13 22:49:18,764 INFO    [MainThread] src.trainer: game 33: D plies=238 result=+0 (terminal) 44.8s v5
+2026-12-13 22:49:33,913 INFO    [MainThread] src.trainer: game 34: D plies=81 result=+0 (terminal) 15.1s v5
+2026-12-13 22:49:45,063 INFO    [MainThread] src.trainer: game 35: B plies=56 result=-1 (terminal) 11.1s v5
+2026-12-13 22:50:00,592 INFO    [MainThread] src.trainer: game 36: B plies=78 result=-1 (terminal) 15.5s v5
+2026-12-13 22:50:07,530 INFO    [MainThread] src.trainer: game 37: B plies=36 result=-1 (terminal) 6.9s v5
+2026-12-13 22:50:57,976 INFO    [MainThread] src.trainer: game 38: B plies=260 result=-1 (max_plies) 50.4s v5
+2026-12-13 22:51:17,886 INFO    [MainThread] src.trainer: game 39: W plies=107 result=+1 (terminal) 19.9s v5
+2026-12-13 22:51:51,655 INFO    [MainThread] src.trainer: game 40: D plies=176 result=+0 (terminal) 33.8s v5
+2026-12-13 22:52:09,823 INFO    [MainThread] src.trainer: game 41: B plies=92 result=-1 (terminal) 18.2s v5
+2026-12-13 22:52:28,208 INFO    [MainThread] src.trainer: game 42: D plies=95 result=+0 (terminal) 18.4s v5
+2026-12-13 22:53:10,111 INFO    [MainThread] src.trainer: game 43: B plies=142 result=-1 (terminal) 41.9s v5
+2026-12-13 22:53:20,024 INFO    [MainThread] src.trainer: game 44: W plies=49 result=+1 (terminal) 9.9s v5
+2026-12-13 22:54:05,259 INFO    [MainThread] src.trainer: game 45: D plies=200 result=+0 (terminal) 45.2s v5
+2026-12-13 22:55:41,844 INFO    [MainThread] src.trainer: game 46: D plies=219 result=+0 (terminal) 96.6s v5
+2026-12-13 22:56:00,394 INFO    [MainThread] src.trainer: game 47: W plies=89 result=+1 (terminal) 18.5s v5
+2026-12-13 22:56:48,274 INFO    [MainThread] src.trainer: game 48: B plies=260 result=-1 (max_plies) 47.9s v5
+2026-12-13 22:57:31,544 INFO    [MainThread] src.trainer: game 49: D plies=235 result=+0 (terminal) 43.3s v5
+2026-12-13 22:58:19,484 INFO    [MainThread] src.trainer: game 50: W plies=260 result=+1 (max_plies) 47.9s v5
+2026-12-13 22:58:36,746 INFO    [MainThread] src.trainer: game 51: W plies=89 result=+1 (terminal) 17.3s v5
+2026-12-13 22:59:19,824 INFO    [MainThread] src.trainer: game 52: D plies=237 result=+0 (terminal) 43.1s v5
+2026-12-13 22:59:52,170 INFO    [MainThread] src.trainer: Self-play worker 1 stopped after 52 games
+2026-12-13 23:02:14,269 INFO    [MainThread] src.trainer: Self-play worker 1 started (model v5)
+2026-12-13 23:03:00,483 INFO    [MainThread] src.trainer: game 1: D plies=225 result=+0 (terminal) 46.2s v5
+2026-12-13 23:03:45,699 INFO    [MainThread] src.trainer: game 2: D plies=224 result=+0 (terminal) 45.2s v5
+2026-12-13 23:04:05,309 INFO    [MainThread] src.trainer: game 3: D plies=95 result=+0 (terminal) 19.6s v5
+2026-12-13 23:04:48,562 INFO    [MainThread] src.trainer: game 4: D plies=208 result=+0 (terminal) 43.2s v5
+2026-12-13 23:05:15,654 INFO    [MainThread] src.trainer: game 5: B plies=124 result=-1 (terminal) 27.1s v5
+2026-12-13 23:05:42,682 INFO    [MainThread] src.trainer: game 6: B plies=130 result=-1 (terminal) 27.0s v5
+2026-12-13 23:06:15,997 INFO    [MainThread] src.trainer: game 7: B plies=166 result=-1 (terminal) 33.3s v5
+2026-12-13 23:06:26,605 INFO    [MainThread] src.trainer: game 8: W plies=51 result=+1 (terminal) 10.6s v5
+2026-12-13 23:06:39,363 INFO    [MainThread] src.trainer: game 9: W plies=63 result=+1 (terminal) 12.8s v5
+2026-12-13 23:07:30,633 INFO    [MainThread] src.trainer: game 10: B plies=260 result=-1 (max_plies) 51.3s v5
+2026-12-13 23:08:19,647 INFO    [MainThread] src.trainer: game 11: B plies=260 result=-1 (max_plies) 49.0s v5
+2026-12-13 23:08:32,657 INFO    [MainThread] src.trainer: game 12: B plies=66 result=-1 (terminal) 13.0s v5
+2026-12-13 23:09:13,427 INFO    [MainThread] src.trainer: game 13: W plies=219 result=+1 (terminal) 40.8s v5
+2026-12-13 23:09:39,086 INFO    [MainThread] src.trainer: game 14: B plies=136 result=-1 (terminal) 25.6s v5
+2026-12-13 23:09:51,531 INFO    [MainThread] src.trainer: game 15: B plies=64 result=-1 (terminal) 12.4s v5
+2026-12-13 23:10:41,018 INFO    [MainThread] src.trainer: game 16: W plies=260 result=+1 (max_plies) 49.5s v5
+2026-12-13 23:11:30,228 INFO    [MainThread] src.trainer: game 17: D plies=260 result=+0 (terminal) 49.2s v5
+2026-12-13 23:11:53,676 INFO    [MainThread] src.trainer: game 18: D plies=123 result=+0 (terminal) 23.4s v5
+2026-12-13 23:12:01,734 INFO    [MainThread] src.trainer: game 19: B plies=42 result=-1 (terminal) 8.1s v5
+2026-12-13 23:12:50,515 INFO    [MainThread] src.trainer: game 20: W plies=260 result=+1 (max_plies) 48.8s v5
+2026-12-13 23:13:28,557 INFO    [MainThread] src.trainer: game 21: D plies=206 result=+0 (terminal) 38.0s v5
+2026-12-13 23:14:17,282 INFO    [MainThread] src.trainer: game 22: B plies=260 result=-1 (max_plies) 48.7s v5
+2026-12-13 23:15:06,329 INFO    [MainThread] src.trainer: game 23: W plies=260 result=+1 (max_plies) 49.0s v5
+2026-12-13 23:16:14,250 INFO    [MainThread] src.trainer: game 24: B plies=186 result=-1 (terminal) 67.9s v5
+2026-12-13 23:16:14,302 INFO    [MainThread] src.checkpoint: Loaded best model version 6
+2026-12-13 23:17:46,395 INFO    [MainThread] src.trainer: game 25: D plies=228 result=+0 (terminal) 92.1s v6
+2026-12-13 23:18:26,565 INFO    [MainThread] src.trainer: game 26: D plies=204 result=+0 (terminal) 40.2s v6
+2026-12-13 23:19:16,546 INFO    [MainThread] src.trainer: game 27: B plies=260 result=-1 (max_plies) 50.0s v6
+2026-12-13 23:19:23,846 INFO    [MainThread] src.trainer: game 28: B plies=38 result=-1 (terminal) 7.3s v6
+2026-12-13 23:19:50,006 INFO    [MainThread] src.trainer: game 29: W plies=95 result=+1 (terminal) 26.2s v6
+2026-12-13 23:20:53,074 INFO    [MainThread] src.trainer: game 30: B plies=260 result=-1 (max_plies) 63.1s v6
+2026-12-13 23:21:57,745 INFO    [MainThread] src.trainer: game 31: B plies=260 result=-1 (max_plies) 64.7s v6
+2026-12-13 23:23:59,902 INFO    [MainThread] src.trainer: game 32: B plies=260 result=-1 (max_plies) 122.1s v6
+2026-12-13 23:25:52,499 INFO    [MainThread] src.trainer: game 33: W plies=143 result=+1 (terminal) 112.6s v6
+2026-12-13 23:28:22,675 INFO    [MainThread] src.trainer: game 34: D plies=251 result=+0 (terminal) 150.1s v6
+2026-12-13 23:28:52,880 INFO    [MainThread] src.trainer: game 35: W plies=39 result=+1 (terminal) 30.2s v6
+2026-12-13 23:29:26,836 INFO    [MainThread] src.trainer: game 36: W plies=45 result=+1 (terminal) 33.9s v6
+2026-12-13 23:30:25,129 INFO    [MainThread] src.trainer: game 37: D plies=106 result=+0 (terminal) 58.3s v6
+2026-12-13 23:30:49,025 INFO    [MainThread] src.trainer: game 38: W plies=33 result=+1 (terminal) 23.9s v6
+2026-12-13 23:32:14,410 INFO    [MainThread] src.trainer: Self-play worker 1 stopped after 38 games
+2026-12-15 11:15:15,172 INFO    [MainThread] src.trainer: Self-play worker 1 started (model v7)
+2026-12-15 11:15:28,189 INFO    [MainThread] src.trainer: game 1: W plies=67 result=+1 (terminal) 13.0s v7
+2026-12-15 11:15:46,052 INFO    [MainThread] src.trainer: game 2: W plies=91 result=+1 (terminal) 17.9s v7
+2026-12-15 11:16:35,063 INFO    [MainThread] src.trainer: game 3: B plies=260 result=-1 (max_plies) 49.0s v7
+2026-12-15 11:17:18,945 INFO    [MainThread] src.trainer: Self-play worker 1 stopped after 3 games

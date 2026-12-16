@@ -1,0 +1,176 @@
+2026-12-13 21:36:32,299 INFO    [MainThread] src.trainer: Started 2 self-play worker(s)
+2026-12-13 21:36:34,467 INFO    [MainThread] src.trainer: Trainer ready: 532252 parameters, device=cpu, step=0, best version=1
+2026-12-13 21:36:34,568 INFO    [MainThread] src.trainer: Waiting for data: 226 / 3000 positions {'selfplay': 0, 'live': 226}
+2026-12-13 21:37:04,600 INFO    [MainThread] src.trainer: Waiting for data: 254 / 3000 positions {'selfplay': 28, 'live': 226}
+2026-12-13 21:37:34,614 INFO    [MainThread] src.trainer: Waiting for data: 254 / 3000 positions {'selfplay': 28, 'live': 226}
+2026-12-13 21:38:04,632 INFO    [MainThread] src.trainer: Waiting for data: 254 / 3000 positions {'selfplay': 28, 'live': 226}
+2026-12-13 21:38:34,706 INFO    [MainThread] src.trainer: Waiting for data: 774 / 3000 positions {'selfplay': 548, 'live': 226}
+2026-12-13 21:39:04,746 INFO    [MainThread] src.trainer: Waiting for data: 774 / 3000 positions {'selfplay': 548, 'live': 226}
+2026-12-13 21:39:34,843 INFO    [MainThread] src.trainer: Waiting for data: 1253 / 3000 positions {'selfplay': 1027, 'live': 226}
+2026-12-13 21:40:04,873 INFO    [MainThread] src.trainer: Waiting for data: 1253 / 3000 positions {'selfplay': 1027, 'live': 226}
+2026-12-13 21:40:34,913 INFO    [MainThread] src.trainer: Waiting for data: 1405 / 3000 positions {'selfplay': 1179, 'live': 226}
+2026-12-13 21:41:04,966 INFO    [MainThread] src.trainer: Waiting for data: 1665 / 3000 positions {'selfplay': 1439, 'live': 226}
+2026-12-13 21:41:34,987 INFO    [MainThread] src.trainer: Waiting for data: 1665 / 3000 positions {'selfplay': 1439, 'live': 226}
+2026-12-13 21:42:05,034 INFO    [MainThread] src.trainer: Waiting for data: 1925 / 3000 positions {'selfplay': 1699, 'live': 226}
+2026-12-13 21:42:35,079 INFO    [MainThread] src.trainer: Waiting for data: 2185 / 3000 positions {'selfplay': 1959, 'live': 226}
+2026-12-13 21:43:05,150 INFO    [MainThread] src.trainer: Waiting for data: 2485 / 3000 positions {'selfplay': 2259, 'live': 226}
+2026-12-13 21:43:35,233 INFO    [MainThread] src.trainer: Waiting for data: 2820 / 3000 positions {'selfplay': 2594, 'live': 226}
+2026-12-13 21:44:05,246 INFO    [MainThread] src.trainer: Waiting for data: 2820 / 3000 positions {'selfplay': 2594, 'live': 226}
+2026-12-13 21:45:16,889 INFO    [MainThread] src.trainer: cycle 1 step 78 | loss 3.044 (policy 2.850 value 0.194 top1 0.30) | buffer {'selfplay': 3114, 'live': 226} | lr 1.00e-03 | 41.6s
+2026-12-13 21:45:18,540 INFO    [MainThread] src.trainer: cycle 2 step 81 | loss 2.834 (policy 2.762 value 0.073 top1 0.34) | buffer {'selfplay': 3244, 'live': 226} | lr 1.00e-03 | 1.6s
+2026-12-13 21:45:44,008 INFO    [MainThread] src.trainer: Signal 2 received - shutting down gracefully
+2026-12-13 21:45:44,045 INFO    [MainThread] src.trainer: Trainer stopped at step 81 (final checkpoint saved)
+2026-12-13 22:12:36,192 INFO    [MainThread] src.trainer: Started 2 self-play worker(s)
+2026-12-13 22:12:38,298 INFO    [MainThread] src.trainer: Trainer ready: 532252 parameters, device=cpu, step=81, best version=1
+2026-12-13 22:13:28,916 INFO    [MainThread] src.trainer: cycle 3 step 177 | loss 2.730 (policy 2.694 value 0.036 top1 0.40) | buffer {'selfplay': 3504, 'live': 617} | lr 1.00e-03 | 50.4s
+2026-12-13 22:13:32,783 INFO    [MainThread] src.trainer: cycle 4 step 184 | loss 2.802 (policy 2.673 value 0.129 top1 0.45) | buffer {'selfplay': 3809, 'live': 617} | lr 1.00e-03 | 3.8s
+2026-12-13 22:13:43,830 INFO    [MainThread] src.trainer: cycle 5 step 186 | loss 2.692 (policy 2.613 value 0.079 top1 0.45) | buffer {'selfplay': 3886, 'live': 617} | lr 1.00e-03 | 1.0s
+2026-12-13 22:15:18,634 INFO    [MainThread] src.trainer: Arena: candidate vs best v1  +5 =1 -4  score=0.550 (need 0.55) in 95s
+2026-12-13 22:15:18,662 INFO    [MainThread] src.checkpoint: Saved best model: version=2 step=186 score=0.55
+2026-12-13 22:15:27,292 INFO    [MainThread] src.trainer: cycle 6 step 202 | loss 2.872 (policy 2.761 value 0.110 top1 0.38) | buffer {'selfplay': 4547, 'live': 617} | lr 1.00e-03 | 8.5s
+2026-12-13 22:15:40,639 INFO    [MainThread] src.trainer: cycle 7 step 208 | loss 2.815 (policy 2.727 value 0.088 top1 0.39) | buffer {'selfplay': 4812, 'live': 617} | lr 1.00e-03 | 3.3s
+2026-12-13 22:16:01,781 INFO    [MainThread] src.trainer: cycle 8 step 210 | loss 2.814 (policy 2.764 value 0.050 top1 0.37) | buffer {'selfplay': 4920, 'live': 617} | lr 1.00e-03 | 1.1s
+2026-12-13 22:16:13,433 INFO    [MainThread] src.trainer: cycle 9 step 211 | loss 2.875 (policy 2.807 value 0.068 top1 0.38) | buffer {'selfplay': 4949, 'live': 617} | lr 1.00e-03 | 1.6s
+2026-12-13 22:16:36,694 INFO    [MainThread] src.trainer: cycle 10 step 217 | loss 2.791 (policy 2.724 value 0.067 top1 0.38) | buffer {'selfplay': 5209, 'live': 617} | lr 1.00e-03 | 3.2s
+2026-12-13 22:17:59,425 INFO    [MainThread] src.trainer: Arena: candidate vs best v2  +4 =3 -3  score=0.550 (need 0.55) in 83s
+2026-12-13 22:17:59,452 INFO    [MainThread] src.checkpoint: Saved best model: version=3 step=217 score=0.55
+2026-12-13 22:18:06,715 INFO    [MainThread] src.trainer: cycle 11 step 230 | loss 2.816 (policy 2.739 value 0.076 top1 0.39) | buffer {'selfplay': 5755, 'live': 617} | lr 1.00e-03 | 7.2s
+2026-12-13 22:18:07,840 INFO    [MainThread] src.trainer: cycle 12 step 232 | loss 2.805 (policy 2.735 value 0.070 top1 0.37) | buffer {'selfplay': 5845, 'live': 617} | lr 1.00e-03 | 1.1s
+2026-12-13 22:18:41,241 INFO    [MainThread] src.trainer: cycle 13 step 238 | loss 2.821 (policy 2.734 value 0.087 top1 0.37) | buffer {'selfplay': 6105, 'live': 617} | lr 1.00e-03 | 3.4s
+2026-12-13 22:19:24,666 INFO    [MainThread] src.trainer: cycle 14 step 244 | loss 2.810 (policy 2.753 value 0.057 top1 0.38) | buffer {'selfplay': 6365, 'live': 617} | lr 1.00e-03 | 3.4s
+2026-12-13 22:19:37,405 INFO    [MainThread] src.trainer: cycle 15 step 249 | loss 2.804 (policy 2.744 value 0.060 top1 0.37) | buffer {'selfplay': 6579, 'live': 617} | lr 1.00e-03 | 2.7s
+2026-12-13 22:20:35,628 INFO    [MainThread] src.trainer: Arena: candidate vs best v3  +4 =1 -5  score=0.450 (need 0.55) in 58s
+2026-12-13 22:20:40,679 INFO    [MainThread] src.trainer: cycle 16 step 258 | loss 2.836 (policy 2.724 value 0.112 top1 0.37) | buffer {'selfplay': 6946, 'live': 617} | lr 1.00e-03 | 5.0s
+2026-12-13 22:21:14,093 INFO    [MainThread] src.trainer: cycle 17 step 264 | loss 2.877 (policy 2.760 value 0.117 top1 0.37) | buffer {'selfplay': 7206, 'live': 617} | lr 1.00e-03 | 3.4s
+2026-12-13 22:21:37,519 INFO    [MainThread] src.trainer: cycle 18 step 270 | loss 2.821 (policy 2.729 value 0.093 top1 0.38) | buffer {'selfplay': 7466, 'live': 617} | lr 1.00e-03 | 3.4s
+2026-12-13 22:21:50,177 INFO    [MainThread] src.trainer: cycle 19 step 275 | loss 2.953 (policy 2.790 value 0.163 top1 0.37) | buffer {'selfplay': 7665, 'live': 617} | lr 1.00e-03 | 2.6s
+2026-12-13 22:22:56,795 INFO    [MainThread] src.trainer: cycle 20 step 287 | loss 2.868 (policy 2.731 value 0.137 top1 0.37) | buffer {'selfplay': 8185, 'live': 617} | lr 1.00e-03 | 6.5s
+2026-12-13 22:24:37,877 INFO    [MainThread] src.trainer: Arena: candidate vs best v3  +3 =2 -5  score=0.400 (need 0.55) in 101s
+2026-12-13 22:24:46,869 INFO    [MainThread] src.trainer: cycle 21 step 304 | loss 2.914 (policy 2.734 value 0.179 top1 0.36) | buffer {'selfplay': 8918, 'live': 617} | lr 1.00e-03 | 8.9s
+2026-12-13 22:25:02,127 INFO    [MainThread] src.trainer: Signal 2 received - shutting down gracefully
+2026-12-13 22:25:02,171 INFO    [MainThread] src.trainer: Trainer stopped at step 304 (final checkpoint saved)
+2026-12-13 22:28:40,661 INFO    [MainThread] src.trainer: Started 2 self-play worker(s)
+2026-12-13 22:28:42,851 INFO    [MainThread] src.trainer: Trainer ready: 532252 parameters, device=cpu, step=304, best version=3
+2026-12-13 22:30:33,682 INFO    [MainThread] src.trainer: cycle 22 step 504 | loss 2.722 (policy 2.666 value 0.056 top1 0.43) | buffer {'selfplay': 9178, 'live': 669} | lr 1.00e-03 | 110.7s
+2026-12-13 22:30:56,813 INFO    [MainThread] src.trainer: cycle 23 step 548 | loss 2.650 (policy 2.610 value 0.040 top1 0.47) | buffer {'selfplay': 9750, 'live': 669} | lr 1.00e-03 | 23.1s
+2026-12-13 22:30:58,840 INFO    [MainThread] src.trainer: cycle 24 step 552 | loss 2.725 (policy 2.652 value 0.073 top1 0.47) | buffer {'selfplay': 9932, 'live': 669} | lr 1.00e-03 | 2.0s
+2026-12-13 22:31:11,692 INFO    [MainThread] src.trainer: cycle 25 step 558 | loss 2.749 (policy 2.637 value 0.112 top1 0.46) | buffer {'selfplay': 10192, 'live': 669} | lr 1.00e-03 | 2.8s
+2026-12-13 22:32:31,705 INFO    [MainThread] src.trainer: Arena: candidate vs best v3  +3 =2 -5  score=0.400 (need 0.55) in 80s
+2026-12-13 22:32:38,660 INFO    [MainThread] src.trainer: cycle 26 step 575 | loss 2.768 (policy 2.651 value 0.117 top1 0.43) | buffer {'selfplay': 10907, 'live': 669} | lr 1.00e-03 | 6.9s
+2026-12-13 22:32:51,118 INFO    [MainThread] src.trainer: cycle 27 step 581 | loss 2.709 (policy 2.620 value 0.089 top1 0.44) | buffer {'selfplay': 11167, 'live': 669} | lr 1.00e-03 | 2.4s
+2026-12-13 22:33:02,725 INFO    [MainThread] src.trainer: cycle 28 step 585 | loss 2.779 (policy 2.620 value 0.159 top1 0.44) | buffer {'selfplay': 11325, 'live': 669} | lr 1.00e-03 | 1.6s
+2026-12-13 22:33:59,233 INFO    [MainThread] src.trainer: cycle 29 step 591 | loss 2.749 (policy 2.640 value 0.109 top1 0.44) | buffer {'selfplay': 11585, 'live': 669} | lr 1.00e-03 | 6.4s
+2026-12-13 22:34:31,282 INFO    [MainThread] src.trainer: cycle 30 step 596 | loss 2.865 (policy 2.696 value 0.170 top1 0.44) | buffer {'selfplay': 11816, 'live': 669} | lr 1.00e-03 | 2.0s
+2026-12-13 22:35:53,810 INFO    [MainThread] src.trainer: Arena: candidate vs best v3  +2 =3 -5  score=0.350 (need 0.55) in 83s
+2026-12-13 22:36:00,773 INFO    [MainThread] src.trainer: cycle 31 step 613 | loss 2.800 (policy 2.662 value 0.138 top1 0.43) | buffer {'selfplay': 12537, 'live': 669} | lr 1.00e-03 | 6.9s
+2026-12-13 22:36:13,690 INFO    [MainThread] src.trainer: cycle 32 step 619 | loss 2.758 (policy 2.653 value 0.105 top1 0.41) | buffer {'selfplay': 12797, 'live': 669} | lr 1.00e-03 | 2.9s
+2026-12-13 22:36:14,266 INFO    [MainThread] src.trainer: cycle 33 step 620 | loss 2.695 (policy 2.620 value 0.075 top1 0.44) | buffer {'selfplay': 12832, 'live': 669} | lr 1.00e-03 | 0.6s
+2026-12-13 22:36:36,858 INFO    [MainThread] src.trainer: cycle 34 step 626 | loss 2.807 (policy 2.703 value 0.104 top1 0.42) | buffer {'selfplay': 13092, 'live': 669} | lr 1.00e-03 | 2.5s
+2026-12-13 22:37:09,625 INFO    [MainThread] src.trainer: cycle 35 step 632 | loss 2.742 (policy 2.634 value 0.108 top1 0.42) | buffer {'selfplay': 13352, 'live': 669} | lr 1.00e-03 | 2.7s
+2026-12-13 22:38:34,558 INFO    [MainThread] src.trainer: Arena: candidate vs best v3  +6 =1 -3  score=0.650 (need 0.55) in 85s
+2026-12-13 22:38:34,575 INFO    [MainThread] src.checkpoint: Saved best model: version=4 step=632 score=0.65
+2026-12-13 22:38:44,212 INFO    [MainThread] src.trainer: cycle 36 step 656 | loss 2.796 (policy 2.676 value 0.120 top1 0.40) | buffer {'selfplay': 14390, 'live': 669} | lr 1.00e-03 | 9.5s
+2026-12-13 22:38:55,440 INFO    [MainThread] src.trainer: cycle 37 step 659 | loss 2.798 (policy 2.715 value 0.083 top1 0.41) | buffer {'selfplay': 14488, 'live': 669} | lr 1.00e-03 | 1.2s
+2026-12-13 22:39:28,088 INFO    [MainThread] src.trainer: cycle 38 step 665 | loss 2.728 (policy 2.640 value 0.088 top1 0.43) | buffer {'selfplay': 14748, 'live': 669} | lr 1.00e-03 | 2.6s
+2026-12-13 22:39:40,605 INFO    [MainThread] src.trainer: cycle 39 step 671 | loss 2.739 (policy 2.649 value 0.090 top1 0.44) | buffer {'selfplay': 15008, 'live': 669} | lr 1.00e-03 | 2.5s
+2026-12-13 22:40:13,114 INFO    [MainThread] src.trainer: cycle 40 step 677 | loss 2.780 (policy 2.643 value 0.137 top1 0.41) | buffer {'selfplay': 15252, 'live': 669} | lr 1.00e-03 | 2.5s
+2026-12-13 22:41:36,813 INFO    [MainThread] src.trainer: Arena: candidate vs best v4  +3 =2 -5  score=0.400 (need 0.55) in 84s
+2026-12-13 22:41:44,923 INFO    [MainThread] src.trainer: cycle 41 step 696 | loss 2.791 (policy 2.680 value 0.111 top1 0.41) | buffer {'selfplay': 16075, 'live': 669} | lr 1.00e-03 | 8.0s
+2026-12-13 22:41:46,628 INFO    [MainThread] src.trainer: cycle 42 step 700 | loss 2.776 (policy 2.699 value 0.077 top1 0.38) | buffer {'selfplay': 16249, 'live': 669} | lr 1.00e-03 | 1.7s
+2026-12-13 22:41:59,044 INFO    [MainThread] src.trainer: cycle 43 step 706 | loss 2.792 (policy 2.702 value 0.090 top1 0.40) | buffer {'selfplay': 16509, 'live': 669} | lr 1.00e-03 | 2.4s
+2026-12-13 22:42:32,670 INFO    [MainThread] src.trainer: cycle 44 step 715 | loss 2.766 (policy 2.638 value 0.128 top1 0.43) | buffer {'selfplay': 16899, 'live': 669} | lr 1.00e-03 | 3.6s
+2026-12-13 22:43:14,809 INFO    [MainThread] src.trainer: cycle 45 step 720 | loss 2.744 (policy 2.607 value 0.137 top1 0.40) | buffer {'selfplay': 17106, 'live': 669} | lr 1.00e-03 | 2.1s
+2026-12-13 22:44:25,920 INFO    [MainThread] src.trainer: Arena: candidate vs best v4  +2 =1 -7  score=0.250 (need 0.55) in 71s
+2026-12-13 22:44:33,729 INFO    [MainThread] src.trainer: cycle 46 step 739 | loss 2.835 (policy 2.675 value 0.160 top1 0.40) | buffer {'selfplay': 17893, 'live': 669} | lr 1.00e-03 | 7.7s
+2026-12-13 22:44:35,433 INFO    [MainThread] src.trainer: cycle 47 step 743 | loss 2.831 (policy 2.685 value 0.146 top1 0.40) | buffer {'selfplay': 18071, 'live': 669} | lr 1.00e-03 | 1.7s
+2026-12-13 22:44:47,516 INFO    [MainThread] src.trainer: cycle 48 step 748 | loss 2.844 (policy 2.700 value 0.144 top1 0.40) | buffer {'selfplay': 18283, 'live': 669} | lr 1.00e-03 | 2.1s
+2026-12-13 22:45:29,996 INFO    [MainThread] src.trainer: cycle 49 step 754 | loss 2.828 (policy 2.689 value 0.138 top1 0.42) | buffer {'selfplay': 18543, 'live': 669} | lr 1.00e-03 | 2.4s
+2026-12-13 22:45:42,494 INFO    [MainThread] src.trainer: cycle 50 step 760 | loss 2.735 (policy 2.603 value 0.132 top1 0.43) | buffer {'selfplay': 18803, 'live': 669} | lr 1.00e-03 | 2.5s
+2026-12-13 22:47:30,219 INFO    [MainThread] src.trainer: Arena: candidate vs best v4  +6 =1 -3  score=0.650 (need 0.55) in 108s
+2026-12-13 22:47:30,236 INFO    [MainThread] src.checkpoint: Saved best model: version=5 step=760 score=0.65
+2026-12-13 22:47:36,920 INFO    [MainThread] src.trainer: cycle 51 step 776 | loss 2.819 (policy 2.677 value 0.141 top1 0.41) | buffer {'selfplay': 19510, 'live': 669} | lr 1.00e-03 | 6.6s
+2026-12-13 22:47:39,542 INFO    [MainThread] src.trainer: cycle 52 step 782 | loss 2.800 (policy 2.674 value 0.126 top1 0.39) | buffer {'selfplay': 19734, 'live': 669} | lr 1.00e-03 | 2.6s
+2026-12-13 22:47:50,019 INFO    [MainThread] src.trainer: cycle 53 step 783 | loss 2.737 (policy 2.630 value 0.107 top1 0.46) | buffer {'selfplay': 19788, 'live': 669} | lr 1.00e-03 | 0.4s
+2026-12-13 22:48:12,535 INFO    [MainThread] src.trainer: cycle 54 step 789 | loss 2.789 (policy 2.622 value 0.167 top1 0.42) | buffer {'selfplay': 20036, 'live': 669} | lr 1.00e-03 | 2.5s
+2026-12-13 22:48:23,000 INFO    [MainThread] src.trainer: cycle 55 step 790 | loss 2.762 (policy 2.607 value 0.155 top1 0.44) | buffer {'selfplay': 20097, 'live': 669} | lr 1.00e-03 | 0.4s
+2026-12-13 22:49:39,222 INFO    [MainThread] src.trainer: Arena: candidate vs best v5  +2 =0 -8  score=0.200 (need 0.55) in 76s
+2026-12-13 22:49:48,166 INFO    [MainThread] src.trainer: cycle 56 step 812 | loss 2.904 (policy 2.710 value 0.194 top1 0.39) | buffer {'selfplay': 21024, 'live': 669} | lr 1.00e-03 | 8.9s
+2026-12-13 22:49:48,609 INFO    [MainThread] src.trainer: cycle 57 step 813 | loss 2.733 (policy 2.591 value 0.143 top1 0.41) | buffer {'selfplay': 21080, 'live': 669} | lr 1.00e-03 | 0.4s
+2026-12-13 22:50:10,028 INFO    [MainThread] src.trainer: cycle 58 step 816 | loss 2.799 (policy 2.674 value 0.125 top1 0.37) | buffer {'selfplay': 21194, 'live': 669} | lr 1.00e-03 | 1.4s
+2026-12-13 22:50:22,510 INFO    [MainThread] src.trainer: cycle 59 step 822 | loss 2.827 (policy 2.670 value 0.157 top1 0.40) | buffer {'selfplay': 21454, 'live': 669} | lr 1.00e-03 | 2.4s
+2026-12-13 22:50:32,974 INFO    [MainThread] src.trainer: cycle 60 step 823 | loss 2.794 (policy 2.682 value 0.111 top1 0.35) | buffer {'selfplay': 21509, 'live': 669} | lr 1.00e-03 | 0.4s
+2026-12-13 22:51:27,936 INFO    [MainThread] src.trainer: Arena: candidate vs best v5  +4 =1 -5  score=0.450 (need 0.55) in 55s
+2026-12-13 22:51:33,966 INFO    [MainThread] src.trainer: cycle 61 step 837 | loss 2.818 (policy 2.670 value 0.147 top1 0.39) | buffer {'selfplay': 22104, 'live': 669} | lr 1.00e-03 | 6.0s
+2026-12-13 22:51:55,603 INFO    [MainThread] src.trainer: cycle 62 step 841 | loss 2.808 (policy 2.666 value 0.142 top1 0.40) | buffer {'selfplay': 22280, 'live': 669} | lr 1.00e-03 | 1.6s
+2026-12-13 22:52:07,987 INFO    [MainThread] src.trainer: cycle 63 step 847 | loss 2.831 (policy 2.676 value 0.155 top1 0.41) | buffer {'selfplay': 22540, 'live': 669} | lr 1.00e-03 | 2.4s
+2026-12-13 22:52:19,601 INFO    [MainThread] src.trainer: cycle 64 step 850 | loss 2.814 (policy 2.632 value 0.182 top1 0.42) | buffer {'selfplay': 22632, 'live': 669} | lr 1.00e-03 | 1.6s
+2026-12-13 22:52:30,443 INFO    [MainThread] src.trainer: cycle 65 step 852 | loss 2.891 (policy 2.725 value 0.166 top1 0.40) | buffer {'selfplay': 22727, 'live': 669} | lr 1.00e-03 | 0.8s
+2026-12-13 22:53:55,161 INFO    [MainThread] src.trainer: Arena: candidate vs best v5  +4 =2 -4  score=0.500 (need 0.55) in 85s
+2026-12-13 22:54:07,770 INFO    [MainThread] src.trainer: cycle 66 step 864 | loss 2.878 (policy 2.711 value 0.167 top1 0.39) | buffer {'selfplay': 23247, 'live': 669} | lr 1.00e-03 | 12.5s
+2026-12-13 22:54:13,166 INFO    [MainThread] src.trainer: cycle 67 step 869 | loss 2.883 (policy 2.712 value 0.171 top1 0.38) | buffer {'selfplay': 23447, 'live': 669} | lr 1.00e-03 | 5.4s
+2026-12-13 22:54:49,522 INFO    [MainThread] src.trainer: cycle 68 step 875 | loss 2.846 (policy 2.675 value 0.171 top1 0.38) | buffer {'selfplay': 23711, 'live': 669} | lr 1.00e-03 | 6.3s
+2026-12-13 22:55:51,669 INFO    [MainThread] src.trainer: cycle 69 step 880 | loss 2.800 (policy 2.639 value 0.161 top1 0.40) | buffer {'selfplay': 23930, 'live': 669} | lr 1.00e-03 | 2.0s
+2026-12-13 22:56:04,885 INFO    [MainThread] src.trainer: cycle 70 step 888 | loss 2.826 (policy 2.664 value 0.163 top1 0.40) | buffer {'selfplay': 24250, 'live': 669} | lr 1.00e-03 | 3.2s
+2026-12-13 22:57:09,684 INFO    [MainThread] src.trainer: Arena: candidate vs best v5  +2 =4 -4  score=0.400 (need 0.55) in 65s
+2026-12-13 22:57:14,058 INFO    [MainThread] src.trainer: cycle 71 step 899 | loss 2.836 (policy 2.678 value 0.157 top1 0.40) | buffer {'selfplay': 24759, 'live': 669} | lr 1.00e-03 | 4.3s
+2026-12-13 22:57:38,810 INFO    [MainThread] src.trainer: cycle 72 step 911 | loss 2.866 (policy 2.685 value 0.181 top1 0.37) | buffer {'selfplay': 25254, 'live': 669} | lr 1.00e-03 | 4.7s
+2026-12-13 22:57:49,630 INFO    [MainThread] src.trainer: cycle 73 step 913 | loss 2.890 (policy 2.702 value 0.188 top1 0.37) | buffer {'selfplay': 25316, 'live': 669} | lr 1.00e-03 | 0.8s
+2026-12-13 22:58:22,124 INFO    [MainThread] src.trainer: cycle 74 step 919 | loss 2.872 (policy 2.704 value 0.167 top1 0.38) | buffer {'selfplay': 25576, 'live': 669} | lr 1.00e-03 | 2.4s
+2026-12-13 22:58:34,535 INFO    [MainThread] src.trainer: cycle 75 step 925 | loss 2.842 (policy 2.680 value 0.161 top1 0.38) | buffer {'selfplay': 25836, 'live': 669} | lr 1.00e-03 | 2.4s
+2026-12-13 22:59:46,649 INFO    [MainThread] src.trainer: Arena: candidate vs best v5  +1 =4 -5  score=0.300 (need 0.55) in 72s
+2026-12-13 22:59:52,083 INFO    [MainThread] src.trainer: Signal 2 received - shutting down gracefully
+2026-12-13 22:59:53,379 INFO    [MainThread] src.trainer: cycle 76 step 941 | loss 2.853 (policy 2.695 value 0.158 top1 0.39) | buffer {'selfplay': 26524, 'live': 669} | lr 1.00e-03 | 6.6s
+2026-12-13 22:59:53,399 INFO    [MainThread] src.trainer: Trainer stopped at step 941 (final checkpoint saved)
+2026-12-13 23:02:11,837 INFO    [MainThread] src.trainer: Started 2 self-play worker(s)
+2026-12-13 23:02:13,732 INFO    [MainThread] src.trainer: Trainer ready: 532252 parameters, device=cpu, step=941, best version=5
+2026-12-13 23:03:37,228 INFO    [MainThread] src.trainer: cycle 77 step 1141 | loss 2.767 (policy 2.661 value 0.105 top1 0.40) | buffer {'selfplay': 26586, 'live': 763} | lr 1.00e-03 | 82.0s
+2026-12-13 23:05:00,128 INFO    [MainThread] src.trainer: cycle 78 step 1341 | loss 2.701 (policy 2.626 value 0.075 top1 0.43) | buffer {'selfplay': 27071, 'live': 763} | lr 1.00e-03 | 82.9s
+2026-12-13 23:06:22,484 INFO    [MainThread] src.trainer: cycle 79 step 1541 | loss 2.679 (policy 2.609 value 0.071 top1 0.43) | buffer {'selfplay': 28056, 'live': 763} | lr 1.00e-03 | 82.3s
+2026-12-13 23:07:00,795 INFO    [MainThread] src.trainer: cycle 80 step 1635 | loss 2.676 (policy 2.607 value 0.070 top1 0.44) | buffer {'selfplay': 28881, 'live': 763} | lr 1.00e-03 | 38.2s
+2026-12-13 23:08:10,020 INFO    [MainThread] src.trainer: Arena: candidate vs best v5  +2 =5 -3  score=0.450 (need 0.55) in 69s
+2026-12-13 23:08:20,341 INFO    [MainThread] src.trainer: cycle 81 step 1659 | loss 2.714 (policy 2.625 value 0.089 top1 0.43) | buffer {'selfplay': 29880, 'live': 763} | lr 1.00e-03 | 10.2s
+2026-12-13 23:08:22,810 INFO    [MainThread] src.trainer: cycle 82 step 1665 | loss 2.691 (policy 2.595 value 0.096 top1 0.41) | buffer {'selfplay': 30140, 'live': 763} | lr 1.00e-03 | 2.4s
+2026-12-13 23:08:34,449 INFO    [MainThread] src.trainer: cycle 83 step 1669 | loss 2.683 (policy 2.568 value 0.115 top1 0.41) | buffer {'selfplay': 30318, 'live': 763} | lr 1.00e-03 | 1.6s
+2026-12-13 23:08:55,756 INFO    [MainThread] src.trainer: cycle 84 step 1672 | loss 2.716 (policy 2.637 value 0.079 top1 0.45) | buffer {'selfplay': 30432, 'live': 763} | lr 1.00e-03 | 1.3s
+2026-12-13 23:09:17,868 INFO    [MainThread] src.trainer: cycle 85 step 1677 | loss 2.748 (policy 2.631 value 0.116 top1 0.41) | buffer {'selfplay': 30651, 'live': 763} | lr 1.00e-03 | 2.1s
+2026-12-13 23:10:45,624 INFO    [MainThread] src.trainer: Arena: candidate vs best v5  +2 =2 -6  score=0.300 (need 0.55) in 88s
+2026-12-13 23:10:54,402 INFO    [MainThread] src.trainer: cycle 86 step 1697 | loss 2.726 (policy 2.616 value 0.110 top1 0.42) | buffer {'selfplay': 31510, 'live': 763} | lr 1.00e-03 | 8.7s
+2026-12-13 23:11:06,850 INFO    [MainThread] src.trainer: cycle 87 step 1703 | loss 2.711 (policy 2.620 value 0.091 top1 0.44) | buffer {'selfplay': 31770, 'live': 763} | lr 1.00e-03 | 2.4s
+2026-12-13 23:11:28,129 INFO    [MainThread] src.trainer: cycle 88 step 1706 | loss 2.823 (policy 2.685 value 0.137 top1 0.43) | buffer {'selfplay': 31890, 'live': 763} | lr 1.00e-03 | 1.2s
+2026-12-13 23:11:40,763 INFO    [MainThread] src.trainer: cycle 89 step 1712 | loss 2.738 (policy 2.617 value 0.121 top1 0.44) | buffer {'selfplay': 32150, 'live': 763} | lr 1.00e-03 | 2.6s
+2026-12-13 23:12:02,113 INFO    [MainThread] src.trainer: cycle 90 step 1715 | loss 2.728 (policy 2.621 value 0.107 top1 0.43) | buffer {'selfplay': 32273, 'live': 763} | lr 1.00e-03 | 1.3s
+2026-12-13 23:13:03,176 INFO    [MainThread] src.trainer: Arena: candidate vs best v5  +3 =3 -4  score=0.450 (need 0.55) in 61s
+2026-12-13 23:13:11,038 INFO    [MainThread] src.trainer: cycle 91 step 1734 | loss 2.737 (policy 2.622 value 0.115 top1 0.42) | buffer {'selfplay': 33075, 'live': 763} | lr 1.00e-03 | 7.8s
+2026-12-13 23:13:21,858 INFO    [MainThread] src.trainer: cycle 92 step 1736 | loss 2.793 (policy 2.675 value 0.118 top1 0.41) | buffer {'selfplay': 33194, 'live': 763} | lr 1.00e-03 | 0.8s
+2026-12-13 23:13:34,033 INFO    [MainThread] src.trainer: cycle 93 step 1741 | loss 2.790 (policy 2.658 value 0.132 top1 0.43) | buffer {'selfplay': 33400, 'live': 763} | lr 1.00e-03 | 2.1s
+2026-12-13 23:13:45,336 INFO    [MainThread] src.trainer: cycle 94 step 1744 | loss 2.720 (policy 2.617 value 0.104 top1 0.41) | buffer {'selfplay': 33538, 'live': 763} | lr 1.00e-03 | 1.3s
+2026-12-13 23:14:28,179 INFO    [MainThread] src.trainer: cycle 95 step 1751 | loss 2.743 (policy 2.621 value 0.122 top1 0.41) | buffer {'selfplay': 33798, 'live': 763} | lr 1.00e-03 | 2.8s
+2026-12-13 23:15:43,156 INFO    [MainThread] src.trainer: Arena: candidate vs best v5  +5 =1 -4  score=0.550 (need 0.55) in 75s
+2026-12-13 23:15:43,181 INFO    [MainThread] src.checkpoint: Saved best model: version=6 step=1751 score=0.55
+2026-12-13 23:16:03,168 INFO    [MainThread] src.trainer: cycle 96 step 1770 | loss 2.753 (policy 2.634 value 0.119 top1 0.41) | buffer {'selfplay': 34623, 'live': 763} | lr 1.00e-03 | 19.9s
+2026-12-13 23:16:27,470 INFO    [MainThread] src.trainer: cycle 97 step 1774 | loss 2.746 (policy 2.609 value 0.137 top1 0.41) | buffer {'selfplay': 34809, 'live': 763} | lr 1.00e-03 | 4.3s
+2026-12-13 23:16:40,673 INFO    [MainThread] src.trainer: cycle 98 step 1777 | loss 2.775 (policy 2.674 value 0.101 top1 0.41) | buffer {'selfplay': 34907, 'live': 763} | lr 1.00e-03 | 3.2s
+2026-12-13 23:17:32,919 INFO    [MainThread] src.trainer: cycle 99 step 1779 | loss 2.746 (policy 2.588 value 0.157 top1 0.47) | buffer {'selfplay': 35003, 'live': 763} | lr 1.00e-03 | 2.1s
+2026-12-13 23:17:55,421 INFO    [MainThread] src.trainer: cycle 100 step 1785 | loss 2.815 (policy 2.663 value 0.151 top1 0.41) | buffer {'selfplay': 35253, 'live': 763} | lr 1.00e-03 | 2.4s
+2026-12-13 23:19:08,625 INFO    [MainThread] src.trainer: Arena: candidate vs best v6  +2 =2 -6  score=0.300 (need 0.55) in 73s
+2026-12-13 23:19:14,439 INFO    [MainThread] src.trainer: cycle 101 step 1799 | loss 2.809 (policy 2.653 value 0.156 top1 0.40) | buffer {'selfplay': 35874, 'live': 763} | lr 1.00e-03 | 5.8s
+2026-12-13 23:19:29,920 INFO    [MainThread] src.trainer: cycle 102 step 1806 | loss 2.741 (policy 2.594 value 0.148 top1 0.40) | buffer {'selfplay': 36172, 'live': 763} | lr 1.00e-03 | 5.4s
+2026-12-13 23:20:05,048 INFO    [MainThread] src.trainer: cycle 103 step 1814 | loss 2.811 (policy 2.678 value 0.133 top1 0.39) | buffer {'selfplay': 36527, 'live': 763} | lr 1.00e-03 | 5.0s
+2026-12-13 23:20:26,693 INFO    [MainThread] src.trainer: cycle 104 step 1817 | loss 2.796 (policy 2.653 value 0.144 top1 0.42) | buffer {'selfplay': 36638, 'live': 763} | lr 1.00e-03 | 1.6s
+2026-12-13 23:20:47,845 INFO    [MainThread] src.trainer: cycle 105 step 1819 | loss 2.825 (policy 2.662 value 0.162 top1 0.40) | buffer {'selfplay': 36733, 'live': 763} | lr 1.00e-03 | 1.1s
+2026-12-13 23:22:05,043 INFO    [MainThread] src.trainer: Arena: candidate vs best v6  +4 =1 -5  score=0.450 (need 0.55) in 77s
+2026-12-13 23:22:15,742 INFO    [MainThread] src.trainer: cycle 106 step 1839 | loss 2.814 (policy 2.671 value 0.143 top1 0.40) | buffer {'selfplay': 37575, 'live': 763} | lr 1.00e-03 | 10.6s
+2026-12-13 23:24:15,299 INFO    [MainThread] src.trainer: cycle 107 step 1845 | loss 2.758 (policy 2.611 value 0.146 top1 0.40) | buffer {'selfplay': 37835, 'live': 763} | lr 1.00e-03 | 9.4s
+2026-12-13 23:24:24,883 INFO    [MainThread] src.trainer: cycle 108 step 1851 | loss 2.794 (policy 2.625 value 0.169 top1 0.41) | buffer {'selfplay': 38076, 'live': 763} | lr 1.00e-03 | 9.5s
+2026-12-13 23:26:04,548 INFO    [MainThread] src.trainer: cycle 109 step 1857 | loss 2.762 (policy 2.628 value 0.135 top1 0.40) | buffer {'selfplay': 38353, 'live': 763} | lr 1.00e-03 | 9.5s
+2026-12-13 23:28:34,184 INFO    [MainThread] src.trainer: cycle 110 step 1863 | loss 2.796 (policy 2.661 value 0.135 top1 0.42) | buffer {'selfplay': 38604, 'live': 763} | lr 1.00e-03 | 9.4s
+2026-12-13 23:31:14,345 INFO    [MainThread] src.trainer: Arena: candidate vs best v6  +7 =2 -1  score=0.800 (need 0.55) in 160s
+2026-12-13 23:31:14,394 INFO    [MainThread] src.checkpoint: Saved best model: version=7 step=1863 score=0.8
+2026-12-13 23:31:36,120 INFO    [MainThread] src.trainer: cycle 111 step 1877 | loss 2.772 (policy 2.633 value 0.139 top1 0.43) | buffer {'selfplay': 39211, 'live': 763} | lr 1.00e-03 | 21.6s
+2026-12-13 23:31:40,855 INFO    [MainThread] src.trainer: cycle 112 step 1880 | loss 2.906 (policy 2.726 value 0.180 top1 0.40) | buffer {'selfplay': 39326, 'live': 763} | lr 1.00e-03 | 4.7s
+2026-12-13 23:32:14,370 INFO    [MainThread] src.trainer: Signal 2 received - shutting down gracefully
+2026-12-13 23:32:14,405 INFO    [MainThread] src.trainer: Trainer stopped at step 1880 (final checkpoint saved)
+2026-12-15 11:15:12,948 INFO    [MainThread] src.trainer: Started 2 self-play worker(s)
+2026-12-15 11:15:15,025 INFO    [MainThread] src.trainer: Trainer ready: 532252 parameters, device=cpu, step=1880, best version=7
+2026-12-15 11:16:32,579 INFO    [MainThread] src.trainer: cycle 113 step 2080 | loss 2.738 (policy 2.637 value 0.101 top1 0.41) | buffer {'selfplay': 39326, 'live': 802} | lr 1.00e-03 | 75.7s
+2026-12-15 11:17:18,792 INFO    [MainThread] src.trainer: Signal 2 received - shutting down gracefully
